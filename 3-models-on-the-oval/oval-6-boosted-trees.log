@@ -1,0 +1,41 @@
+13.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.2s 3 0.00s - to python to disable frozen modules.
+13.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.1s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+14.1s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+14.1s 7 0.00s - to python to disable frozen modules.
+14.1s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+29.6s 9 train 360 people, 33780 readings
+29.6s 10 validation 120 people, 11179 readings
+29.6s 11 test 119 people, 11112 readings
+31.5s 12 [1/6] {'max_depth': 3, 'learning_rate': 0.03}: 4.31
+33.0s 13 [2/6] {'max_depth': 3, 'learning_rate': 0.1}: 4.34
+36.3s 14 [3/6] {'max_depth': 6, 'learning_rate': 0.03}: 3.95
+38.0s 15 [4/6] {'max_depth': 6, 'learning_rate': 0.1}: 4.07
+41.9s 16 [5/6] {'max_depth': 8, 'learning_rate': 0.03}: 3.94
+44.9s 17 [6/6] {'max_depth': 8, 'learning_rate': 0.1}: 4.14
+45.1s 18 model                                 setting  validation error  seconds best
+45.1s 19 TREES {'max_depth': 3, 'learning_rate': 0.03}              4.31     1.90
+45.1s 20 TREES  {'max_depth': 3, 'learning_rate': 0.1}              4.34     1.53
+45.1s 21 TREES {'max_depth': 6, 'learning_rate': 0.03}              3.95     3.26
+45.1s 22 TREES  {'max_depth': 6, 'learning_rate': 0.1}              4.07     1.75
+45.1s 23 TREES {'max_depth': 8, 'learning_rate': 0.03}              3.94     3.87  <--
+45.1s 24 TREES  {'max_depth': 8, 'learning_rate': 0.1}              4.14     3.04
+46.6s 25 people model  error  from   to  rest  after exercise  good finger  within 5  over 20  n people  readings
+46.6s 26 validation   POS   6.10  4.94 7.40  5.23            6.96         5.65      0.82     0.11       120     11179
+46.6s 27 validation TREES   3.94  3.35 4.69  3.56            4.32         3.48      0.81     0.04       120     11179
+46.6s 28 test   POS   5.07  3.98 6.31  4.79            5.35         4.65      0.85     0.08       119     11112
+46.6s 29 test TREES   3.37  2.74 4.10  3.35            3.41         2.91      0.84     0.03       119     11112
+48.8s 30 done in 0 min
+53.3s 31 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+53.3s 32 cells[i][c] = re.sub('\\\\\|', '|', cell)
+53.5s 33 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+53.5s 34 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+54.5s 35 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+54.6s 36 [NbConvertApp] Writing 158520 bytes to __notebook__.ipynb
+58.0s 37 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+58.7s 38 [NbConvertApp] Support files will be in __results___files/
+58.7s 39 [NbConvertApp] Making directory __results___files
+58.7s 40 [NbConvertApp] Making directory __results___files
+58.7s 41 [NbConvertApp] Writing 312269 bytes to __results__.html

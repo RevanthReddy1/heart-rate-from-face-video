@@ -1,0 +1,149 @@
+8.1s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.1s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.1s 3 0.00s - to python to disable frozen modules.
+8.1s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.7s 7 0.00s - to python to disable frozen modules.
+8.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.6s 9 test: 238 recordings, 0 without faces []
+21.6s 10 train: 718 recordings, 0 without faces []
+21.6s 11 val: 240 recordings, 0 without faces []
+22.0s 12 V5 plain CNN | cuda | /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd
+109.0s 13 [50/958] 1 min
+196.3s 14 [100/958] 3 min
+287.3s 15 [150/958] 4 min
+379.0s 16 [200/958] 6 min
+468.5s 17 [250/958] 7 min
+556.0s 18 [300/958] 9 min
+643.0s 19 [350/958] 10 min
+732.7s 20 [400/958] 12 min
+819.7s 21 [450/958] 13 min
+905.4s 22 [500/958] 15 min
+988.0s 23 [550/958] 16 min
+1067.0s 24 [600/958] 17 min
+1145.7s 25 [650/958] 19 min
+1227.9s 26 [700/958] 20 min
+1308.7s 27 [750/958] 21 min
+1389.0s 28 [800/958] 23 min
+1468.5s 29 [850/958] 24 min
+1546.0s 30 [900/958] 25 min
+1627.4s 31 [950/958] 27 min
+1640.6s 32 [958/958] 27 min
+1641.1s 33 718 train, 240 val videos, finger delay +0.333 s
+1667.9s 34 [V5 epoch 1/60] loss 0.995, 21 s
+1709.3s 35 [V5 epoch 2/60] loss 0.984, val MAE 13.35 (A 13.05, B 13.64), first 20 s 15.83, 41 s
+1709.3s 36 about 31 min for the training
+1726.1s 37 [V5 epoch 3/60] loss 0.981, 17 s
+1768.5s 38 [V5 epoch 4/60] loss 0.982, val MAE 14.63 (A 14.52, B 14.73), first 20 s 17.53, 42 s
+1786.3s 39 [V5 epoch 5/60] loss 0.980, 18 s
+1830.0s 40 [V5 epoch 6/60] loss 0.980, val MAE 13.11 (A 12.73, B 13.50), first 20 s 15.70, 44 s
+1847.4s 41 [V5 epoch 7/60] loss 0.979, 17 s
+1890.9s 42 [V5 epoch 8/60] loss 0.977, val MAE 12.71 (A 12.23, B 13.19), first 20 s 14.69, 43 s
+1908.5s 43 [V5 epoch 9/60] loss 0.975, 18 s
+1951.8s 44 [V5 epoch 10/60] loss 0.970, val MAE 12.60 (A 11.53, B 13.66), first 20 s 14.08, 43 s
+1969.4s 45 [V5 epoch 11/60] loss 0.964, 18 s
+2012.6s 46 [V5 epoch 12/60] loss 0.958, val MAE 12.73 (A 12.04, B 13.43), first 20 s 14.35, 43 s
+2030.2s 47 [V5 epoch 13/60] loss 0.955, 18 s
+2073.5s 48 [V5 epoch 14/60] loss 0.954, val MAE 13.83 (A 13.37, B 14.29), first 20 s 15.80, 43 s
+2091.1s 49 [V5 epoch 15/60] loss 0.950, 18 s
+2134.7s 50 [V5 epoch 16/60] loss 0.954, val MAE 10.48 (A 9.30, B 11.65), first 20 s 11.75, 44 s
+2152.3s 51 [V5 epoch 17/60] loss 0.947, 18 s
+2195.6s 52 [V5 epoch 18/60] loss 0.947, val MAE 13.96 (A 12.77, B 15.15), first 20 s 15.85, 43 s
+2213.2s 53 [V5 epoch 19/60] loss 0.946, 18 s
+2256.6s 54 [V5 epoch 20/60] loss 0.946, val MAE 12.67 (A 11.55, B 13.79), first 20 s 14.87, 43 s
+2274.2s 55 [V5 epoch 21/60] loss 0.945, 18 s
+2317.5s 56 [V5 epoch 22/60] loss 0.942, val MAE 12.99 (A 12.17, B 13.80), first 20 s 14.69, 43 s
+2335.2s 57 [V5 epoch 23/60] loss 0.942, 18 s
+2378.5s 58 [V5 epoch 24/60] loss 0.944, val MAE 12.85 (A 11.77, B 13.92), first 20 s 14.71, 43 s
+2396.1s 59 [V5 epoch 25/60] loss 0.942, 18 s
+2439.5s 60 [V5 epoch 26/60] loss 0.941, val MAE 13.53 (A 13.01, B 14.04), first 20 s 15.16, 43 s
+2457.1s 61 [V5 epoch 27/60] loss 0.940, 18 s
+2500.4s 62 [V5 epoch 28/60] loss 0.940, val MAE 13.92 (A 12.81, B 15.04), first 20 s 15.87, 43 s
+2518.0s 63 [V5 epoch 29/60] loss 0.941, 18 s
+2561.4s 64 [V5 epoch 30/60] loss 0.939, val MAE 11.65 (A 10.72, B 12.58), first 20 s 13.54, 43 s
+2579.0s 65 [V5 epoch 31/60] loss 0.936, 18 s
+2622.3s 66 [V5 epoch 32/60] loss 0.941, val MAE 12.09 (A 11.17, B 13.00), first 20 s 14.01, 43 s
+2639.9s 67 [V5 epoch 33/60] loss 0.937, 18 s
+2683.1s 68 [V5 epoch 34/60] loss 0.939, val MAE 11.48 (A 10.52, B 12.43), first 20 s 13.47, 43 s
+2700.7s 69 [V5 epoch 35/60] loss 0.935, 18 s
+2744.1s 70 [V5 epoch 36/60] loss 0.939, val MAE 12.45 (A 11.54, B 13.37), first 20 s 14.71, 43 s
+2761.7s 71 [V5 epoch 37/60] loss 0.935, 18 s
+2805.0s 72 [V5 epoch 38/60] loss 0.934, val MAE 10.90 (A 10.20, B 11.60), first 20 s 12.65, 43 s
+2822.6s 73 [V5 epoch 39/60] loss 0.932, 18 s
+2865.9s 74 [V5 epoch 40/60] loss 0.931, val MAE 11.65 (A 10.72, B 12.58), first 20 s 13.69, 43 s
+2883.5s 75 [V5 epoch 41/60] loss 0.930, 18 s
+2926.8s 76 [V5 epoch 42/60] loss 0.934, val MAE 11.12 (A 10.30, B 11.94), first 20 s 12.99, 43 s
+2944.5s 77 [V5 epoch 43/60] loss 0.932, 18 s
+2987.8s 78 [V5 epoch 44/60] loss 0.930, val MAE 11.13 (A 10.55, B 11.71), first 20 s 13.02, 43 s
+3005.4s 79 [V5 epoch 45/60] loss 0.930, 18 s
+3048.7s 80 [V5 epoch 46/60] loss 0.929, val MAE 10.66 (A 10.13, B 11.18), first 20 s 12.42, 43 s
+3066.4s 81 [V5 epoch 47/60] loss 0.927, 18 s
+3109.6s 82 [V5 epoch 48/60] loss 0.930, val MAE 11.04 (A 10.51, B 11.57), first 20 s 12.74, 43 s
+3127.2s 83 [V5 epoch 49/60] loss 0.927, 18 s
+3170.5s 84 [V5 epoch 50/60] loss 0.930, val MAE 10.69 (A 10.22, B 11.17), first 20 s 12.37, 43 s
+3188.1s 85 [V5 epoch 51/60] loss 0.928, 18 s
+3231.6s 86 [V5 epoch 52/60] loss 0.926, val MAE 10.41 (A 10.08, B 10.74), first 20 s 12.70, 43 s
+3249.1s 87 [V5 epoch 53/60] loss 0.926, 18 s
+3292.6s 88 [V5 epoch 54/60] loss 0.926, val MAE 10.19 (A 9.61, B 10.76), first 20 s 12.34, 43 s
+3310.2s 89 [V5 epoch 55/60] loss 0.926, 18 s
+3353.7s 90 [V5 epoch 56/60] loss 0.925, val MAE 10.28 (A 9.73, B 10.82), first 20 s 12.57, 43 s
+3371.3s 91 [V5 epoch 57/60] loss 0.924, 18 s
+3414.6s 92 [V5 epoch 58/60] loss 0.929, val MAE 10.27 (A 9.73, B 10.82), first 20 s 12.44, 43 s
+3432.3s 93 [V5 epoch 59/60] loss 0.926, 18 s
+3475.6s 94 [V5 epoch 60/60] loss 0.927, val MAE 10.23 (A 9.75, B 10.70), first 20 s 12.49, 43 s
+3475.6s 95 validation: cross-fitted MAE 10.70 (epochs 16, 60), best epoch 54 (10.19), last 10.23, POS 6.15
+3515.3s 96 [20/238] 58 min
+3553.8s 97 [40/238] 59 min
+3592.5s 98 [60/238] 60 min
+3631.3s 99 [80/238] 60 min
+3670.2s 100 [100/238] 61 min
+3711.5s 101 [120/238] 62 min
+3751.5s 102 [140/238] 62 min
+3791.9s 103 [160/238] 63 min
+3831.3s 104 [180/238] 64 min
+3872.8s 105 [200/238] 64 min
+3913.8s 106 [220/238] 65 min
+3953.2s 107 [238/238] 66 min
+3953.4s 108 left out, flat finger signal: ['mcd_4952_after', 'mcd_4952_before', 'mcd_7412_after']
+3953.6s 109 11112 windows, 119 people (11112 here, 11112 in 28), finger heart rate differs by more than 1 bpm from 28 in 0
+3975.7s 110 NET = plain CNN
+3975.7s 111 set method   MAE  MAE_lo  MAE_hi  RMSE    r  bias  n_people  n_windows
+3975.7s 112 whole    POS  5.07    4.00    6.28 13.53 0.64 -1.70       119      11112
+3975.7s 113 whole FOREST  3.14    2.51    3.89  8.22 0.83  0.61       119      11112
+3975.7s 114 whole    NET  9.15    7.64   10.78 18.27 0.45 -7.16       119      11112
+3975.7s 115 whole     RF  1.34    0.91    1.94  6.30 0.90  0.13       119      11112
+3975.7s 116 first 20 s    POS  6.35    4.77    8.11 16.12 0.56 -2.69       119       2528
+3975.7s 117 first 20 s FOREST  4.14    3.18    5.21 10.69 0.76  0.32       119       2528
+3975.7s 118 first 20 s    NET 10.59    8.65   12.64 20.31 0.43 -8.65       119       2528
+3975.7s 119 first 20 s     RF  2.06    1.34    2.94  8.74 0.84  0.34       119       2528
+3975.7s 120 before    POS  4.79    3.77    5.95 12.75 0.62 -0.81       119       5638
+3975.7s 121 before FOREST  3.09    2.46    3.80  7.35 0.83  1.17       119       5638
+3975.7s 122 before    NET  8.35    6.87    9.99 16.53 0.44 -6.06       119       5638
+3975.7s 123 before     RF  1.12    0.82    1.49  4.55 0.93  0.28       119       5638
+3975.7s 124 after    POS  5.35    3.90    6.97 14.29 0.64 -2.62       116       5474
+3975.7s 125 after FOREST  3.21    2.32    4.42  9.03 0.83  0.03       116       5474
+3975.7s 126 after    NET  9.99    8.13   11.96 19.91 0.45 -8.29       116       5474
+3975.7s 127 after     RF  1.59    0.81    2.77  7.69 0.88 -0.02       116       5474
+3975.7s 128 set      compare  diff   lo    hi
+3975.7s 129 whole    NET - POS  4.08 2.65  5.50
+3975.7s 130 whole NET - FOREST  6.01 4.63  7.45
+3975.7s 131 whole     NET - RF  7.81 6.38  9.36
+3975.7s 132 first 20 s    NET - POS  4.24 2.49  6.00
+3975.7s 133 first 20 s NET - FOREST  6.44 4.75  8.21
+3975.7s 134 first 20 s     NET - RF  8.52 6.74 10.46
+3975.7s 135 before    NET - POS  3.56 2.14  4.95
+3975.7s 136 before NET - FOREST  5.27 3.84  6.72
+3975.7s 137 before     NET - RF  7.23 5.81  8.83
+3975.7s 138 after    NET - POS  4.64 2.90  6.41
+3975.7s 139 after NET - FOREST  6.78 5.15  8.48
+3975.7s 140 after     NET - RF  8.40 6.69 10.23
+3975.7s 141 done in 66 min
+3982.6s 142 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+3982.6s 143 cells[i][c] = re.sub('\\\\\|', '|', cell)
+3982.8s 144 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+3982.8s 145 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+3983.7s 146 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+3983.7s 147 [NbConvertApp] Writing 28634 bytes to __notebook__.ipynb
+3986.4s 148 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+3987.0s 149 [NbConvertApp] Writing 363199 bytes to __results__.html

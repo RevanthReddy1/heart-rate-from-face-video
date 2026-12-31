@@ -1,0 +1,47 @@
+9.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.8s 3 0.00s - to python to disable frozen modules.
+9.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.6s 7 0.00s - to python to disable frozen modules.
+10.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+23.5s 9 train 360 people, 33780 readings
+23.5s 10 validation 120 people, 11179 readings
+23.5s 11 test 119 people, 11112 readings
+49.7s 12 [1/9] {'hidden': (64,), 'alpha': 0.0001}: 4.68
+75.6s 13 [2/9] {'hidden': (64,), 'alpha': 0.001}: 4.70
+101.1s 14 [3/9] {'hidden': (64,), 'alpha': 0.01}: 4.70
+176.5s 15 [4/9] {'hidden': (128, 64), 'alpha': 0.0001}: 5.50
+252.1s 16 [5/9] {'hidden': (128, 64), 'alpha': 0.001}: 5.45
+328.9s 17 [6/9] {'hidden': (128, 64), 'alpha': 0.01}: 5.64
+478.2s 18 [7/9] {'hidden': (256, 128), 'alpha': 0.0001}: 6.17
+627.9s 19 [8/9] {'hidden': (256, 128), 'alpha': 0.001}: 6.04
+782.6s 20 [9/9] {'hidden': (256, 128), 'alpha': 0.01}: 6.29
+782.6s 21 model                                 setting  validation error  seconds best
+782.6s 22 MLP      {'hidden': (64,), 'alpha': 0.0001}              4.68    26.13  <--
+782.6s 23 MLP       {'hidden': (64,), 'alpha': 0.001}              4.70    25.89
+782.6s 24 MLP        {'hidden': (64,), 'alpha': 0.01}              4.70    25.52
+782.6s 25 MLP  {'hidden': (128, 64), 'alpha': 0.0001}              5.50    75.45
+782.7s 26 MLP   {'hidden': (128, 64), 'alpha': 0.001}              5.45    75.53
+782.7s 27 MLP    {'hidden': (128, 64), 'alpha': 0.01}              5.64    76.82
+782.7s 28 MLP {'hidden': (256, 128), 'alpha': 0.0001}              6.17   149.27
+782.7s 29 MLP  {'hidden': (256, 128), 'alpha': 0.001}              6.04   149.71
+782.7s 30 MLP   {'hidden': (256, 128), 'alpha': 0.01}              6.29   154.72
+783.9s 31 people model  error  from   to  rest  after exercise  good finger  within 5  over 20  n people  readings
+783.9s 32 validation   POS   6.10  4.94 7.40  5.23            6.96         5.65      0.82     0.11       120     11179
+783.9s 33 validation   MLP   4.68  4.05 5.43  4.32            5.02         4.25      0.76     0.04       120     11179
+783.9s 34 test   POS   5.07  3.98 6.31  4.79            5.35         4.65      0.85     0.08       119     11112
+783.9s 35 test   MLP   3.99  3.38 4.73  3.95            4.05         3.54      0.81     0.03       119     11112
+785.1s 36 done in 13 min
+789.6s 37 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+789.6s 38 cells[i][c] = re.sub('\\\\\|', '|', cell)
+789.8s 39 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+789.8s 40 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+790.8s 41 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+790.9s 42 [NbConvertApp] Writing 153486 bytes to __notebook__.ipynb
+794.3s 43 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+795.0s 44 [NbConvertApp] Support files will be in __results___files/
+795.0s 45 [NbConvertApp] Making directory __results___files
+795.0s 46 [NbConvertApp] Making directory __results___files
+795.0s 47 [NbConvertApp] Writing 310328 bytes to __results__.html

@@ -1,0 +1,37 @@
+11.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.0s 3 0.00s - to python to disable frozen modules.
+11.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.8s 7 0.00s - to python to disable frozen modules.
+11.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+26.1s 9 train 360 people, 33780 readings
+26.1s 10 validation 120 people, 11179 readings
+26.1s 11 test 119 people, 11112 readings
+32.2s 12 [1/2] {'C': 10}: 4.48
+43.9s 13 [2/2] {'C': 100}: 4.79
+43.9s 14 model    setting  validation error  seconds best
+43.9s 15 SVR  {'C': 10}              4.48     6.10  <--
+43.9s 16 SVR {'C': 100}              4.79    11.65
+51.9s 17 people model  error  from   to  rest  after exercise  good finger  within 5  over 20  n people  readings
+51.9s 18 validation   POS   6.10  4.94 7.40  5.23            6.96         5.65      0.82     0.11       120     11179
+51.9s 19 validation   SVR   4.48  3.83 5.20  3.84            5.10         4.04      0.77     0.05       120     11179
+51.9s 20 test   POS   5.07  3.98 6.31  4.79            5.35         4.65      0.85     0.08       119     11112
+51.9s 21 test   SVR   3.54  2.95 4.26  3.45            3.66         3.10      0.84     0.03       119     11112
+78.1s 22 readings  training seconds  validation error
+78.1s 23 1500              0.15              5.09
+78.1s 24 3000              0.64              4.73
+78.1s 25 6000              2.45              4.50
+78.1s 26 12000              9.63              4.23
+78.1s 27 done in 1 min
+82.5s 28 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+82.5s 29 cells[i][c] = re.sub('\\\\\|', '|', cell)
+82.7s 30 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+82.7s 31 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+83.8s 32 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+83.9s 33 [NbConvertApp] Writing 127957 bytes to __notebook__.ipynb
+87.4s 34 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+88.2s 35 [NbConvertApp] Support files will be in __results___files/
+88.2s 36 [NbConvertApp] Making directory __results___files
+88.2s 37 [NbConvertApp] Writing 310581 bytes to __results__.html

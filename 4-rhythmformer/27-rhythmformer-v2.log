@@ -1,0 +1,67 @@
+8.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.2s 3 0.00s - to python to disable frozen modules.
+8.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 7 0.00s - to python to disable frozen modules.
+8.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.3s 9 /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd | cuda
+21.3s 10 Writing rhythmformer.py
+21.5s 11 3,251,137 weights
+21.7s 12 958 recordings, 0 without faces []
+48.4s 13 [100/958]
+75.1s 14 [200/958]
+101.9s 15 [300/958]
+127.7s 16 [400/958]
+154.4s 17 [500/958]
+181.3s 18 [600/958]
+208.8s 19 [700/958]
+235.6s 20 [800/958]
+260.4s 21 [900/958]
+275.0s 22 718 train, 240 val videos, too short: []
+275.2s 23 finger delay +0.333 s
+275.4s 24 loss of a perfect output 0.073, of noise 5.639
+550.1s 25 [seed 0 epoch 1/30] loss 3.890, 269 s
+970.6s 26 [seed 0 epoch 2/30] loss 3.561, val MAE 9.06 (A 8.25, B 9.86), first 20 s 10.95, 420 s
+970.6s 27 about 2.9 h for the whole run
+1198.2s 28 [seed 0 epoch 3/30] loss 1.187, 228 s
+1586.4s 29 [seed 0 epoch 4/30] loss 0.835, val MAE 2.87 (A 2.72, B 3.02), first 20 s 3.47, 388 s
+1806.7s 30 [seed 0 epoch 5/30] loss 0.789, 220 s
+2172.2s 31 [seed 0 epoch 6/30] loss 0.740, val MAE 1.73 (A 1.48, B 1.97), first 20 s 2.44, 366 s
+2391.8s 32 [seed 0 epoch 7/30] loss 0.704, 220 s
+2756.1s 33 [seed 0 epoch 8/30] loss 0.715, val MAE 1.92 (A 1.66, B 2.18), first 20 s 2.37, 364 s
+2977.2s 34 [seed 0 epoch 9/30] loss 0.692, 221 s
+3342.5s 35 [seed 0 epoch 10/30] loss 0.646, val MAE 1.72 (A 1.44, B 2.00), first 20 s 2.35, 365 s
+3563.1s 36 [seed 0 epoch 11/30] loss 0.639, 221 s
+3928.7s 37 [seed 0 epoch 12/30] loss 0.616, val MAE 1.56 (A 1.24, B 1.88), first 20 s 2.13, 366 s
+4148.6s 38 [seed 0 epoch 13/30] loss 0.595, 220 s
+4512.0s 39 [seed 0 epoch 14/30] loss 0.614, val MAE 1.50 (A 1.17, B 1.82), first 20 s 2.06, 363 s
+4730.8s 40 [seed 0 epoch 15/30] loss 0.584, 219 s
+5092.5s 41 [seed 0 epoch 16/30] loss 0.581, val MAE 1.52 (A 1.18, B 1.87), first 20 s 2.06, 362 s
+5311.8s 42 [seed 0 epoch 17/30] loss 0.582, 219 s
+5673.9s 43 [seed 0 epoch 18/30] loss 0.565, val MAE 1.61 (A 1.23, B 2.00), first 20 s 2.32, 362 s
+5893.1s 44 [seed 0 epoch 19/30] loss 0.562, 219 s
+6256.5s 45 [seed 0 epoch 20/30] loss 0.548, val MAE 1.59 (A 1.24, B 1.93), first 20 s 2.18, 363 s
+6477.4s 46 [seed 0 epoch 21/30] loss 0.536, 221 s
+6845.5s 47 [seed 0 epoch 22/30] loss 0.527, val MAE 1.53 (A 1.15, B 1.90), first 20 s 2.13, 368 s
+7066.1s 48 [seed 0 epoch 23/30] loss 0.552, 221 s
+7430.3s 49 [seed 0 epoch 24/30] loss 0.532, val MAE 1.51 (A 1.15, B 1.87), first 20 s 2.12, 364 s
+7650.3s 50 [seed 0 epoch 25/30] loss 0.537, 220 s
+8017.7s 51 [seed 0 epoch 26/30] loss 0.528, val MAE 1.53 (A 1.16, B 1.89), first 20 s 2.13, 367 s
+8237.6s 52 [seed 0 epoch 27/30] loss 0.504, 220 s
+8601.1s 53 [seed 0 epoch 28/30] loss 0.504, val MAE 1.52 (A 1.16, B 1.89), first 20 s 2.12, 363 s
+8820.6s 54 [seed 0 epoch 29/30] loss 0.489, 220 s
+9184.9s 55 [seed 0 epoch 30/30] loss 0.517, val MAE 1.53 (A 1.16, B 1.90), first 20 s 2.13, 364 s
+9186.0s 56 seed  epoch_A  epoch_B  crossfit_MAE  crossfit_first20  best_epoch  best_val_MAE  last_MAE
+9186.0s 57 0       24       14          1.52              2.12          14           1.5      1.53
+9186.0s 58 POS on the same windows: 6.53, first 20 s 8.08
+9186.0s 59 done in 153 min
+9193.1s 60 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+9193.1s 61 cells[i][c] = re.sub('\\\\\|', '|', cell)
+9193.4s 62 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+9193.4s 63 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+9195.5s 64 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+9195.6s 65 [NbConvertApp] Writing 38669 bytes to __notebook__.ipynb
+9198.1s 66 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+9199.2s 67 [NbConvertApp] Writing 420657 bytes to __results__.html

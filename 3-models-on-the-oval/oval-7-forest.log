@@ -1,0 +1,77 @@
+9.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.6s 3 0.00s - to python to disable frozen modules.
+9.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.4s 7 0.00s - to python to disable frozen modules.
+10.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+22.5s 9 train 360 people, 33780 readings
+22.5s 10 validation 120 people, 11179 readings
+22.5s 11 test 119 people, 11112 readings
+62.2s 12 [1/4] {'max_features': 0.33, 'min_leaf': 5}: 3.80
+92.3s 13 [2/4] {'max_features': 0.33, 'min_leaf': 20}: 3.83
+219.2s 14 [3/4] {'max_features': 1.0, 'min_leaf': 5}: 3.76
+314.4s 15 [4/4] {'max_features': 1.0, 'min_leaf': 20}: 3.69
+314.5s 16 model                                setting  validation error  seconds best
+314.5s 17 FOREST  {'max_features': 0.33, 'min_leaf': 5}              3.80    39.57
+314.5s 18 FOREST {'max_features': 0.33, 'min_leaf': 20}              3.83    30.11
+314.5s 19 FOREST   {'max_features': 1.0, 'min_leaf': 5}              3.76   126.93
+314.5s 20 FOREST  {'max_features': 1.0, 'min_leaf': 20}              3.69    95.21  <--
+316.7s 21 people  model  error  from    to  rest  after exercise  good finger  within 5  over 20  n people  readings
+316.7s 22 validation  GREEN   8.92  7.37 10.67  7.09           10.68         8.60      0.76     0.17       120     11179
+316.7s 23 validation    POS   6.10  4.94  7.40  5.23            6.96         5.65      0.82     0.11       120     11179
+316.7s 24 validation  CHROM  10.64  9.28 12.17 10.15           11.13        10.34      0.70     0.19       120     11179
+316.7s 25 validation    ICA   9.99  8.40 11.69  7.92           12.01         9.61      0.71     0.20       120     11179
+316.7s 26 validation FOREST   3.69  3.10  4.42  3.30            4.06         3.22      0.83     0.04       120     11179
+316.7s 27 test  GREEN   6.61  5.43  7.87  6.48            6.69         6.22      0.80     0.13       119     11112
+316.7s 28 test    POS   5.07  3.98  6.31  4.79            5.35         4.65      0.85     0.08       119     11112
+316.7s 29 test  CHROM   8.52  7.19  9.94  7.77            9.36         8.13      0.75     0.14       119     11112
+316.7s 30 test    ICA   7.48  6.10  9.00  6.85            8.05         7.08      0.78     0.14       119     11112
+316.7s 31 test FOREST   3.13  2.51  3.87  3.08            3.20         2.67      0.86     0.03       119     11112
+317.6s 32 150 trees, the first one has 835 ends
+320.7s 33 group  clues  error grows by   sd
+320.7s 34 peak positions     12           12.25 0.12
+320.7s 35 peak shares     12            1.23 0.05
+320.7s 36 agreement      7            0.29 0.01
+320.7s 37 peak quality     12            0.26 0.01
+320.7s 38 movement and light      3            0.24 0.02
+322.1s 39 10 people, draw 0: training 1.63, validation 6.32
+323.4s 40 10 people, draw 1: training 1.60, validation 7.34
+324.5s 41 10 people, draw 2: training 1.58, validation 7.32
+325.7s 42 10 people, draw 3: training 3.35, validation 5.42
+326.9s 43 10 people, draw 4: training 2.44, validation 4.69
+329.3s 44 20 people, draw 0: training 2.42, validation 4.73
+332.0s 45 20 people, draw 1: training 2.32, validation 4.78
+334.5s 46 20 people, draw 2: training 2.23, validation 4.88
+337.1s 47 20 people, draw 3: training 2.42, validation 4.07
+339.6s 48 20 people, draw 4: training 2.51, validation 5.44
+345.4s 49 40 people, draw 0: training 1.89, validation 4.46
+351.5s 50 40 people, draw 1: training 2.58, validation 4.56
+357.4s 51 40 people, draw 2: training 2.59, validation 4.25
+363.4s 52 40 people, draw 3: training 2.25, validation 4.08
+369.3s 53 40 people, draw 4: training 2.61, validation 4.32
+383.3s 54 80 people, draw 0: training 2.51, validation 4.05
+397.3s 55 80 people, draw 1: training 2.94, validation 4.38
+411.5s 56 80 people, draw 2: training 2.82, validation 4.16
+425.6s 57 80 people, draw 3: training 2.62, validation 4.01
+448.8s 58 120 people, draw 0: training 2.18, validation 3.81
+472.0s 59 120 people, draw 1: training 2.55, validation 3.87
+496.4s 60 120 people, draw 2: training 2.81, validation 4.24
+552.6s 61 240 people, draw 0: training 2.50, validation 3.73
+609.6s 62 240 people, draw 1: training 2.72, validation 3.94
+704.1s 63 360 people, draw 0: training 2.55, validation 3.69
+704.4s 64 done in 11 min
+708.7s 65 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+708.7s 66 cells[i][c] = re.sub('\\\\\|', '|', cell)
+708.9s 67 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+708.9s 68 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+709.8s 69 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+709.9s 70 [NbConvertApp] Writing 241667 bytes to __notebook__.ipynb
+713.3s 71 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+714.0s 72 [NbConvertApp] Support files will be in __results___files/
+714.0s 73 [NbConvertApp] Making directory __results___files
+714.0s 74 [NbConvertApp] Making directory __results___files
+714.0s 75 [NbConvertApp] Making directory __results___files
+714.0s 76 [NbConvertApp] Making directory __results___files
+714.0s 77 [NbConvertApp] Writing 337054 bytes to __results__.html

@@ -1,0 +1,174 @@
+8.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 3 0.00s - to python to disable frozen modules.
+8.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 7 0.00s - to python to disable frozen modules.
+9.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+22.1s 9 /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd | cuda
+22.4s 10 2 GPU
+22.6s 11 958 recordings, 0 without faces []
+44.7s 12 [100/958]
+68.1s 13 [200/958]
+91.3s 14 [300/958]
+113.2s 15 [400/958]
+136.1s 16 [500/958]
+157.6s 17 [600/958]
+180.4s 18 [700/958]
+201.9s 19 [800/958]
+223.3s 20 [900/958]
+236.5s 21 718 train, 240 val videos, too short: []
+236.8s 22 finger delay +0.333 s
+236.8s 23 Writing train_rf.py
+693.3s 24 [seed1] epoch 1/30, loss 3.844, 447 s
+698.3s 25 [new_loss] epoch 1/30, loss 7.665, 452 s
+1413.6s 26 [new_loss] epoch 2/30, loss 3.357, val MAE 2.56, 715 s
+1413.6s 27 [new_loss] about 4.9 h for this run
+1413.8s 28 [seed1] epoch 2/30, loss 3.349, val MAE 7.92, 721 s
+1413.8s 29 [seed1] about 4.9 h for this run
+1826.4s 30 [new_loss] epoch 3/30, loss 2.011, 413 s
+1828.9s 31 [seed1] epoch 3/30, loss 1.169, 415 s
+2505.4s 32 [new_loss] epoch 4/30, loss 1.845, val MAE 1.68, 679 s
+2510.0s 33 [seed1] epoch 4/30, loss 0.861, val MAE 1.82, 681 s
+2909.9s 34 [new_loss] epoch 5/30, loss 1.734, 405 s
+2910.5s 35 [seed1] epoch 5/30, loss 0.761, 400 s
+3623.7s 36 [seed1] epoch 6/30, loss 0.754, val MAE 2.00, 713 s
+3624.0s 37 [new_loss] epoch 6/30, loss 1.697, val MAE 1.61, 714 s
+4028.1s 38 [seed1] epoch 7/30, loss 0.721, 404 s
+4033.6s 39 [new_loss] epoch 7/30, loss 1.659, 410 s
+4736.2s 40 [new_loss] epoch 8/30, loss 1.615, val MAE 1.56, 703 s
+4736.4s 41 [seed1] epoch 8/30, loss 0.691, val MAE 1.94, 708 s
+5146.0s 42 [seed1] epoch 9/30, loss 0.688, 410 s
+5146.4s 43 [new_loss] epoch 9/30, loss 1.598, 410 s
+5861.8s 44 [new_loss] epoch 10/30, loss 1.544, val MAE 1.37, 715 s
+5862.0s 45 [seed1] epoch 10/30, loss 0.679, val MAE 1.61, 716 s
+6268.9s 46 [new_loss] epoch 11/30, loss 1.514, 407 s
+6276.9s 47 [seed1] epoch 11/30, loss 0.631, 415 s
+6987.0s 48 [new_loss] epoch 12/30, loss 1.497, val MAE 1.49, 718 s
+6987.2s 49 [seed1] epoch 12/30, loss 0.623, val MAE 1.61, 710 s
+7394.6s 50 [seed1] epoch 13/30, loss 0.617, 407 s
+7395.9s 51 [new_loss] epoch 13/30, loss 1.462, 409 s
+8113.2s 52 [new_loss] epoch 14/30, loss 1.443, val MAE 1.38, 717 s
+8113.7s 53 [seed1] epoch 14/30, loss 0.595, val MAE 1.59, 719 s
+8526.8s 54 [seed1] epoch 15/30, loss 0.594, 413 s
+8526.9s 55 [new_loss] epoch 15/30, loss 1.404, 414 s
+9226.6s 56 [new_loss] epoch 16/30, loss 1.398, val MAE 1.32, 700 s
+9227.1s 57 [seed1] epoch 16/30, loss 0.568, val MAE 1.61, 700 s
+9637.9s 58 [new_loss] epoch 17/30, loss 1.392, 411 s
+9639.5s 59 [seed1] epoch 17/30, loss 0.578, 412 s
+10343.4s 60 [new_loss] epoch 18/30, loss 1.375, val MAE 1.31, 706 s
+10343.8s 61 [seed1] epoch 18/30, loss 0.576, val MAE 1.54, 704 s
+10759.3s 62 [new_loss] epoch 19/30, loss 1.349, 416 s
+10759.7s 63 [seed1] epoch 19/30, loss 0.565, 416 s
+11461.4s 64 [new_loss] epoch 20/30, loss 1.321, val MAE 1.31, 702 s
+11461.4s 65 [seed1] epoch 20/30, loss 0.559, val MAE 1.58, 702 s
+11873.0s 66 [seed1] epoch 21/30, loss 0.555, 412 s
+11874.3s 67 [new_loss] epoch 21/30, loss 1.313, 413 s
+12594.4s 68 [new_loss] epoch 22/30, loss 1.284, val MAE 1.26, 720 s
+12594.4s 69 [seed1] epoch 22/30, loss 0.541, val MAE 1.53, 721 s
+13007.2s 70 [seed1] epoch 23/30, loss 0.550, 413 s
+13009.4s 71 [new_loss] epoch 23/30, loss 1.290, 415 s
+13717.0s 72 [new_loss] epoch 24/30, loss 1.251, val MAE 1.27, 708 s
+13717.1s 73 [seed1] epoch 24/30, loss 0.533, val MAE 1.52, 710 s
+14143.5s 74 [new_loss] epoch 25/30, loss 1.246, 426 s
+14145.0s 75 [seed1] epoch 25/30, loss 0.534, 428 s
+14865.0s 76 [new_loss] epoch 26/30, loss 1.237, val MAE 1.26, 722 s
+14865.1s 77 [seed1] epoch 26/30, loss 0.524, val MAE 1.52, 720 s
+15284.4s 78 [new_loss] epoch 27/30, loss 1.218, 419 s
+15286.6s 79 [seed1] epoch 27/30, loss 0.517, 421 s
+15984.9s 80 [new_loss] epoch 28/30, loss 1.217, val MAE 1.27, 700 s
+15985.4s 81 [seed1] epoch 28/30, loss 0.515, val MAE 1.51, 699 s
+16394.1s 82 [new_loss] epoch 29/30, loss 1.219, 409 s
+16396.1s 83 [seed1] epoch 29/30, loss 0.505, 411 s
+17125.9s 84 [new_loss] epoch 30/30, loss 1.232, val MAE 1.26, 732 s
+17125.9s 85 [new_loss] done in 4.7 h
+17126.1s 86 [seed1] epoch 30/30, loss 0.508, val MAE 1.51, 730 s
+17126.1s 87 [seed1] done in 4.7 h
+17555.2s 88 [lr_0.001] epoch 1/30, loss 3.519, 429 s
+17555.2s 89 [mse] epoch 1/30, loss 1.021, 429 s
+18295.6s 90 [mse] epoch 2/30, loss 0.529, val MAE 2.41, 740 s
+18295.6s 91 [mse] about 4.9 h for this run
+18295.8s 92 [lr_0.001] epoch 2/30, loss 1.058, val MAE 2.37, 741 s
+18295.8s 93 [lr_0.001] about 4.9 h for this run
+18730.8s 94 [lr_0.001] epoch 3/30, loss 0.886, 435 s
+18730.9s 95 [mse] epoch 3/30, loss 0.351, 435 s
+19463.8s 96 [lr_0.001] epoch 4/30, loss 0.852, val MAE 1.91, 733 s
+19464.1s 97 [mse] epoch 4/30, loss 0.321, val MAE 1.68, 733 s
+19881.6s 98 [lr_0.001] epoch 5/30, loss 0.785, 418 s
+19881.6s 99 [mse] epoch 5/30, loss 0.299, 418 s
+20622.7s 100 [mse] epoch 6/30, loss 0.286, val MAE 1.83, 741 s
+20622.9s 101 [lr_0.001] epoch 6/30, loss 0.781, val MAE 1.83, 741 s
+21058.2s 102 [lr_0.001] epoch 7/30, loss 0.751, 435 s
+21058.2s 103 [mse] epoch 7/30, loss 0.270, 436 s
+21786.4s 104 [mse] epoch 8/30, loss 0.263, val MAE 1.38, 728 s
+21786.5s 105 [lr_0.001] epoch 8/30, loss 0.779, val MAE 2.16, 728 s
+22221.4s 106 [lr_0.001] epoch 9/30, loss 0.738, 435 s
+22221.4s 107 [mse] epoch 9/30, loss 0.253, 435 s
+22968.0s 108 [mse] epoch 10/30, loss 0.241, val MAE 1.35, 747 s
+22968.1s 109 [lr_0.001] epoch 10/30, loss 0.704, val MAE 1.64, 747 s
+23403.1s 110 [lr_0.001] epoch 11/30, loss 0.681, 435 s
+23403.1s 111 [mse] epoch 11/30, loss 0.234, 435 s
+24147.5s 112 [mse] epoch 12/30, loss 0.228, val MAE 1.38, 744 s
+24147.8s 113 [lr_0.001] epoch 12/30, loss 0.652, val MAE 2.81, 745 s
+24581.6s 114 [lr_0.001] epoch 13/30, loss 0.640, 434 s
+24581.7s 115 [mse] epoch 13/30, loss 0.221, 434 s
+25305.1s 116 [mse] epoch 14/30, loss 0.209, val MAE 1.33, 723 s
+25305.6s 117 [lr_0.001] epoch 14/30, loss 0.650, val MAE 1.58, 724 s
+25734.4s 118 [lr_0.001] epoch 15/30, loss 0.621, 429 s
+25734.4s 119 [mse] epoch 15/30, loss 0.204, 429 s
+26444.3s 120 [mse] epoch 16/30, loss 0.202, val MAE 1.30, 710 s
+26444.6s 121 [lr_0.001] epoch 16/30, loss 0.623, val MAE 1.69, 710 s
+26869.2s 122 [lr_0.001] epoch 17/30, loss 0.611, 425 s
+26869.2s 123 [mse] epoch 17/30, loss 0.196, 425 s
+27571.0s 124 [mse] epoch 18/30, loss 0.189, val MAE 1.36, 702 s
+27571.2s 125 [lr_0.001] epoch 18/30, loss 0.600, val MAE 2.01, 702 s
+27999.0s 126 [lr_0.001] epoch 19/30, loss 0.611, 428 s
+27999.1s 127 [mse] epoch 19/30, loss 0.183, 428 s
+28717.4s 128 [mse] epoch 20/30, loss 0.173, val MAE 1.26, 718 s
+28717.4s 129 [lr_0.001] epoch 20/30, loss 0.592, val MAE 1.64, 718 s
+29154.3s 130 [lr_0.001] epoch 21/30, loss 0.571, 437 s
+29154.3s 131 [mse] epoch 21/30, loss 0.168, 437 s
+29895.9s 132 [mse] epoch 22/30, loss 0.162, val MAE 1.26, 742 s
+29896.1s 133 [lr_0.001] epoch 22/30, loss 0.553, val MAE 1.57, 742 s
+30326.3s 134 [lr_0.001] epoch 23/30, loss 0.586, 430 s
+30326.3s 135 [mse] epoch 23/30, loss 0.158, 430 s
+31034.7s 136 [mse] epoch 24/30, loss 0.149, val MAE 1.30, 708 s
+31034.7s 137 [lr_0.001] epoch 24/30, loss 0.568, val MAE 1.55, 708 s
+31465.1s 138 [lr_0.001] epoch 25/30, loss 0.566, 430 s
+31465.1s 139 [mse] epoch 25/30, loss 0.145, 430 s
+32176.6s 140 [mse] epoch 26/30, loss 0.142, val MAE 1.30, 712 s
+32177.2s 141 [lr_0.001] epoch 26/30, loss 0.555, val MAE 1.53, 712 s
+32600.7s 142 [lr_0.001] epoch 27/30, loss 0.531, 424 s
+32600.8s 143 [mse] epoch 27/30, loss 0.139, 424 s
+33315.2s 144 [lr_0.001] epoch 28/30, loss 0.537, val MAE 1.54, 714 s
+33315.2s 145 [mse] epoch 28/30, loss 0.138, val MAE 1.28, 714 s
+33741.9s 146 [lr_0.001] epoch 29/30, loss 0.516, 427 s
+33741.9s 147 [mse] epoch 29/30, loss 0.137, 427 s
+34457.5s 148 [mse] epoch 30/30, loss 0.137, val MAE 1.29, 716 s
+34457.5s 149 [mse] done in 4.8 h
+34457.5s 150 [lr_0.001] epoch 30/30, loss 0.540, val MAE 1.54, 716 s
+34457.5s 151 [lr_0.001] done in 4.8 h
+34466.6s 152 finished [0, 0] (0 = no error)
+34469.9s 153 run  val_MAE  median_person  last_epoch  trusted_only             minus_27
+34469.9s 154 27 (seed 0)     1.52           0.78        1.53          1.03 +0.00 [+0.00, +0.00]
+34469.9s 155 seed1     1.56           0.84        1.51          1.06 +0.04 [-0.00, +0.09]
+34469.9s 156 new_loss     1.27           0.64        1.26          0.83 -0.25 [-0.33, -0.19]
+34469.9s 157 lr_0.001     1.54           0.85        1.54          1.06 +0.01 [-0.05, +0.07]
+34469.9s 158 mse     1.29           0.62        1.29          0.85 -0.23 [-0.33, -0.13]
+34469.9s 159 POS on the same windows: 6.53
+35891.5s 160 what  val_MAE             minus_27
+35891.5s 161 27 alone     1.52 +0.00 [+0.00, +0.00]
+35891.5s 162 27, mirrored too     1.51 -0.01 [-0.04, +0.01]
+35891.5s 163 average of 2 seeds     1.53 +0.01 [-0.02, +0.04]
+35891.5s 164 average of 2 seeds, mirrored too     1.50 -0.02 [-0.05, +0.01]
+35891.5s 165 27, sees only the 10 s that are scored     1.63 +0.11 [+0.02, +0.22]
+35891.5s 166 done in 598 min
+35896.7s 167 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+35896.7s 168 cells[i][c] = re.sub('\\\\\|', '|', cell)
+35897.1s 169 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+35897.1s 170 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+35899.3s 171 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+35899.4s 172 [NbConvertApp] Writing 41123 bytes to __notebook__.ipynb
+35901.9s 173 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+35902.8s 174 [NbConvertApp] Writing 403934 bytes to __results__.html

@@ -1,0 +1,21 @@
+            readings camera               model  error  low  high  people
+        all readings  front         final model   1.08 0.72  1.65     119
+        all readings  front  RhythmFormer alone   1.05 0.68  1.61     119
+        all readings  front small network alone   1.12 0.76  1.69     119
+        all readings   left         final model   1.39 1.01  1.96     119
+        all readings   left  RhythmFormer alone   1.75 1.28  2.36     119
+        all readings   left small network alone   1.72 1.29  2.32     119
+        all readings  right         final model   1.55 1.13  2.16     119
+        all readings  right  RhythmFormer alone   1.74 1.28  2.37     119
+        all readings  right small network alone   3.64 2.86  4.57     119
+good finger readings  front         final model   0.58 0.51  0.66     119
+good finger readings  front  RhythmFormer alone   0.57 0.48  0.70     119
+good finger readings  front small network alone   0.65 0.55  0.78     119
+good finger readings   left         final model   0.92 0.80  1.05     119
+good finger readings   left  RhythmFormer alone   1.30 1.02  1.64     119
+good finger readings   left small network alone   1.27 1.04  1.52     119
+good finger readings  right         final model   1.06 0.88  1.27     119
+good finger readings  right  RhythmFormer alone   1.27 1.02  1.54     119
+good finger readings  right small network alone   3.17 2.55  3.87     119
+
+final model: within 5 bpm in 95.8% of the readings, more than 20 off in 1.0%

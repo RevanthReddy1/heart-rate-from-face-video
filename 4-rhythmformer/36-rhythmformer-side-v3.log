@@ -1,0 +1,127 @@
+8.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s 3 0.00s - to python to disable frozen modules.
+8.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s 7 0.00s - to python to disable frozen modules.
+8.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+24.4s 9 /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd | /kaggle/input/notebooks/revanthreddy230/31-rhythmformer-settings-1/rf_settings/new_loss_best.pt | 2 GPU
+161.4s 10 too short: []
+161.4s 11 videos
+161.4s 12 camera  front left right
+161.4s 13 split
+161.4s 14 train     718  714   720
+161.4s 15 val       240  238   240
+196.7s 16 front: finger +0.334 s, clear in 60 of 60 videos
+231.3s 17 left: finger -0.233 s, clear in 47 of 60 videos
+265.5s 18 right: finger -0.167 s, clear in 38 of 60 videos
+265.5s 19 Writing train_side.py
+286.4s 20 network at the start, val MAE front 0.64, left 4.24, right 5.95
+296.2s 21 [front_side] epoch 1/2, loss 2.301, val MAE front 0.70, left 2.69, right 5.62, 20 s
+296.2s 22 [front_side] about 0.0 h for this run
+302.0s 23 [side] epoch 1/2, loss 3.386, val MAE front 0.70, left 2.47, right 5.51, 14 s
+302.0s 24 [side] about 0.0 h for this run
+309.3s 25 [front_side] epoch 2/2, loss 2.350, val MAE front 0.72, left 2.10, right 6.17, 13 s
+309.3s 26 [front_side] done in 0.0 h
+313.8s 27 [side] epoch 2/2, loss 2.691, val MAE front 0.84, left 2.43, right 5.76, 12 s
+313.8s 28 [side] done in 0.0 h
+316.1s 29 finished [0, 0] (0 = no error)
+316.3s 30 camera        run epochs  MAE_start  MAE  last_epoch          minus_start
+316.3s 31 front       side (2, 1)       0.64 0.83        0.84 +0.20 [-0.01, +0.60]
+316.3s 32 front front_side (2, 1)       0.64 0.72        0.72 +0.09 [-0.01, +0.27]
+316.3s 33 left       side (2, 1)       4.24 2.51        2.43 -1.73 [-5.51, +0.33]
+316.3s 34 left front_side (2, 1)       4.24 2.78        2.10 -1.46 [-4.63, +0.25]
+316.3s 35 right       side (2, 1)       5.95 5.82        5.76 -0.13 [-4.03, +3.64]
+316.3s 36 right front_side (2, 1)       5.95 6.47        6.17 +0.52 [-2.92, +4.47]
+316.3s 37 side       side (2, 1)       5.19 4.34        4.27 -0.85 [-4.72, +2.19]
+316.3s 38 side front_side (2, 1)       5.19 4.82        4.34 -0.37 [-3.72, +2.62]
+316.3s 39 side videos, front_side minus side: +0.48 [+0.01, +1.01]
+318.5s 40 ['RF_front_side_best.pt', 'RF_front_side_last.pt', 'RF_side_best.pt', 'RF_side_last.pt', 'front_side_epoch_preds.csv.gz', 'results.csv', 'settings.pkl', 'side_epoch_preds.csv.gz', 'start_windows.csv.gz'] 49 MB
+318.5s 41 the short try worked, 5 min so far
+861.3s 42 network at the start, val MAE front 1.25, left 4.90, right 4.62
+965.2s 43 [front_side] epoch 1/30, loss 2.274, 642 s
+1093.0s 44 [side] epoch 1/30, loss 2.788, 230 s
+1310.3s 45 [front_side] epoch 2/30, loss 2.119, 345 s
+1315.7s 46 [side] epoch 2/30, loss 2.541, 223 s
+1537.9s 47 [side] epoch 3/30, loss 2.448, 222 s
+1642.4s 48 [front_side] epoch 3/30, loss 2.067, 332 s
+1759.8s 49 [side] epoch 4/30, loss 2.300, 222 s
+1968.9s 50 [front_side] epoch 4/30, loss 1.987, 327 s
+2507.5s 51 [side] epoch 5/30, loss 2.229, val MAE front 1.61, left 2.74, right 2.81, 748 s
+2507.5s 52 [side] about 2.7 h for this run
+2584.0s 53 [front_side] epoch 5/30, loss 1.918, val MAE front 1.33, left 2.85, right 2.72, 615 s
+2584.0s 54 [front_side] about 3.8 h for this run
+2764.2s 55 [side] epoch 6/30, loss 2.147, 257 s
+2953.3s 56 [front_side] epoch 6/30, loss 1.866, 369 s
+2995.4s 57 [side] epoch 7/30, loss 2.124, 231 s
+3224.8s 58 [side] epoch 8/30, loss 2.065, 229 s
+3286.5s 59 [front_side] epoch 7/30, loss 1.875, 333 s
+3452.8s 60 [side] epoch 9/30, loss 2.037, 228 s
+3617.4s 61 [front_side] epoch 8/30, loss 1.828, 331 s
+3972.3s 62 [front_side] epoch 9/30, loss 1.792, 355 s
+4186.0s 63 [side] epoch 10/30, loss 1.989, val MAE front 4.88, left 2.57, right 2.50, 733 s
+4414.7s 64 [side] epoch 11/30, loss 1.985, 229 s
+4649.4s 65 [side] epoch 12/30, loss 1.895, 235 s
+4671.3s 66 [front_side] epoch 10/30, loss 1.765, val MAE front 1.30, left 2.58, right 2.51, 699 s
+4881.1s 67 [side] epoch 13/30, loss 1.924, 232 s
+5011.0s 68 [front_side] epoch 11/30, loss 1.732, 340 s
+5109.9s 69 [side] epoch 14/30, loss 1.878, 229 s
+5348.4s 70 [front_side] epoch 12/30, loss 1.709, 337 s
+5687.2s 71 [front_side] epoch 13/30, loss 1.701, 339 s
+5829.6s 72 [side] epoch 15/30, loss 1.857, val MAE front 2.44, left 2.32, right 2.22, 720 s
+6064.5s 73 [front_side] epoch 14/30, loss 1.687, 377 s
+6067.0s 74 [side] epoch 16/30, loss 1.808, 237 s
+6294.4s 75 [side] epoch 17/30, loss 1.811, 227 s
+6524.1s 76 [side] epoch 18/30, loss 1.735, 230 s
+6759.5s 77 [side] epoch 19/30, loss 1.756, 235 s
+6894.0s 78 [front_side] epoch 15/30, loss 1.649, val MAE front 1.29, left 2.59, right 2.47, 829 s
+7270.6s 79 [front_side] epoch 16/30, loss 1.629, 377 s
+7411.8s 80 [side] epoch 20/30, loss 1.731, val MAE front 5.80, left 2.43, right 2.30, 652 s
+7605.2s 81 [front_side] epoch 17/30, loss 1.643, 335 s
+7636.2s 82 [side] epoch 21/30, loss 1.711, 224 s
+7863.3s 83 [side] epoch 22/30, loss 1.727, 227 s
+7939.5s 84 [front_side] epoch 18/30, loss 1.615, 334 s
+8092.1s 85 [side] epoch 23/30, loss 1.674, 229 s
+8274.4s 86 [front_side] epoch 19/30, loss 1.576, 335 s
+8321.2s 87 [side] epoch 24/30, loss 1.651, 229 s
+9075.2s 88 [front_side] epoch 20/30, loss 1.570, val MAE front 1.27, left 2.35, right 2.21, 801 s
+9075.7s 89 [side] epoch 25/30, loss 1.630, val MAE front 11.07, left 2.19, right 2.15, 754 s
+9371.8s 90 [side] epoch 26/30, loss 1.667, 296 s
+9505.2s 91 [front_side] epoch 21/30, loss 1.541, 430 s
+9602.0s 92 [side] epoch 27/30, loss 1.642, 230 s
+9830.4s 93 [side] epoch 28/30, loss 1.606, 228 s
+9839.3s 94 [front_side] epoch 22/30, loss 1.535, 334 s
+10058.3s 95 [side] epoch 29/30, loss 1.612, 228 s
+10171.6s 96 [front_side] epoch 23/30, loss 1.538, 332 s
+10531.5s 97 [front_side] epoch 24/30, loss 1.500, 360 s
+10782.7s 98 [side] epoch 30/30, loss 1.629, val MAE front 9.21, left 2.30, right 2.17, 724 s
+10782.7s 99 [side] done in 2.8 h
+11140.4s 100 [front_side] epoch 25/30, loss 1.497, val MAE front 1.27, left 2.23, right 2.11, 609 s
+11456.6s 101 [front_side] epoch 26/30, loss 1.505, 316 s
+11772.0s 102 [front_side] epoch 27/30, loss 1.471, 315 s
+12087.4s 103 [front_side] epoch 28/30, loss 1.488, 315 s
+12401.5s 104 [front_side] epoch 29/30, loss 1.488, 314 s
+13115.6s 105 [front_side] epoch 30/30, loss 1.502, val MAE front 1.28, left 2.23, right 2.12, 714 s
+13115.6s 106 [front_side] done in 3.6 h
+13123.9s 107 finished [0, 0] (0 = no error)
+13126.5s 108 camera        run   epochs  MAE_start   MAE  last_epoch           minus_start
+13126.5s 109 front       side (25, 25)       1.25 11.07        9.21 +9.82 [+6.72, +13.19]
+13126.5s 110 front front_side (30, 25)       1.25  1.26        1.28  +0.01 [-0.04, +0.08]
+13126.5s 111 left       side (25, 25)       4.90  2.19        2.30  -2.71 [-3.80, -1.78]
+13126.5s 112 left front_side (30, 25)       4.90  2.23        2.23  -2.67 [-3.86, -1.64]
+13126.5s 113 right       side (25, 25)       4.62  2.15        2.17  -2.47 [-3.36, -1.70]
+13126.5s 114 right front_side (30, 25)       4.62  2.16        2.12  -2.46 [-3.37, -1.67]
+13126.5s 115 side       side (25, 25)       4.82  2.18        2.24  -2.64 [-3.43, -1.93]
+13126.5s 116 side front_side (30, 25)       4.82  2.21        2.18  -2.61 [-3.47, -1.84]
+13126.5s 117 side videos, front_side minus side: +0.03 [-0.11, +0.14]
+13128.8s 118 ['RF_front_side_best.pt', 'RF_front_side_last.pt', 'RF_side_best.pt', 'RF_side_last.pt', 'front_side_epoch_preds.csv.gz', 'results.csv', 'settings.pkl', 'side_epoch_preds.csv.gz', 'start_windows.csv.gz'] 52 MB
+13128.8s 119 done in 218 min
+13133.8s 120 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+13133.8s 121 cells[i][c] = re.sub('\\\\\|', '|', cell)
+13134.2s 122 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+13134.2s 123 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+13136.3s 124 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+13136.4s 125 [NbConvertApp] Writing 38983 bytes to __notebook__.ipynb
+13139.0s 126 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+13139.9s 127 [NbConvertApp] Writing 413960 bytes to __results__.html

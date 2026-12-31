@@ -1,0 +1,67 @@
+9.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.3s 3 0.00s - to python to disable frozen modules.
+9.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.2s 7 0.00s - to python to disable frozen modules.
+10.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+23.0s 9 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+23.0s 10 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+23.0s 11 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+23.2s 12 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+23.2s 13 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+23.2s 14 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+23.2s 15 
+23.2s 16 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+23.2s 17 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+23.2s 18 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+63.6s 19 torch 2.11.0+cpu | cpus 4
+64.0s 20 people  videos
+64.0s 21 split camera
+64.0s 22 train front      360     720
+64.0s 23 left       360     360
+64.0s 24 right      360     360
+64.0s 25 val   front      120     240
+64.0s 26 left       120     120
+64.0s 27 right      120     120
+64.3s 28 1920 videos, 1920 already read
+64.3s 29 0.0 hours
+347.5s 30 {'train': 1437, 'val': 480} videos
+347.7s 31 174,673 numbers
+354.8s 32 goes on after round 22
+715.6s 33 [23/40] loss 1.807 (361 s, 0.2 hours since the start)
+1047.9s 34 [24/40] loss 1.790 (332 s, 0.3 hours since the start)
+1412.2s 35 [25/40] loss 1.778 (364 s, 0.4 hours since the start)
+1746.9s 36 [26/40] loss 1.736 (335 s, 0.5 hours since the start)
+2084.9s 37 [27/40] loss 1.732 (338 s, 0.6 hours since the start)
+2419.0s 38 [28/40] loss 1.717 (334 s, 0.7 hours since the start)
+2756.9s 39 [29/40] loss 1.684 (338 s, 0.8 hours since the start)
+3093.6s 40 [30/40] loss 1.692 (337 s, 0.8 hours since the start)
+3427.1s 41 [31/40] loss 1.670 (333 s, 0.9 hours since the start)
+3758.8s 42 [32/40] loss 1.686 (332 s, 1.0 hours since the start)
+4094.2s 43 [33/40] loss 1.676 (335 s, 1.1 hours since the start)
+4429.4s 44 [34/40] loss 1.638 (335 s, 1.2 hours since the start)
+4765.4s 45 [35/40] loss 1.636 (336 s, 1.3 hours since the start)
+5105.1s 46 [36/40] loss 1.630 (340 s, 1.4 hours since the start)
+5459.8s 47 [37/40] loss 1.620 (355 s, 1.5 hours since the start)
+5844.8s 48 [38/40] loss 1.622 (385 s, 1.6 hours since the start)
+6203.0s 49 [39/40] loss 1.592 (358 s, 1.7 hours since the start)
+6539.2s 50 [40/40] loss 1.610 (336 s, 1.8 hours since the start)
+6539.2s 51 training finished
+6769.9s 52 120 validation people, 480 videos, 24000 readings
+6769.9s 53 
+6769.9s 54 camera                 front  left  right  within 5 bpm (%)
+6769.9s 55 this training           1.07  1.61   3.16             94.15
+6769.9s 56 network in the report   1.09  1.70   3.02             94.06
+6771.0s 57 done after 1.9 hours
+6777.7s 58 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6777.7s 59 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6777.9s 60 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6777.9s 61 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6778.9s 62 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6779.0s 63 [NbConvertApp] Writing 150824 bytes to __notebook__.ipynb
+6782.4s 64 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6783.3s 65 [NbConvertApp] Support files will be in __results___files/
+6783.3s 66 [NbConvertApp] Making directory __results___files
+6783.3s 67 [NbConvertApp] Writing 402032 bytes to __results__.html

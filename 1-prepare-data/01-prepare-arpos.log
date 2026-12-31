@@ -1,0 +1,62 @@
+10.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.6s 3 0.00s - to python to disable frozen modules.
+10.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.5s 7 0.00s - to python to disable frozen modules.
+11.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+17.0s 9 ARPOS -> /kaggle/working/arpos | opencv 4.14.0
+19.5s 10 40 items found
+321.7s 11 [1/40] arpos_PIS-256: steps saved: AfterExcersize, Resting1, Resting2 (302 s)
+775.6s 12 [2/40] arpos_PIS-396: steps saved: AfterExcersize, Resting1, Resting2 (454 s)
+1502.9s 13 [3/40] arpos_PIS-396P2: steps saved: AfterExcersize, Resting1, Resting2 (727 s)
+1918.3s 14 [4/40] arpos_PIS-667: steps saved: AfterExcersize, Resting1, Resting2 (415 s)
+2484.0s 15 [5/40] arpos_PIS-1032: steps saved: AfterExcersize, Resting1, Resting2 (566 s)
+2640.2s 16 [6/40] arpos_PIS-1118: steps saved: AfterExcersize, Resting1, Resting2 (156 s)
+3274.0s 17 [7/40] arpos_PIS-1949: steps saved: AfterExcersize, Resting1, Resting2 (634 s)
+4165.0s 18 [8/40] arpos_PIS-2047: steps saved: AfterExcersize, Resting1, Resting2 (891 s)
+5002.5s 19 [9/40] arpos_PIS-2169: steps saved: AfterExcersize, Resting1, Resting2 (837 s)
+5968.6s 20 [10/40] arpos_PIS-2212: steps saved: AfterExcersize, Resting1, Resting2 (966 s)
+7133.6s 21 [11/40] arpos_PIS-2740: steps saved: AfterExcersize, Resting1, Resting2 (1165 s)
+7269.6s 22 [12/40] arpos_PIS-3186: steps saved: AfterExcersize, Resting1, Resting2 (136 s)
+7527.3s 23 [13/40] arpos_PIS-3252: steps saved: AfterExcersize, Resting1, Resting2 (258 s)
+7921.9s 24 [14/40] arpos_PIS-3252P2: steps saved: AfterExcersize, Resting1, Resting2 (395 s)
+8139.7s 25 [15/40] arpos_PIS-3807: steps saved: AfterExcersize, Resting1, Resting2 (218 s)
+8466.4s 26 [16/40] arpos_PIS-4014: steps saved: AfterExcersize, Resting1, Resting2 (327 s)
+8634.8s 27 [17/40] arpos_PIS-4354: steps saved: AfterExcersize, Resting1, Resting2 (168 s)
+8860.8s 28 [18/40] arpos_PIS-4497: steps saved: AfterExcersize, Resting1, Resting2 (226 s)
+9416.5s 29 [19/40] arpos_PIS-4709: steps saved: AfterExcersize, Resting1, Resting2 (556 s)
+9972.4s 30 [20/40] arpos_PIS-5152: steps saved: AfterExcersize, Resting1, Resting2 (556 s)
+10228.8s 31 [21/40] arpos_PIS-5456: steps saved: AfterExcersize, Resting1, Resting2 (256 s)
+10406.4s 32 [22/40] arpos_PIS-5456P2: steps saved: AfterExcersize, Resting1, Resting2 (178 s)
+10742.0s 33 [23/40] arpos_PIS-5868: steps saved: AfterExcersize, Resting1, Resting2 (336 s)
+10969.2s 34 [24/40] arpos_PIS-5868P2: steps saved: AfterExcersize, Resting1, Resting2 (227 s)
+11248.5s 35 [25/40] arpos_PIS-6327: steps saved: AfterExcersize, Resting1, Resting2 (279 s)
+11534.4s 36 [26/40] arpos_PIS-6729: steps saved: AfterExcersize, Resting1, Resting2 (286 s)
+11890.7s 37 [27/40] arpos_PIS-6888: steps saved: AfterExcersize, Resting1, Resting2 (356 s)
+12466.9s 38 [28/40] arpos_PIS-7180: steps saved: AfterExcersize, Resting1, Resting2 (576 s)
+12769.6s 39 [29/40] arpos_PIS-7180P2: steps saved: AfterExcersize, Resting1, Resting2 (303 s)
+12891.3s 40 [30/40] arpos_PIS-7381: steps saved: AfterExcersize, Resting1, Resting2 (122 s)
+13094.6s 41 [31/40] arpos_PIS-7635: steps saved: AfterExcersize, Resting1, Resting2 (203 s)
+13214.3s 42 [32/40] arpos_PIS-7728: steps saved: AfterExcersize, Resting1, Resting2 (120 s)
+13560.2s 43 [33/40] arpos_PIS-7898: steps saved: AfterExcersize, Resting1, Resting2 (346 s)
+14006.9s 44 [34/40] arpos_PIS-8073: steps saved: AfterExcersize, Resting1, Resting2 (447 s)
+14131.6s 45 [35/40] arpos_PIS-8308: steps saved: AfterExcersize, Resting1, Resting2 (125 s)
+14341.0s 46 [36/40] arpos_PIS-8308P2: steps saved: AfterExcersize, Resting1, Resting2 (209 s)
+15075.6s 47 [37/40] arpos_PIS-8343: steps saved: AfterExcersize, Resting1, Resting2 (735 s)
+15407.5s 48 [38/40] arpos_PIS-8531: steps saved: AfterExcersize, Resting1, Resting2 (332 s)
+15841.5s 49 [39/40] arpos_PIS-9167: steps saved: AfterExcersize, Resting1, Resting2 (434 s)
+16086.6s 50 [40/40] arpos_PIS-9219: steps saved: AfterExcersize, Resting1, Resting2 (245 s)
+16086.8s 51 ===== ARPOS =====
+16086.8s 52 saved 120 recordings of 34 people, failed 0, 0.00 GB, 268 min
+16086.8s 53 quick POS check: MAE 10.02 bpm, median 2.98, within 5 bpm 60%
+16086.8s 54 more than 10 bpm off: arpos_PIS-1032_Resting2, arpos_PIS-1118_AfterExcersize, arpos_PIS-2047_AfterExcersize, arpos_PIS-2169_AfterExcersize, arpos_PIS-2212_AfterExcersize, arpos_PIS-2740_AfterExcersize, arpos_PIS-2740_Resting1, arpos_PIS-2740_Resting2, arpos_PIS-3186_AfterExcersize, arpos_PIS-3186_Resting1, arpos_PIS-3807_AfterExcersize, arpos_PIS-396_AfterExcersize, arpos_PIS-396_Resting1, arpos_PIS-396_Resting2, arpos_PIS-4497_AfterExcersize, arpos_PIS-4709_AfterExcersize, arpos_PIS-4709_Resting1, arpos_PIS-5456_AfterExcersize, arpos_PIS-5456_Resting2, arpos_PIS-5868_AfterExcersize
+16090.6s 55 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+16090.6s 56 cells[i][c] = re.sub('\\\\\|', '|', cell)
+16090.8s 57 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+16090.8s 58 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+16091.8s 59 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+16091.9s 60 [NbConvertApp] Writing 70641 bytes to __notebook__.ipynb
+16095.2s 61 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+16096.1s 62 [NbConvertApp] Writing 531937 bytes to __results__.html

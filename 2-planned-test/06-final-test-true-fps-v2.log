@@ -1,0 +1,390 @@
+11.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.0s 3 0.00s - to python to disable frozen modules.
+11.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.9s 7 0.00s - to python to disable frozen modules.
+11.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+24.2s 9 front videos with a wrong frame rate in the file: 356 of 1200
+25.9s 10 /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd /kaggle/input/notebooks/revanthreddy230/01-prepare-ubfc/ubfc | forest {'max_features': 1.0, 'min_leaf': 20} | cpu
+29.7s 11 [1/10] check mcd_1091_after
+32.2s 12 [2/10] check mcd_1091_before
+36.2s 13 [3/10] check mcd_1156_after
+40.6s 14 [4/10] check mcd_1156_before
+44.4s 15 [5/10] check mcd_1181_after
+47.7s 16 [6/10] check mcd_1181_before
+50.8s 17 [7/10] check mcd_1314_after
+53.9s 18 [8/10] check mcd_1314_before
+57.9s 19 [9/10] check mcd_1414_after
+62.1s 20 [10/10] check mcd_1414_before
+62.3s 21 forest and POS vs 03: largest difference 0.0000 bpm
+63.7s 22 TSCAN vs 04 (epoch 48): 100.0% of 105 windows within 0.5 bpm
+64.7s 23 CNN vs 04 (epoch 23): 100.0% of 105 windows within 0.5 bpm
+68.1s 24 [1/280] MCD mcd_1099_after: 50 windows, 3.2 s
+71.2s 25 [2/280] MCD mcd_1099_before: 50 windows, 3.1 s
+74.8s 26 [3/280] MCD mcd_1180_after: 52 windows, 3.6 s
+79.2s 27 [4/280] MCD mcd_1180_before: 52 windows, 4.4 s
+82.4s 28 [5/280] MCD mcd_1213_after: 50 windows, 3.2 s
+85.5s 29 [6/280] MCD mcd_1213_before: 50 windows, 3.1 s
+88.5s 30 [7/280] MCD mcd_1217_after: 50 windows, 3.1 s
+91.6s 31 [8/280] MCD mcd_1217_before: 50 windows, 3.1 s
+96.2s 32 [9/280] MCD mcd_1234_after: 52 windows, 4.4 s
+100.4s 33 [10/280] MCD mcd_1234_before: 52 windows, 4.3 s
+103.5s 34 [11/280] MCD mcd_1259_after: 50 windows, 3.1 s
+106.5s 35 [12/280] MCD mcd_1259_before: 50 windows, 3.0 s
+109.6s 36 [13/280] MCD mcd_1275_after: 40 windows, 3.1 s
+112.7s 37 [14/280] MCD mcd_1275_before: 40 windows, 3.1 s
+115.9s 38 [15/280] MCD mcd_1292_after: 50 windows, 3.2 s
+119.0s 39 [16/280] MCD mcd_1292_before: 50 windows, 3.1 s
+122.8s 40 [17/280] MCD mcd_1362_after: 50 windows, 3.8 s
+126.2s 41 [18/280] MCD mcd_1362_before: 40 windows, 3.4 s
+129.3s 42 [19/280] MCD mcd_1399_after: 50 windows, 3.1 s
+132.4s 43 [20/280] MCD mcd_1399_before: 50 windows, 3.1 s
+136.3s 44 [21/280] MCD mcd_1477_after: 50 windows, 3.9 s
+141.8s 45 [22/280] MCD mcd_1477_before: 50 windows, 5.4 s
+144.9s 46 [23/280] MCD mcd_1589_after: 50 windows, 3.2 s
+148.2s 47 [24/280] MCD mcd_1589_before: 50 windows, 3.3 s
+151.9s 48 [25/280] MCD mcd_1922_after: 38 windows, 3.7 s
+155.5s 49 [26/280] MCD mcd_1922_before: 38 windows, 3.6 s
+160.4s 50 [27/280] MCD mcd_1973_after: 52 windows, 4.9 s
+163.8s 51 [28/280] MCD mcd_1973_before: 40 windows, 3.4 s
+167.8s 52 [29/280] MCD mcd_2003_after: 50 windows, 4.0 s
+171.7s 53 [30/280] MCD mcd_2003_before: 50 windows, 3.9 s
+174.8s 54 [31/280] MCD mcd_2246_before: 50 windows, 3.2 s
+178.9s 55 [32/280] MCD mcd_2284_after: 50 windows, 4.1 s
+183.0s 56 [33/280] MCD mcd_2284_before: 50 windows, 4.2 s
+185.7s 57 [34/280] MCD mcd_2445_after: 38 windows, 2.7 s
+189.3s 58 [35/280] MCD mcd_2445_before: 50 windows, 3.6 s
+192.6s 59 [36/280] MCD mcd_2527_after: 38 windows, 3.3 s
+197.1s 60 [37/280] MCD mcd_2527_before: 50 windows, 4.6 s
+201.8s 61 [38/280] MCD mcd_2732_after: 50 windows, 4.7 s
+206.1s 62 [39/280] MCD mcd_2732_before: 50 windows, 4.3 s
+209.2s 63 [40/280] MCD mcd_2801_after: 50 windows, 3.1 s
+212.4s 64 [41/280] MCD mcd_2801_before: 50 windows, 3.2 s
+215.5s 65 [42/280] MCD mcd_2895_after: 50 windows, 3.2 s
+218.6s 66 [43/280] MCD mcd_2895_before: 50 windows, 3.1 s
+221.9s 67 [44/280] MCD mcd_2967_after: 50 windows, 3.2 s
+225.1s 68 [45/280] MCD mcd_2967_before: 50 windows, 3.2 s
+227.9s 69 [46/280] MCD mcd_2968_after: 38 windows, 2.8 s
+230.7s 70 [47/280] MCD mcd_2968_before: 38 windows, 2.8 s
+234.2s 71 [48/280] MCD mcd_3096_after: 50 windows, 3.6 s
+238.6s 72 [49/280] MCD mcd_3096_before: 50 windows, 4.3 s
+241.8s 73 [50/280] MCD mcd_3326_after: 50 windows, 3.2 s
+245.0s 74 [51/280] MCD mcd_3326_before: 50 windows, 3.2 s
+248.0s 75 [52/280] MCD mcd_3351_after: 50 windows, 3.1 s
+251.1s 76 [53/280] MCD mcd_3351_before: 50 windows, 3.1 s
+254.3s 77 [54/280] MCD mcd_3385_after: 40 windows, 3.2 s
+258.1s 78 [55/280] MCD mcd_3385_before: 50 windows, 3.8 s
+261.2s 79 [56/280] MCD mcd_3465_after: 50 windows, 3.1 s
+264.4s 80 [57/280] MCD mcd_3465_before: 50 windows, 3.2 s
+268.6s 81 [58/280] MCD mcd_3526_after: 50 windows, 4.2 s
+272.5s 82 [59/280] MCD mcd_3526_before: 50 windows, 3.9 s
+275.5s 83 [60/280] MCD mcd_3529_after: 50 windows, 3.0 s
+278.7s 84 [61/280] MCD mcd_3529_before: 50 windows, 3.2 s
+282.9s 85 [62/280] MCD mcd_3557_after: 52 windows, 4.2 s
+287.7s 86 [63/280] MCD mcd_3557_before: 52 windows, 4.7 s
+291.7s 87 [64/280] MCD mcd_3571_after: 50 windows, 4.0 s
+295.6s 88 [65/280] MCD mcd_3571_before: 50 windows, 4.0 s
+300.2s 89 [66/280] MCD mcd_3699_after: 50 windows, 4.5 s
+304.4s 90 [67/280] MCD mcd_3699_before: 50 windows, 4.2 s
+307.6s 91 [68/280] MCD mcd_3732_after: 38 windows, 3.2 s
+310.4s 92 [69/280] MCD mcd_3732_before: 38 windows, 2.8 s
+313.4s 93 [70/280] MCD mcd_3780_after: 38 windows, 3.0 s
+316.5s 94 [71/280] MCD mcd_3780_before: 38 windows, 3.1 s
+320.7s 95 [72/280] MCD mcd_3783_after: 50 windows, 4.2 s
+324.7s 96 [73/280] MCD mcd_3783_before: 50 windows, 4.0 s
+327.8s 97 [74/280] MCD mcd_3930_after: 50 windows, 3.1 s
+330.9s 98 [75/280] MCD mcd_3930_before: 50 windows, 3.1 s
+334.2s 99 [76/280] MCD mcd_3962_after: 50 windows, 3.2 s
+337.2s 100 [77/280] MCD mcd_3962_before: 50 windows, 3.1 s
+340.4s 101 [78/280] MCD mcd_4087_after: 50 windows, 3.2 s
+343.5s 102 [79/280] MCD mcd_4087_before: 50 windows, 3.1 s
+347.4s 103 [80/280] MCD mcd_4173_after: 50 windows, 3.9 s
+350.7s 104 [81/280] MCD mcd_4173_before: 50 windows, 3.2 s
+354.9s 105 [82/280] MCD mcd_4179_after: 50 windows, 4.3 s
+358.7s 106 [83/280] MCD mcd_4179_before: 50 windows, 3.7 s
+361.8s 107 [84/280] MCD mcd_4211_after: 50 windows, 3.1 s
+364.8s 108 [85/280] MCD mcd_4211_before: 50 windows, 3.1 s
+367.9s 109 [86/280] MCD mcd_4434_after: 38 windows, 3.1 s
+370.6s 110 [87/280] MCD mcd_4434_before: 38 windows, 2.7 s
+373.7s 111 [88/280] MCD mcd_4571_after: 38 windows, 3.2 s
+378.1s 112 [89/280] MCD mcd_4571_before: 50 windows, 4.4 s
+381.3s 113 [90/280] MCD mcd_4610_after: 50 windows, 3.2 s
+384.4s 114 [91/280] MCD mcd_4610_before: 50 windows, 3.1 s
+387.6s 115 [92/280] MCD mcd_4617_after: 50 windows, 3.1 s
+390.6s 116 [93/280] MCD mcd_4617_before: 50 windows, 3.1 s
+395.8s 117 [94/280] MCD mcd_4754_after: 50 windows, 5.2 s
+400.2s 118 [95/280] MCD mcd_4754_before: 50 windows, 4.4 s
+403.4s 119 [96/280] MCD mcd_4784_after: 38 windows, 3.2 s
+406.9s 120 [97/280] MCD mcd_4784_before: 38 windows, 3.5 s
+409.4s 121 [98/280] MCD mcd_4822_after: 38 windows, 2.5 s
+411.9s 122 [99/280] MCD mcd_4822_before: 38 windows, 2.5 s
+412.0s 123 [100/280] mcd_4952_after: left out, the finger signal is flat
+412.2s 124 [101/280] mcd_4952_before: left out, the finger signal is flat
+416.0s 125 [102/280] MCD mcd_5096_after: 50 windows, 3.8 s
+420.1s 126 [103/280] MCD mcd_5096_before: 50 windows, 4.1 s
+423.2s 127 [104/280] MCD mcd_5125_after: 50 windows, 3.1 s
+426.4s 128 [105/280] MCD mcd_5125_before: 50 windows, 3.2 s
+429.5s 129 [106/280] MCD mcd_5237_after: 50 windows, 3.1 s
+432.6s 130 [107/280] MCD mcd_5237_before: 50 windows, 3.1 s
+435.8s 131 [108/280] MCD mcd_5287_after: 40 windows, 3.2 s
+439.2s 132 [109/280] MCD mcd_5287_before: 40 windows, 3.3 s
+442.2s 133 [110/280] MCD mcd_5292_after: 50 windows, 3.1 s
+445.3s 134 [111/280] MCD mcd_5292_before: 50 windows, 3.1 s
+448.5s 135 [112/280] MCD mcd_5307_after: 50 windows, 3.2 s
+451.7s 136 [113/280] MCD mcd_5307_before: 50 windows, 3.2 s
+456.0s 137 [114/280] MCD mcd_5353_after: 50 windows, 4.3 s
+460.4s 138 [115/280] MCD mcd_5353_before: 50 windows, 4.4 s
+464.8s 139 [116/280] MCD mcd_5507_after: 50 windows, 4.5 s
+468.0s 140 [117/280] MCD mcd_5507_before: 38 windows, 3.2 s
+472.1s 141 [118/280] MCD mcd_5562_after: 50 windows, 4.1 s
+474.8s 142 [119/280] MCD mcd_5562_before: 38 windows, 2.7 s
+477.9s 143 [120/280] MCD mcd_5676_after: 50 windows, 3.1 s
+481.1s 144 [121/280] MCD mcd_5676_before: 50 windows, 3.1 s
+484.2s 145 [122/280] MCD mcd_5719_after: 50 windows, 3.1 s
+487.3s 146 [123/280] MCD mcd_5719_before: 50 windows, 3.1 s
+491.5s 147 [124/280] MCD mcd_5721_after: 50 windows, 4.2 s
+495.1s 148 [125/280] MCD mcd_5721_before: 50 windows, 3.6 s
+498.3s 149 [126/280] MCD mcd_5734_after: 38 windows, 3.2 s
+501.8s 150 [127/280] MCD mcd_5734_before: 38 windows, 3.5 s
+504.9s 151 [128/280] MCD mcd_5796_after: 50 windows, 3.1 s
+508.0s 152 [129/280] MCD mcd_5796_before: 50 windows, 3.1 s
+511.6s 153 [130/280] MCD mcd_5800_after: 50 windows, 3.6 s
+515.6s 154 [131/280] MCD mcd_5800_before: 50 windows, 4.0 s
+518.6s 155 [132/280] MCD mcd_5860_after: 40 windows, 3.0 s
+522.0s 156 [133/280] MCD mcd_5860_before: 40 windows, 3.3 s
+525.7s 157 [134/280] MCD mcd_5938_after: 52 windows, 3.7 s
+529.6s 158 [135/280] MCD mcd_5938_before: 50 windows, 3.9 s
+532.6s 159 [136/280] MCD mcd_6042_after: 38 windows, 3.0 s
+536.1s 160 [137/280] MCD mcd_6042_before: 40 windows, 3.5 s
+539.7s 161 [138/280] MCD mcd_6082_after: 38 windows, 3.7 s
+542.9s 162 [139/280] MCD mcd_6082_before: 38 windows, 3.1 s
+547.4s 163 [140/280] MCD mcd_6097_after: 52 windows, 4.5 s
+551.6s 164 [141/280] MCD mcd_6097_before: 52 windows, 4.2 s
+554.6s 165 [142/280] MCD mcd_6137_after: 50 windows, 3.0 s
+557.6s 166 [143/280] MCD mcd_6137_before: 50 windows, 3.0 s
+560.6s 167 [144/280] MCD mcd_6255_after: 50 windows, 3.0 s
+563.6s 168 [145/280] MCD mcd_6255_before: 50 windows, 3.1 s
+566.6s 169 [146/280] MCD mcd_6277_after: 50 windows, 3.0 s
+569.6s 170 [147/280] MCD mcd_6277_before: 50 windows, 3.0 s
+573.7s 171 [148/280] MCD mcd_6334_after: 50 windows, 4.1 s
+577.8s 172 [149/280] MCD mcd_6334_before: 50 windows, 4.1 s
+580.8s 173 [150/280] MCD mcd_6397_after: 50 windows, 3.0 s
+583.8s 174 [151/280] MCD mcd_6397_before: 50 windows, 3.0 s
+586.9s 175 [152/280] MCD mcd_6401_after: 50 windows, 3.1 s
+589.8s 176 [153/280] MCD mcd_6401_before: 50 windows, 3.0 s
+593.4s 177 [154/280] MCD mcd_6503_after: 52 windows, 3.5 s
+596.5s 178 [155/280] MCD mcd_6503_before: 40 windows, 3.1 s
+599.9s 179 [156/280] MCD mcd_6537_after: 38 windows, 3.4 s
+604.4s 180 [157/280] MCD mcd_6537_before: 50 windows, 4.5 s
+607.8s 181 [158/280] MCD mcd_6631_after: 50 windows, 3.4 s
+611.4s 182 [159/280] MCD mcd_6631_before: 50 windows, 3.6 s
+614.0s 183 [160/280] MCD mcd_6678_after: 38 windows, 2.6 s
+616.5s 184 [161/280] MCD mcd_6678_before: 38 windows, 2.5 s
+619.6s 185 [162/280] MCD mcd_6731_after: 50 windows, 3.2 s
+622.8s 186 [163/280] MCD mcd_6731_before: 50 windows, 3.1 s
+625.9s 187 [164/280] MCD mcd_6782_after: 50 windows, 3.2 s
+628.9s 188 [165/280] MCD mcd_6782_before: 50 windows, 3.0 s
+632.8s 189 [166/280] MCD mcd_6856_after: 52 windows, 3.9 s
+636.5s 190 [167/280] MCD mcd_6856_before: 52 windows, 3.7 s
+639.5s 191 [168/280] MCD mcd_6880_after: 50 windows, 3.0 s
+642.5s 192 [169/280] MCD mcd_6880_before: 50 windows, 3.0 s
+646.8s 193 [170/280] MCD mcd_6974_after: 38 windows, 4.2 s
+651.2s 194 [171/280] MCD mcd_6974_before: 50 windows, 4.4 s
+653.9s 195 [172/280] MCD mcd_7151_after: 38 windows, 2.7 s
+657.2s 196 [173/280] MCD mcd_7151_before: 38 windows, 3.3 s
+659.7s 197 [174/280] MCD mcd_7187_after: 38 windows, 2.5 s
+662.2s 198 [175/280] MCD mcd_7187_before: 38 windows, 2.5 s
+666.6s 199 [176/280] MCD mcd_7248_after: 52 windows, 4.4 s
+670.5s 200 [177/280] MCD mcd_7248_before: 50 windows, 3.9 s
+670.7s 201 [178/280] mcd_7412_after: left out, the finger signal is flat
+674.6s 202 [179/280] MCD mcd_7412_before: 50 windows, 3.9 s
+678.2s 203 [180/280] MCD mcd_7514_after: 50 windows, 3.6 s
+682.3s 204 [181/280] MCD mcd_7514_before: 50 windows, 4.1 s
+685.4s 205 [182/280] MCD mcd_7520_after: 50 windows, 3.1 s
+688.3s 206 [183/280] MCD mcd_7520_before: 50 windows, 3.0 s
+691.4s 207 [184/280] MCD mcd_7542_after: 50 windows, 3.0 s
+694.3s 208 [185/280] MCD mcd_7542_before: 50 windows, 2.9 s
+697.3s 209 [186/280] MCD mcd_7576_after: 50 windows, 2.9 s
+700.3s 210 [187/280] MCD mcd_7576_before: 50 windows, 3.0 s
+703.2s 211 [188/280] MCD mcd_7598_before: 38 windows, 2.9 s
+707.7s 212 [189/280] MCD mcd_7736_after: 50 windows, 4.5 s
+711.2s 213 [190/280] MCD mcd_7736_before: 50 windows, 3.5 s
+715.1s 214 [191/280] MCD mcd_7878_after: 40 windows, 3.9 s
+718.2s 215 [192/280] MCD mcd_7878_before: 40 windows, 3.1 s
+721.4s 216 [193/280] MCD mcd_7889_after: 38 windows, 3.1 s
+725.2s 217 [194/280] MCD mcd_7889_before: 40 windows, 3.8 s
+728.3s 218 [195/280] MCD mcd_7927_after: 50 windows, 3.1 s
+731.4s 219 [196/280] MCD mcd_7927_before: 50 windows, 3.1 s
+734.5s 220 [197/280] MCD mcd_7959_after: 50 windows, 3.1 s
+737.5s 221 [198/280] MCD mcd_7959_before: 50 windows, 3.0 s
+740.7s 222 [199/280] MCD mcd_8009_after: 50 windows, 3.2 s
+743.8s 223 [200/280] MCD mcd_8009_before: 50 windows, 3.1 s
+747.7s 224 [201/280] MCD mcd_8381_after: 50 windows, 3.9 s
+751.9s 225 [202/280] MCD mcd_8381_before: 52 windows, 4.2 s
+755.3s 226 [203/280] MCD mcd_8490_after: 38 windows, 3.4 s
+759.8s 227 [204/280] MCD mcd_8490_before: 50 windows, 4.4 s
+763.0s 228 [205/280] MCD mcd_8514_after: 50 windows, 3.3 s
+766.7s 229 [206/280] MCD mcd_8514_before: 50 windows, 3.7 s
+769.9s 230 [207/280] MCD mcd_8555_after: 38 windows, 3.2 s
+772.9s 231 [208/280] MCD mcd_8555_before: 38 windows, 3.0 s
+776.4s 232 [209/280] MCD mcd_8772_after: 50 windows, 3.5 s
+779.8s 233 [210/280] MCD mcd_8772_before: 50 windows, 3.4 s
+783.1s 234 [211/280] MCD mcd_8834_after: 50 windows, 3.3 s
+786.0s 235 [212/280] MCD mcd_8834_before: 50 windows, 2.9 s
+788.8s 236 [213/280] MCD mcd_8897_after: 40 windows, 2.8 s
+793.3s 237 [214/280] MCD mcd_8897_before: 52 windows, 4.5 s
+795.9s 238 [215/280] MCD mcd_9028_after: 38 windows, 2.5 s
+798.3s 239 [216/280] MCD mcd_9028_before: 38 windows, 2.4 s
+800.8s 240 [217/280] MCD mcd_9153_after: 38 windows, 2.5 s
+803.4s 241 [218/280] MCD mcd_9153_before: 38 windows, 2.6 s
+806.9s 242 [219/280] MCD mcd_9229_after: 38 windows, 3.5 s
+811.5s 243 [220/280] MCD mcd_9229_before: 50 windows, 4.6 s
+814.6s 244 [221/280] MCD mcd_9292_after: 50 windows, 3.1 s
+817.8s 245 [222/280] MCD mcd_9292_before: 50 windows, 3.1 s
+820.8s 246 [223/280] MCD mcd_9308_after: 50 windows, 3.1 s
+824.0s 247 [224/280] MCD mcd_9308_before: 50 windows, 3.1 s
+829.4s 248 [225/280] MCD mcd_9401_after: 50 windows, 5.5 s
+833.1s 249 [226/280] MCD mcd_9401_before: 38 windows, 3.7 s
+836.3s 250 [227/280] MCD mcd_9620_after: 50 windows, 3.2 s
+839.4s 251 [228/280] MCD mcd_9620_before: 50 windows, 3.1 s
+843.3s 252 [229/280] MCD mcd_9640_after: 52 windows, 3.9 s
+846.6s 253 [230/280] MCD mcd_9640_before: 40 windows, 3.3 s
+851.4s 254 [231/280] MCD mcd_9715_after: 52 windows, 4.8 s
+855.8s 255 [232/280] MCD mcd_9715_before: 52 windows, 4.4 s
+859.0s 256 [233/280] MCD mcd_9753_after: 50 windows, 3.1 s
+862.1s 257 [234/280] MCD mcd_9753_before: 50 windows, 3.1 s
+865.1s 258 [235/280] MCD mcd_9869_after: 50 windows, 3.1 s
+868.2s 259 [236/280] MCD mcd_9869_before: 50 windows, 3.1 s
+872.1s 260 [237/280] MCD mcd_9980_after: 50 windows, 3.9 s
+875.4s 261 [238/280] MCD mcd_9980_before: 50 windows, 3.3 s
+882.9s 262 [239/280] UBFC subject1: 44 windows, 7.5 s
+892.0s 263 [240/280] UBFC subject10: 58 windows, 9.1 s
+901.0s 264 [241/280] UBFC subject11: 58 windows, 9.0 s
+909.7s 265 [242/280] UBFC subject12: 59 windows, 8.7 s
+919.0s 266 [243/280] UBFC subject13: 58 windows, 9.3 s
+928.3s 267 [244/280] UBFC subject14: 59 windows, 9.3 s
+937.4s 268 [245/280] UBFC subject15: 58 windows, 9.1 s
+946.4s 269 [246/280] UBFC subject16: 59 windows, 9.0 s
+955.6s 270 [247/280] UBFC subject17: 59 windows, 9.3 s
+964.9s 271 [248/280] UBFC subject18: 58 windows, 9.3 s
+973.6s 272 [249/280] UBFC subject20: 58 windows, 8.7 s
+982.4s 273 [250/280] UBFC subject22: 58 windows, 8.8 s
+991.2s 274 [251/280] UBFC subject23: 58 windows, 8.7 s
+999.8s 275 [252/280] UBFC subject24: 60 windows, 8.6 s
+1006.2s 276 [253/280] UBFC subject25: 53 windows, 6.4 s
+1013.2s 277 [254/280] UBFC subject26: 55 windows, 7.0 s
+1019.9s 278 [255/280] UBFC subject27: 53 windows, 6.7 s
+1028.8s 279 [256/280] UBFC subject3: 51 windows, 8.8 s
+1037.8s 280 [257/280] UBFC subject30: 58 windows, 9.0 s
+1046.6s 281 [258/280] UBFC subject31: 58 windows, 8.8 s
+1056.6s 282 [259/280] UBFC subject32: 58 windows, 10.1 s
+1065.2s 283 [260/280] UBFC subject33: 59 windows, 8.5 s
+1074.7s 284 [261/280] UBFC subject34: 58 windows, 9.5 s
+1083.8s 285 [262/280] UBFC subject35: 59 windows, 9.1 s
+1092.5s 286 [263/280] UBFC subject36: 59 windows, 8.7 s
+1101.5s 287 [264/280] UBFC subject37: 58 windows, 9.0 s
+1111.5s 288 [265/280] UBFC subject38: 59 windows, 10.0 s
+1120.4s 289 [266/280] UBFC subject39: 59 windows, 8.8 s
+1126.3s 290 [267/280] UBFC subject4: 36 windows, 6.0 s
+1135.3s 291 [268/280] UBFC subject40: 58 windows, 9.0 s
+1144.3s 292 [269/280] UBFC subject41: 58 windows, 9.0 s
+1153.3s 293 [270/280] UBFC subject42: 59 windows, 8.9 s
+1162.0s 294 [271/280] UBFC subject43: 60 windows, 8.7 s
+1170.8s 295 [272/280] UBFC subject44: 58 windows, 8.8 s
+1179.5s 296 [273/280] UBFC subject45: 58 windows, 8.7 s
+1188.3s 297 [274/280] UBFC subject46: 59 windows, 8.8 s
+1197.4s 298 [275/280] UBFC subject47: 58 windows, 9.1 s
+1206.4s 299 [276/280] UBFC subject48: 58 windows, 9.0 s
+1215.7s 300 [277/280] UBFC subject49: 58 windows, 9.3 s
+1222.5s 301 [278/280] UBFC subject5: 42 windows, 6.8 s
+1231.0s 302 [279/280] UBFC subject8: 58 windows, 8.6 s
+1239.8s 303 [280/280] UBFC subject9: 58 windows, 8.7 s
+1372.1s 304 MCD test 119 people / 11112 windows, UBFC 42 / 2379, train+val forest on 480 people, 0 failed, 3 without a finger signal ['mcd_4952_after', 'mcd_4952_before', 'mcd_7412_after'], 22 min
+1385.3s 305 method  MAE  MAE_lo  MAE_hi  RMSE    r  bias  n_people  n_windows
+1385.3s 306 FOREST 3.39    2.68    4.23  8.48 0.82  0.56       119      11112
+1385.3s 307 GREEN 7.65    6.41    9.00 16.96 0.49 -5.28       119      11112
+1385.3s 308 POS 5.44    4.24    6.79 14.45 0.59 -1.76       119      11112
+1385.3s 309 CHROM 8.55    7.28    9.92 18.48 0.50  0.25       119      11112
+1385.3s 310 ICA 8.34    6.94    9.84 17.96 0.48 -3.89       119      11112
+1385.3s 311 FOREST_TV 3.31    2.62    4.13  8.30 0.83  0.56       119      11112
+1385.3s 312 compare  diff    lo    hi
+1385.3s 313 FOREST - GREEN -4.26 -5.23 -3.33
+1385.3s 314 FOREST - POS -2.06 -2.93 -1.28
+1385.3s 315 FOREST - CHROM -5.17 -6.22 -4.16
+1385.3s 316 FOREST - ICA -4.95 -6.18 -3.81
+1385.3s 317 FOREST_TV - GREEN -4.34 -5.32 -3.39
+1385.3s 318 FOREST_TV - POS -2.14 -3.02 -1.36
+1385.3s 319 FOREST_TV - CHROM -5.25 -6.30 -4.25
+1385.3s 320 FOREST_TV - ICA -5.03 -6.25 -3.90
+1386.1s 321 H1 forest - POS: -2.06 [-2.93, -1.28], n=119, p 0.0001, Holm 0.0003 -> supported
+1386.1s 322 H2 POS after - rest: +1.39 [+0.10, +2.83], n=116, p 0.0169, Holm 0.0169 -> supported
+1386.1s 323 H3 (forest - POS) after - rest: -1.19 [-2.03, -0.37], n=116, p 0.0018, Holm 0.0036 -> supported
+1387.8s 324 condition
+1387.8s 325 after     84.7
+1387.8s 326 before    79.3
+1387.8s 327 (116 people)
+1387.8s 328 FOREST rest 3.32, after 3.52, after - rest +0.20 [-0.67, +1.35]
+1387.8s 329 GREEN rest 7.02, after 8.28, after - rest +1.26 [-0.23, +2.86]
+1387.8s 330 POS rest 4.77, after 6.15, after - rest +1.39 [+0.14, +2.84]
+1387.8s 331 CHROM rest 7.44, after 9.67, after - rest +2.24 [+0.86, +3.77]
+1387.8s 332 ICA rest 7.36, after 9.25, after - rest +1.88 [+0.35, +3.49]
+1387.8s 333 FOREST - POS rest -1.45, after -2.64, after - rest -1.19 [-2.06, -0.41]
+1387.8s 334 heart-rate rise: median +4.4 bpm; Spearman rise vs error change: POS +0.17 (p 0.063), forest -0.01 (p 0.907)
+1390.4s 335 method  MAE  MAE_lo  MAE_hi    r  bias  n_people  n_windows
+1390.4s 336 FOREST 2.75    2.08    3.54 0.95  1.06        42       2379
+1390.4s 337 GREEN 6.23    3.57    9.71 0.67 -4.46        42       2379
+1390.4s 338 POS 1.20    0.73    1.76 0.96 -0.61        42       2379
+1390.4s 339 CHROM 1.17    0.72    1.71 0.97 -0.56        42       2379
+1390.4s 340 ICA 4.60    2.55    7.20 0.70 -1.30        42       2379
+1390.4s 341 FOREST_TV 2.07    1.53    2.77 0.97  0.13        42       2379
+1390.4s 342 compare  diff    lo    hi
+1390.4s 343 FOREST - GREEN -3.48 -6.74 -0.82
+1390.4s 344 FOREST - POS  1.55  0.76  2.47
+1390.4s 345 FOREST - CHROM  1.58  0.76  2.52
+1390.4s 346 FOREST - ICA -1.85 -4.44  0.34
+1390.4s 347 FOREST_TV - GREEN -4.17 -7.13 -1.78
+1390.4s 348 FOREST_TV - POS  0.87  0.21  1.64
+1390.4s 349 FOREST_TV - CHROM  0.90  0.26  1.67
+1390.4s 350 FOREST_TV - ICA -2.53 -5.06 -0.46
+1400.0s 351 MCD (119 people, 2196 windows)
+1400.0s 352 method   MAE  MAE_lo  MAE_hi    r  bias
+1400.0s 353 TSCAN  4.69    3.49    6.03 0.64 -3.20
+1400.0s 354 CNN 10.92    8.96   13.04 0.38 -8.97
+1400.0s 355 POS20  6.91    5.26    8.76 0.50 -2.44
+1400.0s 356 POS  6.91    5.26    8.76 0.50 -2.44
+1400.0s 357 FOREST  4.32    3.35    5.40 0.76  0.30
+1400.0s 358 compare  diff    lo    hi
+1400.0s 359 TSCAN - POS -2.23 -3.57 -0.95
+1400.0s 360 TSCAN - FOREST  0.37 -0.64  1.41
+1400.0s 361 CNN - POS  4.01  2.13  5.90
+1400.0s 362 CNN - FOREST  6.61  4.85  8.47
+1400.0s 363 TSCAN - CNN -6.24 -7.85 -4.73
+1408.5s 364 UBFC (42 people, 2376 windows)
+1408.5s 365 method  MAE  MAE_lo  MAE_hi    r  bias
+1408.5s 366 TSCAN 2.17    1.28    3.26 0.91 -1.45
+1408.5s 367 CNN 2.62    1.65    3.72 0.88 -1.50
+1408.5s 368 POS 1.20    0.75    1.76 0.96 -0.61
+1408.5s 369 FOREST 2.75    2.06    3.54 0.95  1.06
+1408.5s 370 compare  diff    lo   hi
+1408.5s 371 TSCAN - POS  0.97  0.12 2.01
+1408.5s 372 TSCAN - FOREST -0.58 -1.70 0.67
+1408.5s 373 CNN - POS  1.42  0.37 2.58
+1408.5s 374 CNN - FOREST -0.13 -1.27 1.00
+1408.5s 375 TSCAN - CNN -0.45 -1.44 0.49
+1413.8s 376 MCD test, first 20 s (116 people)
+1413.8s 377 TSCAN rest 4.15, after 5.32, after - rest +1.17 [-0.89, +3.43]
+1413.8s 378 CNN rest 9.40, after 12.94, after - rest +3.55 [+1.13, +6.05]
+1413.8s 379 POS rest 6.02, after 7.84, after - rest +1.83 [-0.16, +3.95]
+1413.8s 380 FOREST rest 3.94, after 4.79, after - rest +0.85 [-0.55, +2.35]
+1413.8s 381 TSCAN - POS rest -1.87, after -2.52, after - rest -0.65 [-2.82, +1.47]
+1413.8s 382 23 min
+1418.6s 383 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1418.6s 384 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1418.8s 385 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1418.8s 386 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1419.8s 387 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1419.9s 388 [NbConvertApp] Writing 48796 bytes to __notebook__.ipynb
+1423.3s 389 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1424.1s 390 [NbConvertApp] Writing 394806 bytes to __results__.html

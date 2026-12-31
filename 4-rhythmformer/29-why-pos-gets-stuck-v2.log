@@ -1,0 +1,101 @@
+9.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.3s 3 0.00s - to python to disable frozen modules.
+9.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.1s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.1s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.1s 7 0.00s - to python to disable frozen modules.
+10.1s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.4s 9 /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd | 958 recordings, 0 without movement data or colour signal []
+51.3s 10 [20/958] 1 min
+79.6s 11 [40/958] 1 min
+106.9s 12 [60/958] 1 min
+135.4s 13 [80/958] 2 min
+163.5s 14 [100/958] 2 min
+192.7s 15 [120/958] 3 min
+225.7s 16 [140/958] 3 min
+254.8s 17 [160/958] 4 min
+278.8s 18 [180/958] 4 min
+310.0s 19 [200/958] 5 min
+337.9s 20 [220/958] 5 min
+367.9s 21 [240/958] 6 min
+400.0s 22 [260/958] 6 min
+429.7s 23 [280/958] 7 min
+457.4s 24 [300/958] 7 min
+489.2s 25 [320/958] 8 min
+520.7s 26 [340/958] 8 min
+554.8s 27 [360/958] 9 min
+584.9s 28 [380/958] 9 min
+612.0s 29 [400/958] 10 min
+642.6s 30 [420/958] 10 min
+671.5s 31 [440/958] 11 min
+698.4s 32 [460/958] 11 min
+728.4s 33 [480/958] 12 min
+757.9s 34 [500/958] 12 min
+784.3s 35 [520/958] 13 min
+811.9s 36 [540/958] 13 min
+838.9s 37 [560/958] 14 min
+869.0s 38 [580/958] 14 min
+895.7s 39 [600/958] 15 min
+923.6s 40 [620/958] 15 min
+952.3s 41 [640/958] 16 min
+977.6s 42 [660/958] 16 min
+1003.5s 43 [680/958] 16 min
+1033.2s 44 [700/958] 17 min
+1058.3s 45 [720/958] 17 min
+1090.2s 46 [740/958] 18 min
+1117.7s 47 [760/958] 18 min
+1144.3s 48 [780/958] 19 min
+1174.0s 49 [800/958] 19 min
+1205.3s 50 [820/958] 20 min
+1231.1s 51 [840/958] 20 min
+1257.6s 52 [860/958] 21 min
+1286.1s 53 [880/958] 21 min
+1313.7s 54 [900/958] 22 min
+1344.7s 55 [920/958] 22 min
+1376.5s 56 [940/958] 23 min
+1404.9s 57 44956 windows, no background in 0.0%
+1405.1s 58 train: right 79.8%, more than 10 too low 10.8%, more than 10 too high 3.8%, stuck 6.1% (2057 windows, 137 people), there POS 63 and finger 97
+1405.1s 59 val: right 78.3%, more than 10 too low 12.1%, more than 10 too high 3.8%, stuck 7.2% (809 windows, 49 people), there POS 62 and finger 95
+1405.3s 60 people cause  matches_POS  chance  above_chance     lo    hi  matches_finger  windows  n_people
+1405.3s 61 train  HEAD        0.271   0.242         0.029 -0.002 0.060           0.017     2057       137
+1405.3s 62 train LIGHT        0.188   0.155         0.034  0.006 0.062           0.018     2057       137
+1405.3s 63 val  HEAD        0.342   0.240         0.102  0.052 0.155           0.017      809        49
+1405.3s 64 val LIGHT        0.167   0.133         0.034 -0.012 0.081           0.040      809        49
+1405.3s 65 HEAD: not shown to be a cause
+1405.3s 66 LIGHT: not shown to be a cause
+1405.7s 67 people         what  stuck  right  median_diff     lo     hi  n_people
+1405.7s 68 train    HEAD_size  0.297  0.244        0.047  0.022  0.071       137
+1405.7s 69 train   LIGHT_size  0.022  0.023        0.001 -0.001  0.002       137
+1405.7s 70 train   POS_share1  0.281  0.369       -0.086 -0.098 -0.066       137
+1405.7s 71 train GREEN_share1  0.342  0.406       -0.048 -0.076 -0.027       137
+1405.7s 72 val    HEAD_size  0.355  0.235        0.070  0.032  0.139        49
+1405.7s 73 val   LIGHT_size  0.021  0.020        0.000 -0.000  0.003        49
+1405.7s 74 val   POS_share1  0.267  0.364       -0.079 -0.116 -0.056        49
+1405.7s 75 val GREEN_share1  0.333  0.411       -0.072 -0.111 -0.037        49
+1497.3s 76 FOREST: 46 numbers, 25 min
+1621.5s 77 FOREST_NEW: 60 numbers, 27 min
+1628.2s 78 windows     method    MAE  MAE_lo  MAE_hi  over_20  n_people  n_windows
+1628.2s 79 all FOREST_NEW  3.717   3.117   4.464    0.041       120      11179
+1628.2s 80 all     FOREST  3.705   3.112   4.442    0.042       120      11179
+1628.2s 81 all        POS  6.092   4.933   7.392    0.109       120      11179
+1628.2s 82 stuck FOREST_NEW 11.392   8.787  14.703    0.214        49        809
+1628.2s 83 stuck     FOREST 11.578   8.933  14.893    0.220        49        809
+1628.2s 84 stuck        POS 31.759  28.407  35.289    0.797        49        809
+1628.2s 85 before FOREST_NEW  3.319   2.734   3.993    0.034       120       5585
+1628.2s 86 before     FOREST  3.314   2.732   3.997    0.036       120       5585
+1628.2s 87 before        POS  5.226   4.250   6.365    0.094       120       5585
+1628.2s 88 after FOREST_NEW  4.103   3.206   5.166    0.048       120       5594
+1628.2s 89 after     FOREST  4.085   3.193   5.145    0.048       120       5594
+1628.2s 90 after        POS  6.949   5.400   8.687    0.123       120       5594
+1629.2s 91 new - old forest, all val windows: +0.01 [-0.02, +0.05] -> no clear difference, leave them out
+1629.2s 92 to beat with RhythmFormer (27): forest 3.71
+1629.2s 93 done in 27 min
+1633.7s 94 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1633.7s 95 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1633.9s 96 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1633.9s 97 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1634.8s 98 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1634.9s 99 [NbConvertApp] Writing 30202 bytes to __notebook__.ipynb
+1638.2s 100 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1638.9s 101 [NbConvertApp] Writing 356853 bytes to __results__.html

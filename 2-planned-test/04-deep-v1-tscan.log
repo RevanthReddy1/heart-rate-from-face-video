@@ -1,0 +1,1166 @@
+7.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 3 0.00s - to python to disable frozen modules.
+7.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 7 0.00s - to python to disable frozen modules.
+8.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.2s 9 V1 TS-CAN | cuda | /kaggle/input/notebooks/revanthreddy230/01-prepare-mcd/mcd
+21.6s 10 [1/958] mcd_1020_after: 590 frames
+21.9s 11 [2/958] mcd_1020_before: 590 frames
+22.2s 12 [3/958] mcd_1024_after: 590 frames
+22.3s 13 [4/958] mcd_1024_before: 480 frames
+22.5s 14 [5/958] mcd_1035_after: 590 frames
+22.8s 15 [6/958] mcd_1035_before: 590 frames
+23.0s 16 [7/958] mcd_1091_after: 480 frames
+23.2s 17 [8/958] mcd_1091_before: 480 frames
+23.5s 18 [9/958] mcd_1097_after: 590 frames
+23.6s 19 [10/958] mcd_1097_before: 480 frames
+23.9s 20 [11/958] mcd_1107_after: 590 frames
+24.1s 21 [12/958] mcd_1107_before: 590 frames
+24.3s 22 [13/958] mcd_1113_after: 480 frames
+24.5s 23 [14/958] mcd_1113_before: 480 frames
+24.7s 24 [15/958] mcd_1115_after: 590 frames
+24.9s 25 [16/958] mcd_1115_before: 480 frames
+25.2s 26 [17/958] mcd_1149_after: 590 frames
+25.4s 27 [18/958] mcd_1149_before: 590 frames
+25.6s 28 [19/958] mcd_1156_after: 480 frames
+25.8s 29 [20/958] mcd_1156_before: 590 frames
+26.1s 30 [21/958] mcd_1176_after: 590 frames
+26.4s 31 [22/958] mcd_1176_before: 590 frames
+26.6s 32 [23/958] mcd_1181_after: 480 frames
+26.7s 33 [24/958] mcd_1181_before: 480 frames
+26.9s 34 [25/958] mcd_1266_after: 480 frames
+27.1s 35 [26/958] mcd_1266_before: 590 frames
+27.3s 36 [27/958] mcd_1285_after: 590 frames
+27.5s 37 [28/958] mcd_1285_before: 590 frames
+27.8s 38 [29/958] mcd_1287_after: 590 frames
+28.0s 39 [30/958] mcd_1287_before: 590 frames
+28.4s 40 [31/958] mcd_1298_after: 590 frames
+28.6s 41 [32/958] mcd_1298_before: 590 frames
+28.8s 42 [33/958] mcd_1305_after: 480 frames
+29.0s 43 [34/958] mcd_1305_before: 480 frames
+29.3s 44 [35/958] mcd_1314_after: 590 frames
+29.6s 45 [36/958] mcd_1314_before: 590 frames
+29.8s 46 [37/958] mcd_1360_after: 480 frames
+30.0s 47 [38/958] mcd_1360_before: 480 frames
+30.2s 48 [39/958] mcd_1386_after: 590 frames
+30.5s 49 [40/958] mcd_1386_before: 590 frames
+30.8s 50 [41/958] mcd_1414_after: 590 frames
+31.0s 51 [42/958] mcd_1414_before: 590 frames
+31.3s 52 [43/958] mcd_1442_after: 480 frames
+31.6s 53 [44/958] mcd_1442_before: 480 frames
+31.8s 54 [45/958] mcd_1474_after: 480 frames
+32.1s 55 [46/958] mcd_1474_before: 480 frames
+32.3s 56 [47/958] mcd_1513_after: 590 frames
+32.5s 57 [48/958] mcd_1513_before: 590 frames
+32.7s 58 [49/958] mcd_1531_after: 480 frames
+32.9s 59 [50/958] mcd_1531_before: 480 frames
+33.2s 60 [51/958] mcd_1541_after: 590 frames
+33.3s 61 [52/958] mcd_1541_before: 480 frames
+33.6s 62 [53/958] mcd_1543_after: 590 frames
+33.7s 63 [54/958] mcd_1543_before: 480 frames
+33.9s 64 [55/958] mcd_1563_after: 590 frames
+34.3s 65 [56/958] mcd_1563_before: 590 frames
+34.4s 66 [57/958] mcd_1581_after: 590 frames
+34.6s 67 [58/958] mcd_1581_before: 590 frames
+34.9s 68 [59/958] mcd_1601_after: 480 frames
+35.2s 69 [60/958] mcd_1601_before: 590 frames
+35.4s 70 [61/958] mcd_1609_after: 590 frames
+35.7s 71 [62/958] mcd_1609_before: 590 frames
+35.8s 72 [63/958] mcd_1610_after: 480 frames
+36.1s 73 [64/958] mcd_1610_before: 480 frames
+36.3s 74 [65/958] mcd_1649_after: 590 frames
+36.6s 75 [66/958] mcd_1649_before: 590 frames
+36.8s 76 [67/958] mcd_1672_after: 590 frames
+37.2s 77 [68/958] mcd_1672_before: 590 frames
+37.4s 78 [69/958] mcd_1715_after: 480 frames
+37.6s 79 [70/958] mcd_1715_before: 590 frames
+37.8s 80 [71/958] mcd_1745_after: 480 frames
+37.9s 81 [72/958] mcd_1745_before: 480 frames
+38.2s 82 [73/958] mcd_1749_after: 590 frames
+38.4s 83 [74/958] mcd_1749_before: 590 frames
+38.7s 84 [75/958] mcd_1760_after: 590 frames
+38.9s 85 [76/958] mcd_1760_before: 590 frames
+39.2s 86 [77/958] mcd_1765_after: 590 frames
+39.5s 87 [78/958] mcd_1765_before: 590 frames
+39.8s 88 [79/958] mcd_1785_after: 590 frames
+40.0s 89 [80/958] mcd_1785_before: 590 frames
+40.2s 90 [81/958] mcd_1790_after: 480 frames
+40.4s 91 [82/958] mcd_1790_before: 590 frames
+40.6s 92 [83/958] mcd_1838_after: 590 frames
+40.9s 93 [84/958] mcd_1838_before: 590 frames
+41.2s 94 [85/958] mcd_1859_after: 590 frames
+41.4s 95 [86/958] mcd_1859_before: 480 frames
+41.6s 96 [87/958] mcd_1932_after: 590 frames
+41.9s 97 [88/958] mcd_1932_before: 590 frames
+42.0s 98 [89/958] mcd_1943_after: 480 frames
+42.2s 99 [90/958] mcd_1943_before: 480 frames
+42.4s 100 [91/958] mcd_1981_after: 480 frames
+42.5s 101 [92/958] mcd_1981_before: 480 frames
+42.8s 102 [93/958] mcd_2022_after: 590 frames
+43.1s 103 [94/958] mcd_2022_before: 590 frames
+43.4s 104 [95/958] mcd_2091_after: 590 frames
+43.5s 105 [96/958] mcd_2091_before: 480 frames
+43.8s 106 [97/958] mcd_2110_after: 590 frames
+44.1s 107 [98/958] mcd_2110_before: 590 frames
+44.3s 108 [99/958] mcd_2120_after: 590 frames
+44.6s 109 [100/958] mcd_2120_before: 590 frames
+44.8s 110 [101/958] mcd_2147_after: 590 frames
+45.1s 111 [102/958] mcd_2147_before: 590 frames
+45.4s 112 [103/958] mcd_2149_after: 480 frames
+45.5s 113 [104/958] mcd_2149_before: 480 frames
+45.7s 114 [105/958] mcd_2153_after: 590 frames
+45.9s 115 [106/958] mcd_2153_before: 590 frames
+46.0s 116 [107/958] mcd_2161_after: 480 frames
+46.2s 117 [108/958] mcd_2161_before: 480 frames
+46.5s 118 [109/958] mcd_2183_after: 590 frames
+46.8s 119 [110/958] mcd_2183_before: 590 frames
+47.1s 120 [111/958] mcd_2187_after: 590 frames
+47.4s 121 [112/958] mcd_2187_before: 590 frames
+47.7s 122 [113/958] mcd_2194_after: 590 frames
+48.1s 123 [114/958] mcd_2194_before: 590 frames
+48.3s 124 [115/958] mcd_2221_after: 480 frames
+48.5s 125 [116/958] mcd_2221_before: 590 frames
+48.7s 126 [117/958] mcd_2233_after: 590 frames
+49.0s 127 [118/958] mcd_2233_before: 590 frames
+49.3s 128 [119/958] mcd_2242_after: 590 frames
+49.6s 129 [120/958] mcd_2242_before: 590 frames
+49.8s 130 [121/958] mcd_2245_after: 480 frames
+50.1s 131 [122/958] mcd_2245_before: 590 frames
+50.2s 132 [123/958] mcd_2247_after: 480 frames
+50.4s 133 [124/958] mcd_2247_before: 480 frames
+50.7s 134 [125/958] mcd_2253_after: 590 frames
+51.0s 135 [126/958] mcd_2253_before: 590 frames
+51.2s 136 [127/958] mcd_2285_after: 480 frames
+51.5s 137 [128/958] mcd_2285_before: 590 frames
+51.6s 138 [129/958] mcd_2291_after: 480 frames
+51.9s 139 [130/958] mcd_2291_before: 480 frames
+52.1s 140 [131/958] mcd_2323_after: 590 frames
+52.4s 141 [132/958] mcd_2323_before: 590 frames
+52.6s 142 [133/958] mcd_2339_after: 600 frames
+52.9s 143 [134/958] mcd_2339_before: 590 frames
+53.2s 144 [135/958] mcd_2375_after: 590 frames
+53.4s 145 [136/958] mcd_2375_before: 590 frames
+53.6s 146 [137/958] mcd_2414_after: 480 frames
+53.8s 147 [138/958] mcd_2414_before: 480 frames
+54.1s 148 [139/958] mcd_2439_after: 590 frames
+54.4s 149 [140/958] mcd_2439_before: 590 frames
+54.7s 150 [141/958] mcd_2446_after: 480 frames
+54.9s 151 [142/958] mcd_2446_before: 480 frames
+55.1s 152 [143/958] mcd_2459_after: 590 frames
+55.4s 153 [144/958] mcd_2459_before: 590 frames
+55.6s 154 [145/958] mcd_2462_after: 590 frames
+55.8s 155 [146/958] mcd_2462_before: 590 frames
+56.1s 156 [147/958] mcd_2463_after: 590 frames
+56.4s 157 [148/958] mcd_2463_before: 590 frames
+56.7s 158 [149/958] mcd_2508_after: 590 frames
+56.9s 159 [150/958] mcd_2508_before: 590 frames
+57.2s 160 [151/958] mcd_2558_after: 590 frames
+57.4s 161 [152/958] mcd_2558_before: 590 frames
+57.7s 162 [153/958] mcd_2619_after: 600 frames
+57.9s 163 [154/958] mcd_2619_before: 590 frames
+58.2s 164 [155/958] mcd_2625_after: 590 frames
+58.5s 165 [156/958] mcd_2625_before: 590 frames
+58.7s 166 [157/958] mcd_2638_after: 590 frames
+59.0s 167 [158/958] mcd_2638_before: 590 frames
+59.2s 168 [159/958] mcd_2646_after: 480 frames
+59.4s 169 [160/958] mcd_2646_before: 480 frames
+59.6s 170 [161/958] mcd_2651_after: 590 frames
+59.9s 171 [162/958] mcd_2651_before: 590 frames
+60.1s 172 [163/958] mcd_2659_after: 590 frames
+60.4s 173 [164/958] mcd_2659_before: 590 frames
+60.5s 174 [165/958] mcd_2672_after: 480 frames
+60.7s 175 [166/958] mcd_2672_before: 480 frames
+61.0s 176 [167/958] mcd_2676_after: 590 frames
+61.3s 177 [168/958] mcd_2676_before: 590 frames
+61.6s 178 [169/958] mcd_2704_after: 600 frames
+61.8s 179 [170/958] mcd_2704_before: 590 frames
+62.0s 180 [171/958] mcd_2751_after: 480 frames
+62.2s 181 [172/958] mcd_2751_before: 590 frames
+62.5s 182 [173/958] mcd_2755_after: 590 frames
+62.7s 183 [174/958] mcd_2755_before: 590 frames
+62.9s 184 [175/958] mcd_2778_after: 480 frames
+63.1s 185 [176/958] mcd_2778_before: 480 frames
+63.3s 186 [177/958] mcd_2802_after: 590 frames
+63.5s 187 [178/958] mcd_2802_before: 590 frames
+63.8s 188 [179/958] mcd_2818_after: 590 frames
+64.1s 189 [180/958] mcd_2818_before: 590 frames
+64.3s 190 [181/958] mcd_2823_after: 590 frames
+64.6s 191 [182/958] mcd_2823_before: 590 frames
+64.9s 192 [183/958] mcd_2842_after: 590 frames
+65.0s 193 [184/958] mcd_2842_before: 590 frames
+65.3s 194 [185/958] mcd_2851_after: 590 frames
+65.5s 195 [186/958] mcd_2851_before: 590 frames
+65.8s 196 [187/958] mcd_2852_after: 590 frames
+66.1s 197 [188/958] mcd_2852_before: 590 frames
+66.3s 198 [189/958] mcd_2857_after: 590 frames
+66.5s 199 [190/958] mcd_2857_before: 590 frames
+66.8s 200 [191/958] mcd_2874_after: 590 frames
+67.1s 201 [192/958] mcd_2874_before: 590 frames
+67.4s 202 [193/958] mcd_2875_after: 590 frames
+67.6s 203 [194/958] mcd_2875_before: 590 frames
+67.8s 204 [195/958] mcd_2907_after: 590 frames
+68.1s 205 [196/958] mcd_2907_before: 590 frames
+68.3s 206 [197/958] mcd_2916_after: 480 frames
+68.5s 207 [198/958] mcd_2916_before: 480 frames
+68.7s 208 [199/958] mcd_2928_after: 590 frames
+69.0s 209 [200/958] mcd_2928_before: 590 frames
+69.2s 210 [201/958] mcd_2948_after: 590 frames
+69.5s 211 [202/958] mcd_2948_before: 590 frames
+69.7s 212 [203/958] mcd_2962_after: 480 frames
+69.9s 213 [204/958] mcd_2962_before: 480 frames
+70.2s 214 [205/958] mcd_2964_after: 590 frames
+70.6s 215 [206/958] mcd_2964_before: 590 frames
+70.8s 216 [207/958] mcd_3000_after: 480 frames
+71.0s 217 [208/958] mcd_3000_before: 590 frames
+71.2s 218 [209/958] mcd_3006_after: 480 frames
+71.4s 219 [210/958] mcd_3006_before: 480 frames
+71.5s 220 [211/958] mcd_3016_after: 480 frames
+71.7s 221 [212/958] mcd_3016_before: 480 frames
+72.0s 222 [213/958] mcd_3059_after: 590 frames
+72.3s 223 [214/958] mcd_3059_before: 590 frames
+72.6s 224 [215/958] mcd_3066_after: 590 frames
+72.9s 225 [216/958] mcd_3066_before: 600 frames
+73.1s 226 [217/958] mcd_3077_after: 590 frames
+73.3s 227 [218/958] mcd_3077_before: 480 frames
+73.6s 228 [219/958] mcd_3133_after: 590 frames
+73.9s 229 [220/958] mcd_3133_before: 590 frames
+74.1s 230 [221/958] mcd_3142_after: 590 frames
+74.4s 231 [222/958] mcd_3142_before: 590 frames
+74.7s 232 [223/958] mcd_3150_after: 590 frames
+75.0s 233 [224/958] mcd_3150_before: 590 frames
+75.2s 234 [225/958] mcd_3153_after: 590 frames
+75.5s 235 [226/958] mcd_3153_before: 590 frames
+75.8s 236 [227/958] mcd_3155_after: 590 frames
+76.1s 237 [228/958] mcd_3155_before: 590 frames
+76.4s 238 [229/958] mcd_3180_after: 590 frames
+76.7s 239 [230/958] mcd_3180_before: 590 frames
+76.9s 240 [231/958] mcd_3192_after: 590 frames
+77.2s 241 [232/958] mcd_3192_before: 590 frames
+77.5s 242 [233/958] mcd_3194_after: 590 frames
+77.8s 243 [234/958] mcd_3194_before: 590 frames
+78.1s 244 [235/958] mcd_3196_after: 480 frames
+78.4s 245 [236/958] mcd_3196_before: 480 frames
+78.6s 246 [237/958] mcd_3220_after: 600 frames
+78.9s 247 [238/958] mcd_3220_before: 600 frames
+79.1s 248 [239/958] mcd_3232_after: 590 frames
+79.4s 249 [240/958] mcd_3232_before: 590 frames
+79.6s 250 [241/958] mcd_3235_after: 590 frames
+79.9s 251 [242/958] mcd_3235_before: 590 frames
+80.1s 252 [243/958] mcd_3245_after: 590 frames
+80.4s 253 [244/958] mcd_3245_before: 590 frames
+80.6s 254 [245/958] mcd_3254_after: 590 frames
+80.8s 255 [246/958] mcd_3254_before: 590 frames
+81.1s 256 [247/958] mcd_3315_after: 590 frames
+81.3s 257 [248/958] mcd_3315_before: 590 frames
+81.7s 258 [249/958] mcd_3342_after: 590 frames
+81.9s 259 [250/958] mcd_3342_before: 590 frames
+82.1s 260 [251/958] mcd_3345_after: 480 frames
+82.5s 261 [252/958] mcd_3345_before: 480 frames
+82.7s 262 [253/958] mcd_3348_after: 590 frames
+82.9s 263 [254/958] mcd_3348_before: 480 frames
+83.1s 264 [255/958] mcd_3363_after: 480 frames
+83.3s 265 [256/958] mcd_3363_before: 590 frames
+83.6s 266 [257/958] mcd_3364_after: 590 frames
+83.9s 267 [258/958] mcd_3364_before: 590 frames
+84.1s 268 [259/958] mcd_3375_after: 590 frames
+84.4s 269 [260/958] mcd_3375_before: 590 frames
+84.7s 270 [261/958] mcd_3394_after: 590 frames
+84.9s 271 [262/958] mcd_3394_before: 590 frames
+85.0s 272 [263/958] mcd_3401_after: 480 frames
+85.2s 273 [264/958] mcd_3401_before: 480 frames
+85.3s 274 [265/958] mcd_3406_after: 480 frames
+85.4s 275 [266/958] mcd_3406_before: 480 frames
+85.6s 276 [267/958] mcd_3418_after: 590 frames
+85.9s 277 [268/958] mcd_3418_before: 590 frames
+86.2s 278 [269/958] mcd_3420_after: 590 frames
+86.5s 279 [270/958] mcd_3420_before: 590 frames
+86.6s 280 [271/958] mcd_3448_after: 480 frames
+86.9s 281 [272/958] mcd_3448_before: 590 frames
+87.0s 282 [273/958] mcd_3494_after: 480 frames
+87.2s 283 [274/958] mcd_3494_before: 480 frames
+87.5s 284 [275/958] mcd_3508_after: 590 frames
+87.7s 285 [276/958] mcd_3508_before: 480 frames
+88.0s 286 [277/958] mcd_3520_after: 590 frames
+88.3s 287 [278/958] mcd_3520_before: 590 frames
+88.5s 288 [279/958] mcd_3523_after: 590 frames
+88.7s 289 [280/958] mcd_3523_before: 600 frames
+89.0s 290 [281/958] mcd_3524_after: 590 frames
+89.2s 291 [282/958] mcd_3524_before: 590 frames
+89.5s 292 [283/958] mcd_3533_after: 590 frames
+89.7s 293 [284/958] mcd_3533_before: 590 frames
+90.0s 294 [285/958] mcd_3554_after: 590 frames
+90.3s 295 [286/958] mcd_3554_before: 590 frames
+90.5s 296 [287/958] mcd_3581_after: 590 frames
+90.8s 297 [288/958] mcd_3581_before: 590 frames
+91.0s 298 [289/958] mcd_3593_after: 480 frames
+91.3s 299 [290/958] mcd_3593_before: 590 frames
+91.6s 300 [291/958] mcd_3600_after: 590 frames
+91.8s 301 [292/958] mcd_3600_before: 590 frames
+92.0s 302 [293/958] mcd_3625_after: 590 frames
+92.2s 303 [294/958] mcd_3625_before: 480 frames
+92.4s 304 [295/958] mcd_3636_after: 590 frames
+92.7s 305 [296/958] mcd_3636_before: 590 frames
+92.9s 306 [297/958] mcd_3656_after: 480 frames
+93.1s 307 [298/958] mcd_3656_before: 480 frames
+93.3s 308 [299/958] mcd_3658_after: 590 frames
+93.4s 309 [300/958] mcd_3658_before: 590 frames
+93.7s 310 [301/958] mcd_3682_after: 590 frames
+93.9s 311 [302/958] mcd_3682_before: 590 frames
+94.1s 312 [303/958] mcd_3683_after: 480 frames
+94.2s 313 [304/958] mcd_3683_before: 480 frames
+94.5s 314 [305/958] mcd_3700_after: 590 frames
+94.8s 315 [306/958] mcd_3700_before: 590 frames
+94.9s 316 [307/958] mcd_3701_after: 480 frames
+95.0s 317 [308/958] mcd_3701_before: 480 frames
+95.3s 318 [309/958] mcd_3735_after: 590 frames
+95.5s 319 [310/958] mcd_3735_before: 590 frames
+95.8s 320 [311/958] mcd_3738_after: 590 frames
+96.0s 321 [312/958] mcd_3738_before: 590 frames
+96.3s 322 [313/958] mcd_3754_after: 590 frames
+96.5s 323 [314/958] mcd_3754_before: 590 frames
+96.6s 324 [315/958] mcd_3763_after: 480 frames
+96.8s 325 [316/958] mcd_3763_before: 590 frames
+97.0s 326 [317/958] mcd_3778_after: 590 frames
+97.3s 327 [318/958] mcd_3778_before: 590 frames
+97.6s 328 [319/958] mcd_3784_after: 590 frames
+97.8s 329 [320/958] mcd_3784_before: 590 frames
+98.1s 330 [321/958] mcd_3797_after: 600 frames
+98.2s 331 [322/958] mcd_3797_before: 590 frames
+98.5s 332 [323/958] mcd_3833_after: 590 frames
+98.7s 333 [324/958] mcd_3833_before: 590 frames
+99.0s 334 [325/958] mcd_3889_after: 590 frames
+99.1s 335 [326/958] mcd_3889_before: 480 frames
+99.4s 336 [327/958] mcd_3906_after: 600 frames
+99.7s 337 [328/958] mcd_3906_before: 590 frames
+100.0s 338 [329/958] mcd_3957_after: 590 frames
+100.3s 339 [330/958] mcd_3957_before: 590 frames
+100.5s 340 [331/958] mcd_4016_after: 590 frames
+100.8s 341 [332/958] mcd_4016_before: 590 frames
+101.0s 342 [333/958] mcd_4055_after: 480 frames
+101.5s 343 [334/958] mcd_4055_before: 480 frames
+101.8s 344 [335/958] mcd_4073_after: 600 frames
+102.0s 345 [336/958] mcd_4073_before: 590 frames
+102.3s 346 [337/958] mcd_4074_after: 590 frames
+102.5s 347 [338/958] mcd_4074_before: 480 frames
+102.6s 348 [339/958] mcd_4119_after: 480 frames
+102.9s 349 [340/958] mcd_4119_before: 590 frames
+103.0s 350 [341/958] mcd_4172_after: 480 frames
+103.2s 351 [342/958] mcd_4172_before: 480 frames
+103.4s 352 [343/958] mcd_4182_after: 590 frames
+103.7s 353 [344/958] mcd_4182_before: 590 frames
+104.0s 354 [345/958] mcd_4187_after: 590 frames
+104.2s 355 [346/958] mcd_4187_before: 590 frames
+104.5s 356 [347/958] mcd_4225_after: 590 frames
+104.8s 357 [348/958] mcd_4225_before: 590 frames
+104.9s 358 [349/958] mcd_4249_after: 480 frames
+105.1s 359 [350/958] mcd_4249_before: 480 frames
+105.3s 360 [351/958] mcd_4256_after: 480 frames
+105.5s 361 [352/958] mcd_4256_before: 480 frames
+105.7s 362 [353/958] mcd_4264_after: 480 frames
+105.8s 363 [354/958] mcd_4264_before: 480 frames
+106.1s 364 [355/958] mcd_4295_after: 590 frames
+106.3s 365 [356/958] mcd_4295_before: 590 frames
+106.5s 366 [357/958] mcd_4307_after: 480 frames
+106.8s 367 [358/958] mcd_4307_before: 590 frames
+107.0s 368 [359/958] mcd_4311_after: 590 frames
+107.2s 369 [360/958] mcd_4311_before: 590 frames
+107.5s 370 [361/958] mcd_4312_after: 590 frames
+107.8s 371 [362/958] mcd_4312_before: 590 frames
+108.0s 372 [363/958] mcd_4321_after: 590 frames
+108.2s 373 [364/958] mcd_4321_before: 590 frames
+108.4s 374 [365/958] mcd_4322_after: 480 frames
+108.7s 375 [366/958] mcd_4322_before: 590 frames
+108.9s 376 [367/958] mcd_4332_after: 590 frames
+109.1s 377 [368/958] mcd_4332_before: 590 frames
+109.3s 378 [369/958] mcd_4354_after: 480 frames
+109.5s 379 [370/958] mcd_4354_before: 590 frames
+109.7s 380 [371/958] mcd_4356_after: 480 frames
+110.0s 381 [372/958] mcd_4356_before: 590 frames
+110.3s 382 [373/958] mcd_4397_after: 590 frames
+110.5s 383 [374/958] mcd_4397_before: 590 frames
+110.7s 384 [375/958] mcd_4404_after: 480 frames
+110.9s 385 [376/958] mcd_4404_before: 590 frames
+111.1s 386 [377/958] mcd_4430_after: 590 frames
+111.3s 387 [378/958] mcd_4430_before: 590 frames
+111.6s 388 [379/958] mcd_4440_after: 590 frames
+111.9s 389 [380/958] mcd_4440_before: 590 frames
+112.1s 390 [381/958] mcd_4448_after: 480 frames
+112.3s 391 [382/958] mcd_4448_before: 480 frames
+112.4s 392 [383/958] mcd_4479_after: 590 frames
+112.7s 393 [384/958] mcd_4479_before: 590 frames
+112.9s 394 [385/958] mcd_4482_after: 480 frames
+113.2s 395 [386/958] mcd_4482_before: 590 frames
+113.5s 396 [387/958] mcd_4488_after: 590 frames
+113.7s 397 [388/958] mcd_4488_before: 590 frames
+114.0s 398 [389/958] mcd_4493_after: 590 frames
+114.2s 399 [390/958] mcd_4493_before: 590 frames
+114.5s 400 [391/958] mcd_4504_after: 480 frames
+114.7s 401 [392/958] mcd_4504_before: 480 frames
+115.0s 402 [393/958] mcd_4519_after: 590 frames
+115.2s 403 [394/958] mcd_4519_before: 590 frames
+115.5s 404 [395/958] mcd_4532_after: 590 frames
+115.8s 405 [396/958] mcd_4532_before: 590 frames
+116.0s 406 [397/958] mcd_4546_after: 480 frames
+116.2s 407 [398/958] mcd_4546_before: 480 frames
+116.4s 408 [399/958] mcd_4551_after: 590 frames
+116.5s 409 [400/958] mcd_4551_before: 480 frames
+116.7s 410 [401/958] mcd_4557_after: 480 frames
+116.9s 411 [402/958] mcd_4557_before: 590 frames
+117.3s 412 [403/958] mcd_4577_after: 590 frames
+117.6s 413 [404/958] mcd_4577_before: 590 frames
+117.9s 414 [405/958] mcd_4639_after: 480 frames
+118.2s 415 [406/958] mcd_4639_before: 590 frames
+118.4s 416 [407/958] mcd_4646_after: 590 frames
+118.7s 417 [408/958] mcd_4646_before: 590 frames
+118.9s 418 [409/958] mcd_4685_after: 480 frames
+119.2s 419 [410/958] mcd_4685_before: 590 frames
+119.4s 420 [411/958] mcd_4691_after: 590 frames
+119.6s 421 [412/958] mcd_4691_before: 590 frames
+119.8s 422 [413/958] mcd_4698_after: 480 frames
+120.0s 423 [414/958] mcd_4698_before: 480 frames
+120.1s 424 [415/958] mcd_4704_after: 480 frames
+120.3s 425 [416/958] mcd_4704_before: 480 frames
+120.7s 426 [417/958] mcd_4718_after: 590 frames
+121.1s 427 [418/958] mcd_4718_before: 590 frames
+121.3s 428 [419/958] mcd_4724_after: 590 frames
+121.5s 429 [420/958] mcd_4724_before: 590 frames
+121.7s 430 [421/958] mcd_4731_after: 590 frames
+121.9s 431 [422/958] mcd_4731_before: 600 frames
+122.2s 432 [423/958] mcd_4815_after: 590 frames
+122.4s 433 [424/958] mcd_4815_before: 590 frames
+122.7s 434 [425/958] mcd_4844_after: 600 frames
+122.9s 435 [426/958] mcd_4844_before: 600 frames
+123.1s 436 [427/958] mcd_4874_after: 590 frames
+123.3s 437 [428/958] mcd_4874_before: 480 frames
+123.6s 438 [429/958] mcd_4892_after: 590 frames
+123.8s 439 [430/958] mcd_4892_before: 590 frames
+124.1s 440 [431/958] mcd_4902_after: 600 frames
+124.3s 441 [432/958] mcd_4902_before: 600 frames
+124.5s 442 [433/958] mcd_4909_after: 590 frames
+124.8s 443 [434/958] mcd_4909_before: 600 frames
+125.1s 444 [435/958] mcd_4929_after: 590 frames
+125.3s 445 [436/958] mcd_4929_before: 590 frames
+125.6s 446 [437/958] mcd_4932_after: 590 frames
+125.8s 447 [438/958] mcd_4932_before: 590 frames
+126.1s 448 [439/958] mcd_4936_after: 590 frames
+126.4s 449 [440/958] mcd_4936_before: 590 frames
+126.6s 450 [441/958] mcd_4937_after: 480 frames
+126.7s 451 [442/958] mcd_4937_before: 480 frames
+126.9s 452 [443/958] mcd_4968_after: 480 frames
+127.1s 453 [444/958] mcd_4968_before: 590 frames
+127.3s 454 [445/958] mcd_5003_after: 480 frames
+127.4s 455 [446/958] mcd_5003_before: 480 frames
+127.5s 456 [447/958] mcd_5031_after: 480 frames
+127.8s 457 [448/958] mcd_5031_before: 590 frames
+128.0s 458 [449/958] mcd_5044_after: 590 frames
+128.2s 459 [450/958] mcd_5044_before: 590 frames
+128.6s 460 [451/958] mcd_5074_after: 480 frames
+128.7s 461 [452/958] mcd_5074_before: 480 frames
+129.0s 462 [453/958] mcd_5078_after: 590 frames
+129.3s 463 [454/958] mcd_5078_before: 590 frames
+129.5s 464 [455/958] mcd_5123_after: 600 frames
+129.8s 465 [456/958] mcd_5123_before: 590 frames
+130.1s 466 [457/958] mcd_5130_after: 590 frames
+130.3s 467 [458/958] mcd_5130_before: 590 frames
+130.6s 468 [459/958] mcd_5138_after: 590 frames
+130.9s 469 [460/958] mcd_5138_before: 590 frames
+131.1s 470 [461/958] mcd_5148_after: 590 frames
+131.2s 471 [462/958] mcd_5148_before: 590 frames
+131.4s 472 [463/958] mcd_5156_after: 590 frames
+131.6s 473 [464/958] mcd_5156_before: 590 frames
+131.8s 474 [465/958] mcd_5174_after: 590 frames
+132.0s 475 [466/958] mcd_5174_before: 590 frames
+132.1s 476 [467/958] mcd_5207_after: 480 frames
+132.8s 477 [468/958] mcd_5207_before: 480 frames
+133.1s 478 [469/958] mcd_5214_after: 590 frames
+133.6s 479 [470/958] mcd_5214_before: 590 frames
+133.8s 480 [471/958] mcd_5215_after: 590 frames
+133.9s 481 [472/958] mcd_5215_before: 590 frames
+134.2s 482 [473/958] mcd_5217_after: 590 frames
+134.5s 483 [474/958] mcd_5217_before: 590 frames
+134.7s 484 [475/958] mcd_5223_after: 480 frames
+135.0s 485 [476/958] mcd_5223_before: 590 frames
+135.2s 486 [477/958] mcd_5228_after: 600 frames
+135.5s 487 [478/958] mcd_5228_before: 600 frames
+135.7s 488 [479/958] mcd_5243_after: 590 frames
+135.9s 489 [480/958] mcd_5243_before: 480 frames
+136.0s 490 [481/958] mcd_5250_after: 480 frames
+136.2s 491 [482/958] mcd_5250_before: 480 frames
+136.4s 492 [483/958] mcd_5288_after: 590 frames
+136.7s 493 [484/958] mcd_5288_before: 590 frames
+137.0s 494 [485/958] mcd_5308_after: 590 frames
+137.2s 495 [486/958] mcd_5308_before: 600 frames
+137.4s 496 [487/958] mcd_5332_after: 590 frames
+137.6s 497 [488/958] mcd_5332_before: 590 frames
+137.8s 498 [489/958] mcd_5347_after: 590 frames
+138.1s 499 [490/958] mcd_5347_before: 590 frames
+138.3s 500 [491/958] mcd_5356_after: 480 frames
+138.6s 501 [492/958] mcd_5356_before: 590 frames
+138.8s 502 [493/958] mcd_5394_before: 590 frames
+139.0s 503 [494/958] mcd_5395_after: 590 frames
+139.3s 504 [495/958] mcd_5395_before: 590 frames
+139.4s 505 [496/958] mcd_5441_after: 480 frames
+139.6s 506 [497/958] mcd_5483_after: 480 frames
+139.7s 507 [498/958] mcd_5483_before: 480 frames
+140.0s 508 [499/958] mcd_5486_after: 600 frames
+140.2s 509 [500/958] mcd_5486_before: 590 frames
+140.5s 510 [501/958] mcd_5500_after: 590 frames
+140.7s 511 [502/958] mcd_5500_before: 590 frames
+141.0s 512 [503/958] mcd_5524_after: 590 frames
+141.3s 513 [504/958] mcd_5524_before: 590 frames
+141.6s 514 [505/958] mcd_5526_after: 590 frames
+141.9s 515 [506/958] mcd_5526_before: 590 frames
+142.1s 516 [507/958] mcd_5533_after: 590 frames
+142.3s 517 [508/958] mcd_5533_before: 480 frames
+142.4s 518 [509/958] mcd_5535_after: 480 frames
+142.6s 519 [510/958] mcd_5535_before: 480 frames
+142.7s 520 [511/958] mcd_5536_after: 480 frames
+142.9s 521 [512/958] mcd_5536_before: 590 frames
+143.1s 522 [513/958] mcd_5543_after: 480 frames
+143.4s 523 [514/958] mcd_5543_before: 590 frames
+143.8s 524 [515/958] mcd_5550_after: 590 frames
+144.1s 525 [516/958] mcd_5550_before: 590 frames
+144.3s 526 [517/958] mcd_5563_after: 590 frames
+144.6s 527 [518/958] mcd_5563_before: 590 frames
+144.8s 528 [519/958] mcd_5564_after: 590 frames
+145.0s 529 [520/958] mcd_5564_before: 590 frames
+145.3s 530 [521/958] mcd_5587_after: 590 frames
+145.6s 531 [522/958] mcd_5587_before: 590 frames
+145.9s 532 [523/958] mcd_5626_after: 590 frames
+146.2s 533 [524/958] mcd_5626_before: 590 frames
+146.5s 534 [525/958] mcd_5637_after: 590 frames
+146.8s 535 [526/958] mcd_5637_before: 590 frames
+147.1s 536 [527/958] mcd_5644_after: 480 frames
+147.3s 537 [528/958] mcd_5644_before: 480 frames
+147.5s 538 [529/958] mcd_5646_after: 590 frames
+147.8s 539 [530/958] mcd_5646_before: 590 frames
+148.1s 540 [531/958] mcd_5733_after: 590 frames
+148.3s 541 [532/958] mcd_5733_before: 590 frames
+148.5s 542 [533/958] mcd_5785_after: 480 frames
+148.7s 543 [534/958] mcd_5785_before: 590 frames
+148.9s 544 [535/958] mcd_5790_after: 480 frames
+149.0s 545 [536/958] mcd_5790_before: 480 frames
+149.3s 546 [537/958] mcd_5811_after: 590 frames
+149.6s 547 [538/958] mcd_5811_before: 590 frames
+149.9s 548 [539/958] mcd_5822_after: 590 frames
+150.2s 549 [540/958] mcd_5822_before: 590 frames
+150.5s 550 [541/958] mcd_5833_after: 590 frames
+150.8s 551 [542/958] mcd_5833_before: 590 frames
+151.1s 552 [543/958] mcd_5904_after: 590 frames
+151.3s 553 [544/958] mcd_5904_before: 590 frames
+151.5s 554 [545/958] mcd_5909_after: 480 frames
+151.7s 555 [546/958] mcd_5909_before: 480 frames
+151.8s 556 [547/958] mcd_5921_after: 480 frames
+152.0s 557 [548/958] mcd_5921_before: 480 frames
+152.2s 558 [549/958] mcd_5928_after: 590 frames
+152.5s 559 [550/958] mcd_5928_before: 590 frames
+152.7s 560 [551/958] mcd_5948_after: 600 frames
+152.9s 561 [552/958] mcd_5948_before: 590 frames
+153.2s 562 [553/958] mcd_5974_after: 590 frames
+153.4s 563 [554/958] mcd_5974_before: 480 frames
+153.9s 564 [555/958] mcd_5980_after: 590 frames
+154.1s 565 [556/958] mcd_5980_before: 590 frames
+154.4s 566 [557/958] mcd_5989_after: 590 frames
+154.7s 567 [558/958] mcd_5989_before: 590 frames
+154.9s 568 [559/958] mcd_6008_after: 590 frames
+155.2s 569 [560/958] mcd_6008_before: 590 frames
+155.4s 570 [561/958] mcd_6028_after: 480 frames
+155.6s 571 [562/958] mcd_6028_before: 590 frames
+155.9s 572 [563/958] mcd_6031_after: 590 frames
+156.0s 573 [564/958] mcd_6031_before: 480 frames
+156.2s 574 [565/958] mcd_6066_after: 600 frames
+156.5s 575 [566/958] mcd_6066_before: 590 frames
+156.7s 576 [567/958] mcd_6091_after: 480 frames
+156.8s 577 [568/958] mcd_6091_before: 480 frames
+157.0s 578 [569/958] mcd_6114_after: 480 frames
+157.2s 579 [570/958] mcd_6114_before: 480 frames
+157.4s 580 [571/958] mcd_6127_after: 590 frames
+157.7s 581 [572/958] mcd_6127_before: 590 frames
+158.0s 582 [573/958] mcd_6145_after: 480 frames
+158.1s 583 [574/958] mcd_6145_before: 480 frames
+158.3s 584 [575/958] mcd_6176_after: 480 frames
+158.4s 585 [576/958] mcd_6176_before: 480 frames
+158.8s 586 [577/958] mcd_6193_after: 590 frames
+159.1s 587 [578/958] mcd_6193_before: 590 frames
+159.2s 588 [579/958] mcd_6223_after: 480 frames
+159.3s 589 [580/958] mcd_6223_before: 480 frames
+159.5s 590 [581/958] mcd_6245_after: 590 frames
+159.8s 591 [582/958] mcd_6245_before: 590 frames
+160.0s 592 [583/958] mcd_6281_after: 590 frames
+160.2s 593 [584/958] mcd_6281_before: 480 frames
+160.5s 594 [585/958] mcd_6289_after: 590 frames
+160.8s 595 [586/958] mcd_6289_before: 590 frames
+161.0s 596 [587/958] mcd_6304_after: 590 frames
+161.3s 597 [588/958] mcd_6304_before: 590 frames
+161.4s 598 [589/958] mcd_6307_after: 480 frames
+161.7s 599 [590/958] mcd_6307_before: 590 frames
+162.0s 600 [591/958] mcd_6329_after: 590 frames
+162.2s 601 [592/958] mcd_6329_before: 600 frames
+162.4s 602 [593/958] mcd_6340_after: 480 frames
+162.6s 603 [594/958] mcd_6340_before: 590 frames
+163.0s 604 [595/958] mcd_6354_after: 590 frames
+163.2s 605 [596/958] mcd_6354_before: 590 frames
+163.4s 606 [597/958] mcd_6361_after: 480 frames
+163.5s 607 [598/958] mcd_6361_before: 480 frames
+163.7s 608 [599/958] mcd_6368_after: 480 frames
+163.8s 609 [600/958] mcd_6368_before: 480 frames
+164.0s 610 [601/958] mcd_6411_after: 590 frames
+164.4s 611 [602/958] mcd_6411_before: 590 frames
+164.6s 612 [603/958] mcd_6420_after: 480 frames
+164.7s 613 [604/958] mcd_6420_before: 480 frames
+165.0s 614 [605/958] mcd_6422_after: 590 frames
+165.4s 615 [606/958] mcd_6422_before: 590 frames
+165.6s 616 [607/958] mcd_6425_after: 590 frames
+165.8s 617 [608/958] mcd_6425_before: 590 frames
+166.1s 618 [609/958] mcd_6427_after: 590 frames
+166.3s 619 [610/958] mcd_6427_before: 480 frames
+166.4s 620 [611/958] mcd_6473_after: 480 frames
+166.7s 621 [612/958] mcd_6473_before: 480 frames
+166.9s 622 [613/958] mcd_6477_after: 590 frames
+167.2s 623 [614/958] mcd_6477_before: 590 frames
+167.4s 624 [615/958] mcd_6495_after: 480 frames
+167.6s 625 [616/958] mcd_6495_before: 590 frames
+167.8s 626 [617/958] mcd_6599_after: 590 frames
+168.0s 627 [618/958] mcd_6599_before: 600 frames
+168.3s 628 [619/958] mcd_6604_after: 480 frames
+168.5s 629 [620/958] mcd_6604_before: 590 frames
+168.7s 630 [621/958] mcd_6667_after: 600 frames
+169.0s 631 [622/958] mcd_6667_before: 590 frames
+169.1s 632 [623/958] mcd_6698_after: 480 frames
+169.3s 633 [624/958] mcd_6698_before: 480 frames
+169.6s 634 [625/958] mcd_6718_after: 590 frames
+169.8s 635 [626/958] mcd_6718_before: 590 frames
+170.0s 636 [627/958] mcd_6725_after: 590 frames
+170.2s 637 [628/958] mcd_6725_before: 590 frames
+170.4s 638 [629/958] mcd_6737_after: 590 frames
+170.7s 639 [630/958] mcd_6737_before: 590 frames
+170.9s 640 [631/958] mcd_6750_after: 590 frames
+171.3s 641 [632/958] mcd_6750_before: 590 frames
+171.5s 642 [633/958] mcd_6803_after: 480 frames
+171.6s 643 [634/958] mcd_6803_before: 480 frames
+171.8s 644 [635/958] mcd_6846_after: 480 frames
+171.9s 645 [636/958] mcd_6846_before: 480 frames
+172.1s 646 [637/958] mcd_6847_after: 590 frames
+172.3s 647 [638/958] mcd_6847_before: 590 frames
+172.5s 648 [639/958] mcd_6916_after: 480 frames
+172.6s 649 [640/958] mcd_6916_before: 480 frames
+172.9s 650 [641/958] mcd_6923_after: 590 frames
+173.1s 651 [642/958] mcd_6923_before: 480 frames
+173.2s 652 [643/958] mcd_6968_after: 480 frames
+173.4s 653 [644/958] mcd_6968_before: 590 frames
+173.7s 654 [645/958] mcd_6987_after: 590 frames
+173.9s 655 [646/958] mcd_6987_before: 590 frames
+174.1s 656 [647/958] mcd_6993_after: 600 frames
+174.4s 657 [648/958] mcd_6993_before: 590 frames
+174.6s 658 [649/958] mcd_7006_after: 590 frames
+174.9s 659 [650/958] mcd_7006_before: 590 frames
+175.1s 660 [651/958] mcd_7047_after: 590 frames
+175.4s 661 [652/958] mcd_7047_before: 590 frames
+175.6s 662 [653/958] mcd_7048_after: 590 frames
+175.9s 663 [654/958] mcd_7048_before: 590 frames
+176.1s 664 [655/958] mcd_7050_after: 590 frames
+176.4s 665 [656/958] mcd_7050_before: 590 frames
+176.6s 666 [657/958] mcd_7056_after: 590 frames
+176.9s 667 [658/958] mcd_7056_before: 590 frames
+177.1s 668 [659/958] mcd_7069_after: 590 frames
+177.4s 669 [660/958] mcd_7069_before: 590 frames
+177.7s 670 [661/958] mcd_7082_after: 590 frames
+177.9s 671 [662/958] mcd_7082_before: 480 frames
+178.2s 672 [663/958] mcd_7137_after: 590 frames
+178.4s 673 [664/958] mcd_7137_before: 590 frames
+178.6s 674 [665/958] mcd_7142_after: 480 frames
+178.8s 675 [666/958] mcd_7142_before: 590 frames
+179.0s 676 [667/958] mcd_7165_after: 600 frames
+179.3s 677 [668/958] mcd_7165_before: 590 frames
+179.6s 678 [669/958] mcd_7176_after: 590 frames
+179.9s 679 [670/958] mcd_7176_before: 590 frames
+180.1s 680 [671/958] mcd_7185_after: 590 frames
+180.4s 681 [672/958] mcd_7185_before: 590 frames
+180.6s 682 [673/958] mcd_7186_after: 590 frames
+180.9s 683 [674/958] mcd_7186_before: 590 frames
+181.1s 684 [675/958] mcd_7211_after: 590 frames
+181.3s 685 [676/958] mcd_7211_before: 600 frames
+181.6s 686 [677/958] mcd_7222_after: 590 frames
+181.8s 687 [678/958] mcd_7222_before: 590 frames
+182.0s 688 [679/958] mcd_7231_after: 480 frames
+182.3s 689 [680/958] mcd_7231_before: 590 frames
+182.5s 690 [681/958] mcd_7233_after: 590 frames
+182.7s 691 [682/958] mcd_7233_before: 480 frames
+182.9s 692 [683/958] mcd_7279_after: 590 frames
+183.2s 693 [684/958] mcd_7279_before: 590 frames
+183.5s 694 [685/958] mcd_7280_after: 590 frames
+183.7s 695 [686/958] mcd_7280_before: 590 frames
+184.0s 696 [687/958] mcd_7362_after: 590 frames
+184.2s 697 [688/958] mcd_7362_before: 590 frames
+184.3s 698 [689/958] mcd_7376_after: 480 frames
+184.5s 699 [690/958] mcd_7376_before: 480 frames
+184.8s 700 [691/958] mcd_7380_after: 590 frames
+184.9s 701 [692/958] mcd_7380_before: 480 frames
+185.2s 702 [693/958] mcd_7396_after: 590 frames
+185.4s 703 [694/958] mcd_7396_before: 590 frames
+185.6s 704 [695/958] mcd_7437_after: 590 frames
+185.8s 705 [696/958] mcd_7437_before: 590 frames
+186.1s 706 [697/958] mcd_7445_after: 590 frames
+186.3s 707 [698/958] mcd_7445_before: 590 frames
+186.5s 708 [699/958] mcd_7456_after: 480 frames
+186.8s 709 [700/958] mcd_7456_before: 590 frames
+187.0s 710 [701/958] mcd_7473_after: 590 frames
+187.3s 711 [702/958] mcd_7473_before: 590 frames
+187.5s 712 [703/958] mcd_7509_after: 480 frames
+187.6s 713 [704/958] mcd_7509_before: 480 frames
+187.9s 714 [705/958] mcd_7519_after: 590 frames
+188.1s 715 [706/958] mcd_7519_before: 590 frames
+188.4s 716 [707/958] mcd_7539_after: 590 frames
+188.7s 717 [708/958] mcd_7539_before: 590 frames
+188.9s 718 [709/958] mcd_7557_after: 590 frames
+189.1s 719 [710/958] mcd_7557_before: 600 frames
+189.4s 720 [711/958] mcd_7568_after: 590 frames
+189.6s 721 [712/958] mcd_7568_before: 590 frames
+189.9s 722 [713/958] mcd_7570_after: 590 frames
+190.2s 723 [714/958] mcd_7570_before: 590 frames
+190.5s 724 [715/958] mcd_7596_after: 590 frames
+190.6s 725 [716/958] mcd_7596_before: 590 frames
+190.9s 726 [717/958] mcd_7601_after: 590 frames
+191.1s 727 [718/958] mcd_7601_before: 480 frames
+191.3s 728 [719/958] mcd_7604_after: 590 frames
+191.6s 729 [720/958] mcd_7604_before: 590 frames
+191.7s 730 [721/958] mcd_7626_after: 480 frames
+191.9s 731 [722/958] mcd_7626_before: 590 frames
+192.2s 732 [723/958] mcd_7628_after: 590 frames
+192.4s 733 [724/958] mcd_7628_before: 590 frames
+192.6s 734 [725/958] mcd_7637_after: 480 frames
+192.8s 735 [726/958] mcd_7637_before: 480 frames
+193.0s 736 [727/958] mcd_7685_after: 590 frames
+193.2s 737 [728/958] mcd_7685_before: 480 frames
+193.4s 738 [729/958] mcd_7695_after: 480 frames
+193.6s 739 [730/958] mcd_7695_before: 480 frames
+193.9s 740 [731/958] mcd_7748_after: 590 frames
+194.2s 741 [732/958] mcd_7748_before: 590 frames
+194.4s 742 [733/958] mcd_7759_after: 590 frames
+194.7s 743 [734/958] mcd_7759_before: 590 frames
+194.9s 744 [735/958] mcd_7769_after: 590 frames
+195.2s 745 [736/958] mcd_7769_before: 590 frames
+195.5s 746 [737/958] mcd_7788_after: 590 frames
+195.7s 747 [738/958] mcd_7788_before: 590 frames
+196.0s 748 [739/958] mcd_7793_after: 590 frames
+196.2s 749 [740/958] mcd_7793_before: 590 frames
+196.4s 750 [741/958] mcd_7831_after: 590 frames
+196.6s 751 [742/958] mcd_7831_before: 600 frames
+196.9s 752 [743/958] mcd_7864_after: 590 frames
+197.1s 753 [744/958] mcd_7864_before: 480 frames
+197.3s 754 [745/958] mcd_7865_after: 590 frames
+197.6s 755 [746/958] mcd_7865_before: 590 frames
+197.9s 756 [747/958] mcd_7901_after: 590 frames
+198.1s 757 [748/958] mcd_7901_before: 590 frames
+198.3s 758 [749/958] mcd_7928_after: 480 frames
+198.5s 759 [750/958] mcd_7928_before: 480 frames
+198.7s 760 [751/958] mcd_7942_after: 590 frames
+199.0s 761 [752/958] mcd_7942_before: 590 frames
+199.2s 762 [753/958] mcd_7957_after: 480 frames
+199.4s 763 [754/958] mcd_7957_before: 480 frames
+199.6s 764 [755/958] mcd_7969_after: 480 frames
+199.8s 765 [756/958] mcd_7969_before: 480 frames
+199.9s 766 [757/958] mcd_7983_after: 480 frames
+200.2s 767 [758/958] mcd_7983_before: 480 frames
+200.4s 768 [759/958] mcd_7997_after: 590 frames
+200.7s 769 [760/958] mcd_7997_before: 590 frames
+201.0s 770 [761/958] mcd_8001_after: 590 frames
+201.3s 771 [762/958] mcd_8001_before: 590 frames
+201.6s 772 [763/958] mcd_8021_after: 590 frames
+201.9s 773 [764/958] mcd_8021_before: 590 frames
+201.9s 774 [765/958] mcd_8147_after: 480 frames
+202.1s 775 [766/958] mcd_8147_before: 480 frames
+202.3s 776 [767/958] mcd_8213_after: 600 frames
+202.6s 777 [768/958] mcd_8213_before: 600 frames
+202.9s 778 [769/958] mcd_8262_after: 590 frames
+203.1s 779 [770/958] mcd_8262_before: 590 frames
+203.3s 780 [771/958] mcd_8266_after: 590 frames
+203.6s 781 [772/958] mcd_8266_before: 590 frames
+203.8s 782 [773/958] mcd_8290_after: 590 frames
+203.9s 783 [774/958] mcd_8290_before: 480 frames
+204.2s 784 [775/958] mcd_8331_after: 590 frames
+204.4s 785 [776/958] mcd_8331_before: 590 frames
+204.6s 786 [777/958] mcd_8364_after: 590 frames
+204.8s 787 [778/958] mcd_8364_before: 480 frames
+205.0s 788 [779/958] mcd_8370_after: 600 frames
+205.3s 789 [780/958] mcd_8370_before: 600 frames
+205.6s 790 [781/958] mcd_8377_after: 590 frames
+205.8s 791 [782/958] mcd_8377_before: 590 frames
+206.0s 792 [783/958] mcd_8380_after: 590 frames
+206.2s 793 [784/958] mcd_8380_before: 480 frames
+206.4s 794 [785/958] mcd_8384_after: 480 frames
+206.8s 795 [786/958] mcd_8384_before: 480 frames
+207.0s 796 [787/958] mcd_8412_after: 600 frames
+207.2s 797 [788/958] mcd_8412_before: 600 frames
+207.5s 798 [789/958] mcd_8428_after: 590 frames
+207.7s 799 [790/958] mcd_8428_before: 590 frames
+207.9s 800 [791/958] mcd_8430_after: 480 frames
+208.0s 801 [792/958] mcd_8430_before: 480 frames
+208.2s 802 [793/958] mcd_8432_after: 480 frames
+208.4s 803 [794/958] mcd_8432_before: 480 frames
+208.6s 804 [795/958] mcd_8500_after: 590 frames
+208.9s 805 [796/958] mcd_8500_before: 590 frames
+209.0s 806 [797/958] mcd_8517_after: 480 frames
+209.2s 807 [798/958] mcd_8517_before: 480 frames
+209.5s 808 [799/958] mcd_8540_after: 590 frames
+209.8s 809 [800/958] mcd_8540_before: 590 frames
+209.9s 810 [801/958] mcd_8541_after: 480 frames
+210.1s 811 [802/958] mcd_8541_before: 480 frames
+210.4s 812 [803/958] mcd_8550_after: 590 frames
+210.6s 813 [804/958] mcd_8550_before: 590 frames
+210.8s 814 [805/958] mcd_8563_after: 480 frames
+211.1s 815 [806/958] mcd_8563_before: 590 frames
+211.3s 816 [807/958] mcd_8565_after: 590 frames
+211.6s 817 [808/958] mcd_8565_before: 590 frames
+212.0s 818 [809/958] mcd_8584_after: 590 frames
+212.3s 819 [810/958] mcd_8584_before: 590 frames
+212.6s 820 [811/958] mcd_8587_after: 590 frames
+213.0s 821 [812/958] mcd_8587_before: 590 frames
+213.2s 822 [813/958] mcd_8603_after: 590 frames
+213.5s 823 [814/958] mcd_8603_before: 590 frames
+213.8s 824 [815/958] mcd_8661_after: 590 frames
+214.2s 825 [816/958] mcd_8661_before: 590 frames
+214.4s 826 [817/958] mcd_8664_after: 590 frames
+214.8s 827 [818/958] mcd_8664_before: 590 frames
+215.1s 828 [819/958] mcd_8679_after: 590 frames
+215.4s 829 [820/958] mcd_8679_before: 590 frames
+215.5s 830 [821/958] mcd_8681_after: 590 frames
+215.8s 831 [822/958] mcd_8681_before: 590 frames
+215.9s 832 [823/958] mcd_8706_after: 480 frames
+216.1s 833 [824/958] mcd_8706_before: 480 frames
+216.4s 834 [825/958] mcd_8718_after: 590 frames
+216.6s 835 [826/958] mcd_8718_before: 590 frames
+217.0s 836 [827/958] mcd_8730_after: 590 frames
+217.2s 837 [828/958] mcd_8730_before: 590 frames
+217.5s 838 [829/958] mcd_8738_after: 590 frames
+217.7s 839 [830/958] mcd_8738_before: 480 frames
+217.9s 840 [831/958] mcd_8768_after: 480 frames
+218.1s 841 [832/958] mcd_8768_before: 480 frames
+218.3s 842 [833/958] mcd_8785_after: 480 frames
+218.5s 843 [834/958] mcd_8785_before: 480 frames
+218.7s 844 [835/958] mcd_8802_after: 480 frames
+218.9s 845 [836/958] mcd_8802_before: 480 frames
+219.2s 846 [837/958] mcd_8808_after: 590 frames
+219.4s 847 [838/958] mcd_8808_before: 480 frames
+219.7s 848 [839/958] mcd_8817_after: 590 frames
+220.0s 849 [840/958] mcd_8817_before: 590 frames
+220.4s 850 [841/958] mcd_8844_after: 590 frames
+220.6s 851 [842/958] mcd_8844_before: 590 frames
+220.9s 852 [843/958] mcd_8847_after: 590 frames
+221.1s 853 [844/958] mcd_8847_before: 480 frames
+221.3s 854 [845/958] mcd_8848_after: 590 frames
+221.6s 855 [846/958] mcd_8848_before: 590 frames
+221.8s 856 [847/958] mcd_8852_after: 590 frames
+222.2s 857 [848/958] mcd_8852_before: 590 frames
+222.4s 858 [849/958] mcd_8874_after: 480 frames
+222.5s 859 [850/958] mcd_8874_before: 480 frames
+222.8s 860 [851/958] mcd_8902_after: 480 frames
+223.1s 861 [852/958] mcd_8902_before: 590 frames
+223.3s 862 [853/958] mcd_9003_after: 590 frames
+223.5s 863 [854/958] mcd_9003_before: 590 frames
+223.8s 864 [855/958] mcd_9039_after: 590 frames
+224.1s 865 [856/958] mcd_9039_before: 590 frames
+224.3s 866 [857/958] mcd_9064_after: 480 frames
+224.5s 867 [858/958] mcd_9064_before: 590 frames
+224.7s 868 [859/958] mcd_9077_after: 480 frames
+224.9s 869 [860/958] mcd_9077_before: 480 frames
+225.0s 870 [861/958] mcd_9092_after: 480 frames
+225.2s 871 [862/958] mcd_9092_before: 480 frames
+225.4s 872 [863/958] mcd_9098_after: 590 frames
+225.7s 873 [864/958] mcd_9098_before: 590 frames
+226.0s 874 [865/958] mcd_9105_after: 480 frames
+226.2s 875 [866/958] mcd_9105_before: 480 frames
+226.5s 876 [867/958] mcd_9115_after: 590 frames
+226.9s 877 [868/958] mcd_9115_before: 590 frames
+227.0s 878 [869/958] mcd_9118_after: 480 frames
+227.2s 879 [870/958] mcd_9118_before: 480 frames
+227.4s 880 [871/958] mcd_9139_after: 480 frames
+227.5s 881 [872/958] mcd_9139_before: 480 frames
+227.8s 882 [873/958] mcd_9141_after: 590 frames
+228.0s 883 [874/958] mcd_9141_before: 600 frames
+228.2s 884 [875/958] mcd_9146_after: 480 frames
+228.4s 885 [876/958] mcd_9146_before: 480 frames
+228.5s 886 [877/958] mcd_9160_after: 480 frames
+228.7s 887 [878/958] mcd_9160_before: 480 frames
+228.9s 888 [879/958] mcd_9163_after: 480 frames
+229.0s 889 [880/958] mcd_9163_before: 480 frames
+229.3s 890 [881/958] mcd_9174_after: 480 frames
+229.5s 891 [882/958] mcd_9174_before: 480 frames
+229.8s 892 [883/958] mcd_9199_after: 590 frames
+230.0s 893 [884/958] mcd_9199_before: 480 frames
+230.2s 894 [885/958] mcd_9211_after: 480 frames
+230.4s 895 [886/958] mcd_9211_before: 480 frames
+230.5s 896 [887/958] mcd_9256_after: 590 frames
+231.0s 897 [888/958] mcd_9256_before: 590 frames
+231.3s 898 [889/958] mcd_9282_after: 590 frames
+231.5s 899 [890/958] mcd_9282_before: 590 frames
+231.8s 900 [891/958] mcd_9283_after: 590 frames
+232.1s 901 [892/958] mcd_9283_before: 590 frames
+232.4s 902 [893/958] mcd_9286_after: 590 frames
+232.7s 903 [894/958] mcd_9286_before: 590 frames
+232.9s 904 [895/958] mcd_9305_after: 600 frames
+233.2s 905 [896/958] mcd_9305_before: 590 frames
+233.5s 906 [897/958] mcd_9309_after: 480 frames
+233.7s 907 [898/958] mcd_9309_before: 480 frames
+233.8s 908 [899/958] mcd_9396_after: 480 frames
+234.0s 909 [900/958] mcd_9396_before: 480 frames
+234.3s 910 [901/958] mcd_9425_after: 590 frames
+234.6s 911 [902/958] mcd_9425_before: 590 frames
+234.9s 912 [903/958] mcd_9464_after: 590 frames
+235.1s 913 [904/958] mcd_9464_before: 590 frames
+235.5s 914 [905/958] mcd_9486_after: 590 frames
+235.7s 915 [906/958] mcd_9486_before: 590 frames
+236.0s 916 [907/958] mcd_9512_after: 590 frames
+236.3s 917 [908/958] mcd_9512_before: 600 frames
+236.5s 918 [909/958] mcd_9519_after: 590 frames
+236.8s 919 [910/958] mcd_9519_before: 590 frames
+237.0s 920 [911/958] mcd_9554_after: 590 frames
+237.2s 921 [912/958] mcd_9554_before: 590 frames
+237.5s 922 [913/958] mcd_9597_after: 480 frames
+237.6s 923 [914/958] mcd_9597_before: 480 frames
+237.9s 924 [915/958] mcd_9629_after: 480 frames
+238.1s 925 [916/958] mcd_9629_before: 480 frames
+238.2s 926 [917/958] mcd_9676_after: 480 frames
+238.4s 927 [918/958] mcd_9676_before: 480 frames
+238.5s 928 [919/958] mcd_9711_after: 480 frames
+238.8s 929 [920/958] mcd_9711_before: 590 frames
+239.0s 930 [921/958] mcd_9720_after: 590 frames
+239.3s 931 [922/958] mcd_9720_before: 600 frames
+239.5s 932 [923/958] mcd_9725_after: 480 frames
+239.6s 933 [924/958] mcd_9725_before: 480 frames
+239.9s 934 [925/958] mcd_9737_after: 600 frames
+240.1s 935 [926/958] mcd_9737_before: 590 frames
+240.4s 936 [927/958] mcd_9739_after: 590 frames
+240.7s 937 [928/958] mcd_9739_before: 590 frames
+240.9s 938 [929/958] mcd_9779_after: 480 frames
+241.1s 939 [930/958] mcd_9779_before: 480 frames
+241.4s 940 [931/958] mcd_9808_after: 590 frames
+241.6s 941 [932/958] mcd_9808_before: 590 frames
+241.9s 942 [933/958] mcd_9825_after: 600 frames
+242.1s 943 [934/958] mcd_9825_before: 590 frames
+242.4s 944 [935/958] mcd_9827_after: 590 frames
+242.6s 945 [936/958] mcd_9827_before: 590 frames
+243.0s 946 [937/958] mcd_9833_after: 590 frames
+243.2s 947 [938/958] mcd_9833_before: 590 frames
+243.5s 948 [939/958] mcd_9884_after: 600 frames
+243.7s 949 [940/958] mcd_9884_before: 590 frames
+244.0s 950 [941/958] mcd_9891_after: 590 frames
+244.3s 951 [942/958] mcd_9891_before: 590 frames
+244.6s 952 [943/958] mcd_9922_after: 590 frames
+244.8s 953 [944/958] mcd_9922_before: 600 frames
+245.1s 954 [945/958] mcd_9938_after: 590 frames
+245.3s 955 [946/958] mcd_9938_before: 590 frames
+245.7s 956 [947/958] mcd_9940_after: 590 frames
+245.9s 957 [948/958] mcd_9940_before: 590 frames
+246.2s 958 [949/958] mcd_9957_after: 590 frames
+246.5s 959 [950/958] mcd_9957_before: 590 frames
+246.7s 960 [951/958] mcd_9968_after: 480 frames
+246.8s 961 [952/958] mcd_9968_before: 480 frames
+247.1s 962 [953/958] mcd_9981_after: 590 frames
+247.5s 963 [954/958] mcd_9981_before: 590 frames
+247.7s 964 [955/958] mcd_9987_after: 590 frames
+247.9s 965 [956/958] mcd_9987_before: 590 frames
+248.2s 966 [957/958] mcd_9998_after: 590 frames
+248.4s 967 [958/958] mcd_9998_before: 590 frames
+248.6s 968 718 train, 240 val clips
+323.0s 969 finger delay +0.334 s
+392.8s 970 [V1 seed 0 epoch 1/60] loss 1.001, val MAE 19.19 (A 19.72, B 18.67), corr +0.175, 64 s
+456.1s 971 [V1 seed 0 epoch 2/60] loss 0.975, val MAE 16.67 (A 16.57, B 16.78), corr +0.268, 63 s
+521.4s 972 [V1 seed 0 epoch 3/60] loss 0.953, val MAE 15.53 (A 15.15, B 15.91), corr +0.295, 65 s
+586.7s 973 [V1 seed 0 epoch 4/60] loss 0.946, val MAE 15.00 (A 14.62, B 15.38), corr +0.310, 65 s
+651.8s 974 [V1 seed 0 epoch 5/60] loss 0.940, val MAE 14.94 (A 14.67, B 15.21), corr +0.287, 65 s
+716.9s 975 [V1 seed 0 epoch 6/60] loss 0.931, val MAE 14.30 (A 13.95, B 14.65), corr +0.354, 65 s
+782.0s 976 [V1 seed 0 epoch 7/60] loss 0.917, val MAE 13.33 (A 13.31, B 13.34), corr +0.409, 65 s
+847.2s 977 [V1 seed 0 epoch 8/60] loss 0.898, val MAE 11.13 (A 10.85, B 11.40), corr +0.477, 65 s
+912.2s 978 [V1 seed 0 epoch 9/60] loss 0.881, val MAE 10.75 (A 10.14, B 11.37), corr +0.502, 65 s
+977.3s 979 [V1 seed 0 epoch 10/60] loss 0.857, val MAE 10.00 (A 9.45, B 10.55), corr +0.514, 65 s
+1042.7s 980 [V1 seed 0 epoch 11/60] loss 0.846, val MAE 9.29 (A 8.73, B 9.84), corr +0.543, 65 s
+1108.1s 981 [V1 seed 0 epoch 12/60] loss 0.836, val MAE 7.68 (A 7.40, B 7.96), corr +0.549, 65 s
+1173.0s 982 [V1 seed 0 epoch 13/60] loss 0.823, val MAE 8.07 (A 7.64, B 8.50), corr +0.580, 65 s
+1237.9s 983 [V1 seed 0 epoch 14/60] loss 0.816, val MAE 7.76 (A 7.81, B 7.72), corr +0.568, 65 s
+1302.9s 984 [V1 seed 0 epoch 15/60] loss 0.812, val MAE 7.06 (A 6.46, B 7.66), corr +0.580, 65 s
+1367.5s 985 [V1 seed 0 epoch 16/60] loss 0.803, val MAE 7.84 (A 7.01, B 8.67), corr +0.576, 65 s
+1432.1s 986 [V1 seed 0 epoch 17/60] loss 0.796, val MAE 7.15 (A 6.16, B 8.14), corr +0.593, 65 s
+1496.7s 987 [V1 seed 0 epoch 18/60] loss 0.790, val MAE 6.60 (A 5.78, B 7.42), corr +0.594, 65 s
+1561.2s 988 [V1 seed 0 epoch 19/60] loss 0.786, val MAE 6.79 (A 6.17, B 7.40), corr +0.611, 64 s
+1625.8s 989 [V1 seed 0 epoch 20/60] loss 0.780, val MAE 5.81 (A 5.44, B 6.18), corr +0.605, 65 s
+1690.6s 990 [V1 seed 0 epoch 21/60] loss 0.772, val MAE 5.62 (A 5.37, B 5.87), corr +0.620, 65 s
+1755.3s 991 [V1 seed 0 epoch 22/60] loss 0.769, val MAE 6.22 (A 5.85, B 6.60), corr +0.602, 65 s
+1820.3s 992 [V1 seed 0 epoch 23/60] loss 0.773, val MAE 6.18 (A 5.81, B 6.54), corr +0.605, 65 s
+1885.4s 993 [V1 seed 0 epoch 24/60] loss 0.760, val MAE 5.78 (A 5.32, B 6.24), corr +0.625, 65 s
+1950.6s 994 [V1 seed 0 epoch 25/60] loss 0.759, val MAE 5.59 (A 5.51, B 5.67), corr +0.623, 65 s
+2015.6s 995 [V1 seed 0 epoch 26/60] loss 0.748, val MAE 5.87 (A 5.17, B 6.56), corr +0.614, 65 s
+2080.5s 996 [V1 seed 0 epoch 27/60] loss 0.747, val MAE 5.65 (A 5.25, B 6.05), corr +0.624, 65 s
+2145.6s 997 [V1 seed 0 epoch 28/60] loss 0.745, val MAE 5.81 (A 5.03, B 6.58), corr +0.595, 65 s
+2210.8s 998 [V1 seed 0 epoch 29/60] loss 0.740, val MAE 5.39 (A 5.22, B 5.57), corr +0.618, 65 s
+2275.7s 999 [V1 seed 0 epoch 30/60] loss 0.729, val MAE 5.01 (A 4.76, B 5.25), corr +0.643, 65 s
+2341.0s 1000 [V1 seed 0 epoch 31/60] loss 0.728, val MAE 4.87 (A 4.56, B 5.19), corr +0.614, 65 s
+2406.5s 1001 [V1 seed 0 epoch 32/60] loss 0.733, val MAE 5.02 (A 4.93, B 5.11), corr +0.622, 65 s
+2471.8s 1002 [V1 seed 0 epoch 33/60] loss 0.730, val MAE 4.95 (A 4.70, B 5.21), corr +0.610, 65 s
+2537.1s 1003 [V1 seed 0 epoch 34/60] loss 0.722, val MAE 5.28 (A 5.18, B 5.37), corr +0.641, 65 s
+2602.3s 1004 [V1 seed 0 epoch 35/60] loss 0.718, val MAE 5.29 (A 5.25, B 5.33), corr +0.609, 65 s
+2667.5s 1005 [V1 seed 0 epoch 36/60] loss 0.713, val MAE 5.00 (A 4.62, B 5.38), corr +0.620, 65 s
+2732.7s 1006 [V1 seed 0 epoch 37/60] loss 0.711, val MAE 4.66 (A 4.25, B 5.08), corr +0.629, 65 s
+2797.7s 1007 [V1 seed 0 epoch 38/60] loss 0.715, val MAE 4.75 (A 4.56, B 4.94), corr +0.641, 65 s
+2862.7s 1008 [V1 seed 0 epoch 39/60] loss 0.710, val MAE 4.76 (A 4.48, B 5.04), corr +0.632, 65 s
+2927.7s 1009 [V1 seed 0 epoch 40/60] loss 0.704, val MAE 5.00 (A 4.81, B 5.18), corr +0.638, 65 s
+2992.2s 1010 [V1 seed 0 epoch 41/60] loss 0.703, val MAE 4.59 (A 4.35, B 4.83), corr +0.643, 65 s
+3057.1s 1011 [V1 seed 0 epoch 42/60] loss 0.691, val MAE 4.54 (A 4.34, B 4.74), corr +0.638, 65 s
+3122.5s 1012 [V1 seed 0 epoch 43/60] loss 0.696, val MAE 4.60 (A 4.34, B 4.86), corr +0.639, 65 s
+3188.0s 1013 [V1 seed 0 epoch 44/60] loss 0.689, val MAE 4.91 (A 4.74, B 5.07), corr +0.624, 66 s
+3253.7s 1014 [V1 seed 0 epoch 45/60] loss 0.691, val MAE 4.79 (A 4.56, B 5.02), corr +0.641, 66 s
+3319.0s 1015 [V1 seed 0 epoch 46/60] loss 0.678, val MAE 4.49 (A 4.27, B 4.72), corr +0.641, 65 s
+3384.5s 1016 [V1 seed 0 epoch 47/60] loss 0.683, val MAE 4.59 (A 4.54, B 4.63), corr +0.635, 65 s
+3450.2s 1017 [V1 seed 0 epoch 48/60] loss 0.681, val MAE 4.35 (A 4.03, B 4.66), corr +0.640, 66 s
+3515.4s 1018 [V1 seed 0 epoch 49/60] loss 0.674, val MAE 4.42 (A 4.05, B 4.79), corr +0.636, 65 s
+3580.4s 1019 [V1 seed 0 epoch 50/60] loss 0.675, val MAE 4.39 (A 4.09, B 4.70), corr +0.639, 65 s
+3645.5s 1020 [V1 seed 0 epoch 51/60] loss 0.674, val MAE 4.47 (A 4.32, B 4.62), corr +0.641, 65 s
+3710.9s 1021 [V1 seed 0 epoch 52/60] loss 0.673, val MAE 4.40 (A 4.11, B 4.68), corr +0.639, 65 s
+3776.3s 1022 [V1 seed 0 epoch 53/60] loss 0.673, val MAE 4.44 (A 4.19, B 4.68), corr +0.636, 65 s
+3841.5s 1023 [V1 seed 0 epoch 54/60] loss 0.669, val MAE 4.38 (A 4.13, B 4.62), corr +0.643, 65 s
+3906.5s 1024 [V1 seed 0 epoch 55/60] loss 0.675, val MAE 4.36 (A 4.06, B 4.67), corr +0.639, 65 s
+3971.5s 1025 [V1 seed 0 epoch 56/60] loss 0.675, val MAE 4.42 (A 4.15, B 4.68), corr +0.638, 65 s
+4036.5s 1026 [V1 seed 0 epoch 57/60] loss 0.670, val MAE 4.37 (A 4.07, B 4.67), corr +0.641, 65 s
+4101.6s 1027 [V1 seed 0 epoch 58/60] loss 0.672, val MAE 4.38 (A 4.12, B 4.64), corr +0.639, 65 s
+4166.5s 1028 [V1 seed 0 epoch 59/60] loss 0.668, val MAE 4.35 (A 4.09, B 4.62), corr +0.639, 65 s
+4231.4s 1029 [V1 seed 0 epoch 60/60] loss 0.667, val MAE 4.36 (A 4.09, B 4.62), corr +0.640, 65 s
+4231.5s 1030 V1 seed 0: cross-fitted MAE 4.49 (epochs 48, 51), best epoch 48 (4.35), last 4.36, 65 min
+4296.6s 1031 [V1 seed 1 epoch 1/60] loss 1.000, val MAE 18.58 (A 19.31, B 17.86), corr +0.156, 65 s
+4361.7s 1032 [V1 seed 1 epoch 2/60] loss 0.973, val MAE 16.71 (A 17.08, B 16.35), corr +0.268, 65 s
+4427.1s 1033 [V1 seed 1 epoch 3/60] loss 0.951, val MAE 15.18 (A 14.92, B 15.45), corr +0.293, 65 s
+4492.2s 1034 [V1 seed 1 epoch 4/60] loss 0.940, val MAE 14.28 (A 14.02, B 14.54), corr +0.350, 65 s
+4557.6s 1035 [V1 seed 1 epoch 5/60] loss 0.931, val MAE 14.79 (A 14.64, B 14.94), corr +0.326, 65 s
+4623.1s 1036 [V1 seed 1 epoch 6/60] loss 0.924, val MAE 13.56 (A 13.23, B 13.89), corr +0.382, 65 s
+4688.7s 1037 [V1 seed 1 epoch 7/60] loss 0.903, val MAE 11.56 (A 11.10, B 12.02), corr +0.475, 66 s
+4754.4s 1038 [V1 seed 1 epoch 8/60] loss 0.877, val MAE 11.09 (A 10.54, B 11.64), corr +0.472, 66 s
+4819.9s 1039 [V1 seed 1 epoch 9/60] loss 0.864, val MAE 10.71 (A 10.20, B 11.22), corr +0.497, 65 s
+4885.3s 1040 [V1 seed 1 epoch 10/60] loss 0.854, val MAE 9.86 (A 9.43, B 10.29), corr +0.528, 65 s
+4950.8s 1041 [V1 seed 1 epoch 11/60] loss 0.840, val MAE 9.10 (A 8.89, B 9.32), corr +0.557, 65 s
+5016.2s 1042 [V1 seed 1 epoch 12/60] loss 0.832, val MAE 7.94 (A 7.23, B 8.66), corr +0.554, 65 s
+5082.3s 1043 [V1 seed 1 epoch 13/60] loss 0.818, val MAE 8.18 (A 7.71, B 8.65), corr +0.559, 66 s
+5148.0s 1044 [V1 seed 1 epoch 14/60] loss 0.810, val MAE 7.04 (A 6.64, B 7.44), corr +0.565, 66 s
+5213.3s 1045 [V1 seed 1 epoch 15/60] loss 0.802, val MAE 6.22 (A 6.09, B 6.35), corr +0.576, 65 s
+5278.7s 1046 [V1 seed 1 epoch 16/60] loss 0.798, val MAE 7.68 (A 7.00, B 8.36), corr +0.574, 65 s
+5344.2s 1047 [V1 seed 1 epoch 17/60] loss 0.795, val MAE 7.26 (A 7.59, B 6.94), corr +0.583, 65 s
+5409.4s 1048 [V1 seed 1 epoch 18/60] loss 0.781, val MAE 6.10 (A 5.62, B 6.59), corr +0.601, 65 s
+5474.5s 1049 [V1 seed 1 epoch 19/60] loss 0.779, val MAE 6.14 (A 5.88, B 6.40), corr +0.597, 65 s
+5539.5s 1050 [V1 seed 1 epoch 20/60] loss 0.779, val MAE 5.95 (A 5.49, B 6.41), corr +0.600, 65 s
+5604.5s 1051 [V1 seed 1 epoch 21/60] loss 0.762, val MAE 6.00 (A 5.49, B 6.52), corr +0.596, 65 s
+5669.6s 1052 [V1 seed 1 epoch 22/60] loss 0.760, val MAE 5.85 (A 5.44, B 6.25), corr +0.609, 65 s
+5735.4s 1053 [V1 seed 1 epoch 23/60] loss 0.754, val MAE 5.77 (A 5.53, B 6.02), corr +0.621, 66 s
+5801.3s 1054 [V1 seed 1 epoch 24/60] loss 0.754, val MAE 6.36 (A 5.75, B 6.98), corr +0.583, 66 s
+5866.8s 1055 [V1 seed 1 epoch 25/60] loss 0.759, val MAE 5.80 (A 5.42, B 6.18), corr +0.607, 65 s
+5932.3s 1056 [V1 seed 1 epoch 26/60] loss 0.748, val MAE 5.93 (A 5.70, B 6.15), corr +0.601, 66 s
+5998.1s 1057 [V1 seed 1 epoch 27/60] loss 0.744, val MAE 5.35 (A 5.17, B 5.52), corr +0.645, 66 s
+6063.7s 1058 [V1 seed 1 epoch 28/60] loss 0.733, val MAE 5.39 (A 5.04, B 5.74), corr +0.623, 66 s
+6129.4s 1059 [V1 seed 1 epoch 29/60] loss 0.736, val MAE 5.24 (A 4.95, B 5.54), corr +0.625, 66 s
+6194.6s 1060 [V1 seed 1 epoch 30/60] loss 0.738, val MAE 5.19 (A 4.75, B 5.63), corr +0.613, 65 s
+6259.8s 1061 [V1 seed 1 epoch 31/60] loss 0.725, val MAE 5.66 (A 5.36, B 5.95), corr +0.595, 65 s
+6325.0s 1062 [V1 seed 1 epoch 32/60] loss 0.727, val MAE 4.91 (A 4.44, B 5.39), corr +0.616, 65 s
+6390.6s 1063 [V1 seed 1 epoch 33/60] loss 0.715, val MAE 4.98 (A 4.68, B 5.28), corr +0.608, 66 s
+6456.4s 1064 [V1 seed 1 epoch 34/60] loss 0.718, val MAE 5.06 (A 4.57, B 5.56), corr +0.620, 66 s
+6521.7s 1065 [V1 seed 1 epoch 35/60] loss 0.712, val MAE 5.04 (A 4.67, B 5.40), corr +0.630, 65 s
+6586.9s 1066 [V1 seed 1 epoch 36/60] loss 0.718, val MAE 5.27 (A 4.92, B 5.62), corr +0.630, 65 s
+6651.7s 1067 [V1 seed 1 epoch 37/60] loss 0.716, val MAE 4.97 (A 4.73, B 5.21), corr +0.632, 65 s
+6716.4s 1068 [V1 seed 1 epoch 38/60] loss 0.703, val MAE 5.19 (A 4.88, B 5.49), corr +0.617, 65 s
+6781.5s 1069 [V1 seed 1 epoch 39/60] loss 0.707, val MAE 5.08 (A 4.56, B 5.61), corr +0.621, 65 s
+6846.1s 1070 [V1 seed 1 epoch 40/60] loss 0.699, val MAE 4.92 (A 4.50, B 5.34), corr +0.632, 65 s
+6910.7s 1071 [V1 seed 1 epoch 41/60] loss 0.701, val MAE 4.72 (A 4.53, B 4.91), corr +0.636, 65 s
+6975.4s 1072 [V1 seed 1 epoch 42/60] loss 0.698, val MAE 4.94 (A 4.40, B 5.47), corr +0.625, 65 s
+7040.2s 1073 [V1 seed 1 epoch 43/60] loss 0.698, val MAE 4.85 (A 4.71, B 5.00), corr +0.636, 65 s
+7105.5s 1074 [V1 seed 1 epoch 44/60] loss 0.693, val MAE 4.85 (A 4.58, B 5.13), corr +0.631, 65 s
+7171.0s 1075 [V1 seed 1 epoch 45/60] loss 0.690, val MAE 4.87 (A 4.40, B 5.35), corr +0.626, 65 s
+7236.3s 1076 [V1 seed 1 epoch 46/60] loss 0.681, val MAE 4.76 (A 4.36, B 5.16), corr +0.642, 65 s
+7301.4s 1077 [V1 seed 1 epoch 47/60] loss 0.682, val MAE 4.58 (A 4.12, B 5.04), corr +0.641, 65 s
+7366.3s 1078 [V1 seed 1 epoch 48/60] loss 0.680, val MAE 4.75 (A 4.35, B 5.15), corr +0.638, 65 s
+7431.2s 1079 [V1 seed 1 epoch 49/60] loss 0.682, val MAE 4.69 (A 4.41, B 4.97), corr +0.644, 65 s
+7496.5s 1080 [V1 seed 1 epoch 50/60] loss 0.678, val MAE 4.84 (A 4.54, B 5.14), corr +0.636, 65 s
+7561.8s 1081 [V1 seed 1 epoch 51/60] loss 0.671, val MAE 4.59 (A 4.15, B 5.02), corr +0.639, 65 s
+7626.6s 1082 [V1 seed 1 epoch 52/60] loss 0.683, val MAE 4.69 (A 4.29, B 5.10), corr +0.635, 65 s
+7691.8s 1083 [V1 seed 1 epoch 53/60] loss 0.673, val MAE 4.64 (A 4.16, B 5.11), corr +0.644, 65 s
+7757.1s 1084 [V1 seed 1 epoch 54/60] loss 0.671, val MAE 4.67 (A 4.26, B 5.08), corr +0.641, 65 s
+7822.6s 1085 [V1 seed 1 epoch 55/60] loss 0.669, val MAE 4.71 (A 4.19, B 5.23), corr +0.639, 65 s
+7887.8s 1086 [V1 seed 1 epoch 56/60] loss 0.670, val MAE 4.63 (A 4.10, B 5.15), corr +0.642, 65 s
+7952.7s 1087 [V1 seed 1 epoch 57/60] loss 0.669, val MAE 4.64 (A 4.25, B 5.03), corr +0.643, 65 s
+8017.8s 1088 [V1 seed 1 epoch 58/60] loss 0.672, val MAE 4.63 (A 4.23, B 5.03), corr +0.640, 65 s
+8082.9s 1089 [V1 seed 1 epoch 59/60] loss 0.672, val MAE 4.66 (A 4.24, B 5.07), corr +0.640, 65 s
+8148.0s 1090 [V1 seed 1 epoch 60/60] loss 0.665, val MAE 4.67 (A 4.24, B 5.10), corr +0.640, 65 s
+8148.0s 1091 V1 seed 1: cross-fitted MAE 4.84 (epochs 56, 41), best epoch 47 (4.58), last 4.67, 65 min
+8212.0s 1092 [V1 seed 2 epoch 1/60] loss 1.001, val MAE 36.27 (A 37.25, B 35.30), corr +0.127, 64 s
+8275.8s 1093 [V1 seed 2 epoch 2/60] loss 0.984, val MAE 17.58 (A 17.27, B 17.89), corr +0.230, 64 s
+8339.6s 1094 [V1 seed 2 epoch 3/60] loss 0.958, val MAE 15.26 (A 15.19, B 15.33), corr +0.282, 64 s
+8403.2s 1095 [V1 seed 2 epoch 4/60] loss 0.945, val MAE 14.25 (A 13.67, B 14.83), corr +0.346, 64 s
+8466.9s 1096 [V1 seed 2 epoch 5/60] loss 0.937, val MAE 14.27 (A 13.71, B 14.83), corr +0.343, 64 s
+8530.5s 1097 [V1 seed 2 epoch 6/60] loss 0.929, val MAE 14.27 (A 13.74, B 14.80), corr +0.391, 64 s
+8594.0s 1098 [V1 seed 2 epoch 7/60] loss 0.919, val MAE 14.05 (A 14.19, B 13.90), corr +0.372, 63 s
+8657.6s 1099 [V1 seed 2 epoch 8/60] loss 0.895, val MAE 12.53 (A 12.02, B 13.04), corr +0.445, 64 s
+8721.4s 1100 [V1 seed 2 epoch 9/60] loss 0.874, val MAE 10.87 (A 10.75, B 10.99), corr +0.494, 64 s
+8784.9s 1101 [V1 seed 2 epoch 10/60] loss 0.857, val MAE 10.18 (A 9.42, B 10.94), corr +0.503, 64 s
+8848.6s 1102 [V1 seed 2 epoch 11/60] loss 0.845, val MAE 9.06 (A 8.30, B 9.82), corr +0.544, 64 s
+8912.5s 1103 [V1 seed 2 epoch 12/60] loss 0.837, val MAE 8.07 (A 7.29, B 8.86), corr +0.555, 64 s
+8976.3s 1104 [V1 seed 2 epoch 13/60] loss 0.826, val MAE 7.71 (A 7.53, B 7.89), corr +0.567, 64 s
+9041.1s 1105 [V1 seed 2 epoch 14/60] loss 0.813, val MAE 8.68 (A 8.50, B 8.86), corr +0.550, 65 s
+9105.5s 1106 [V1 seed 2 epoch 15/60] loss 0.810, val MAE 7.66 (A 7.67, B 7.64), corr +0.572, 64 s
+9169.9s 1107 [V1 seed 2 epoch 16/60] loss 0.803, val MAE 7.19 (A 7.25, B 7.14), corr +0.594, 64 s
+9234.1s 1108 [V1 seed 2 epoch 17/60] loss 0.796, val MAE 7.86 (A 7.15, B 8.57), corr +0.579, 64 s
+9298.4s 1109 [V1 seed 2 epoch 18/60] loss 0.788, val MAE 7.09 (A 6.75, B 7.42), corr +0.551, 64 s
+9362.6s 1110 [V1 seed 2 epoch 19/60] loss 0.781, val MAE 6.14 (A 5.79, B 6.50), corr +0.605, 64 s
+9426.5s 1111 [V1 seed 2 epoch 20/60] loss 0.779, val MAE 6.09 (A 6.17, B 6.02), corr +0.609, 64 s
+9490.5s 1112 [V1 seed 2 epoch 21/60] loss 0.773, val MAE 5.65 (A 5.45, B 5.85), corr +0.607, 64 s
+9554.3s 1113 [V1 seed 2 epoch 22/60] loss 0.770, val MAE 5.82 (A 5.50, B 6.14), corr +0.609, 64 s
+9618.2s 1114 [V1 seed 2 epoch 23/60] loss 0.765, val MAE 6.09 (A 6.19, B 6.00), corr +0.615, 64 s
+9681.8s 1115 [V1 seed 2 epoch 24/60] loss 0.759, val MAE 5.83 (A 5.66, B 6.00), corr +0.613, 64 s
+9745.4s 1116 [V1 seed 2 epoch 25/60] loss 0.757, val MAE 5.69 (A 5.42, B 5.95), corr +0.619, 64 s
+9809.1s 1117 [V1 seed 2 epoch 26/60] loss 0.746, val MAE 5.87 (A 5.54, B 6.19), corr +0.631, 64 s
+9872.6s 1118 [V1 seed 2 epoch 27/60] loss 0.747, val MAE 5.74 (A 5.24, B 6.25), corr +0.605, 64 s
+9936.2s 1119 [V1 seed 2 epoch 28/60] loss 0.749, val MAE 5.28 (A 4.97, B 5.58), corr +0.619, 64 s
+10000.0s 1120 [V1 seed 2 epoch 29/60] loss 0.737, val MAE 5.29 (A 5.04, B 5.55), corr +0.621, 64 s
+10063.8s 1121 [V1 seed 2 epoch 30/60] loss 0.733, val MAE 5.17 (A 4.82, B 5.52), corr +0.623, 64 s
+10127.5s 1122 [V1 seed 2 epoch 31/60] loss 0.732, val MAE 5.06 (A 4.79, B 5.33), corr +0.610, 64 s
+10191.3s 1123 [V1 seed 2 epoch 32/60] loss 0.725, val MAE 5.40 (A 5.18, B 5.61), corr +0.613, 64 s
+10255.2s 1124 [V1 seed 2 epoch 33/60] loss 0.730, val MAE 5.32 (A 5.42, B 5.21), corr +0.638, 64 s
+10319.2s 1125 [V1 seed 2 epoch 34/60] loss 0.726, val MAE 5.10 (A 4.75, B 5.45), corr +0.617, 64 s
+10383.2s 1126 [V1 seed 2 epoch 35/60] loss 0.722, val MAE 4.97 (A 4.73, B 5.21), corr +0.628, 64 s
+10447.2s 1127 [V1 seed 2 epoch 36/60] loss 0.716, val MAE 4.64 (A 4.22, B 5.05), corr +0.626, 64 s
+10511.0s 1128 [V1 seed 2 epoch 37/60] loss 0.713, val MAE 4.60 (A 4.12, B 5.07), corr +0.625, 64 s
+10574.8s 1129 [V1 seed 2 epoch 38/60] loss 0.710, val MAE 4.75 (A 4.32, B 5.17), corr +0.621, 64 s
+10638.6s 1130 [V1 seed 2 epoch 39/60] loss 0.704, val MAE 4.81 (A 4.59, B 5.03), corr +0.647, 64 s
+10702.3s 1131 [V1 seed 2 epoch 40/60] loss 0.703, val MAE 4.91 (A 4.56, B 5.26), corr +0.636, 64 s
+10766.7s 1132 [V1 seed 2 epoch 41/60] loss 0.704, val MAE 4.95 (A 4.54, B 5.36), corr +0.632, 64 s
+10831.0s 1133 [V1 seed 2 epoch 42/60] loss 0.694, val MAE 4.71 (A 4.37, B 5.04), corr +0.634, 64 s
+10895.6s 1134 [V1 seed 2 epoch 43/60] loss 0.692, val MAE 4.60 (A 3.85, B 5.36), corr +0.627, 65 s
+10960.1s 1135 [V1 seed 2 epoch 44/60] loss 0.691, val MAE 4.55 (A 4.11, B 4.99), corr +0.640, 64 s
+11024.3s 1136 [V1 seed 2 epoch 45/60] loss 0.692, val MAE 4.66 (A 4.29, B 5.03), corr +0.636, 64 s
+11088.8s 1137 [V1 seed 2 epoch 46/60] loss 0.686, val MAE 4.47 (A 4.12, B 4.82), corr +0.641, 64 s
+11153.3s 1138 [V1 seed 2 epoch 47/60] loss 0.690, val MAE 4.31 (A 3.90, B 4.72), corr +0.641, 65 s
+11217.9s 1139 [V1 seed 2 epoch 48/60] loss 0.684, val MAE 4.56 (A 4.04, B 5.07), corr +0.635, 65 s
+11282.6s 1140 [V1 seed 2 epoch 49/60] loss 0.684, val MAE 4.48 (A 3.98, B 4.98), corr +0.632, 65 s
+11347.1s 1141 [V1 seed 2 epoch 50/60] loss 0.678, val MAE 4.49 (A 3.96, B 5.01), corr +0.634, 65 s
+11411.8s 1142 [V1 seed 2 epoch 51/60] loss 0.679, val MAE 4.65 (A 4.05, B 5.25), corr +0.636, 65 s
+11476.8s 1143 [V1 seed 2 epoch 52/60] loss 0.674, val MAE 4.58 (A 4.08, B 5.07), corr +0.634, 65 s
+11542.0s 1144 [V1 seed 2 epoch 53/60] loss 0.673, val MAE 4.51 (A 3.91, B 5.11), corr +0.636, 65 s
+11607.2s 1145 [V1 seed 2 epoch 54/60] loss 0.674, val MAE 4.45 (A 4.00, B 4.90), corr +0.639, 65 s
+11672.6s 1146 [V1 seed 2 epoch 55/60] loss 0.675, val MAE 4.54 (A 4.05, B 5.02), corr +0.637, 65 s
+11737.9s 1147 [V1 seed 2 epoch 56/60] loss 0.670, val MAE 4.46 (A 3.95, B 4.97), corr +0.639, 65 s
+11803.1s 1148 [V1 seed 2 epoch 57/60] loss 0.667, val MAE 4.52 (A 3.97, B 5.06), corr +0.640, 65 s
+11868.5s 1149 [V1 seed 2 epoch 58/60] loss 0.672, val MAE 4.47 (A 3.98, B 4.96), corr +0.641, 65 s
+11933.5s 1150 [V1 seed 2 epoch 59/60] loss 0.669, val MAE 4.52 (A 4.02, B 5.02), corr +0.640, 65 s
+11998.6s 1151 [V1 seed 2 epoch 60/60] loss 0.672, val MAE 4.50 (A 3.98, B 5.02), corr +0.640, 65 s
+11998.6s 1152 V1 seed 2: cross-fitted MAE 4.63 (epochs 43, 47), best epoch 47 (4.31), last 4.50, 64 min
+12001.0s 1153 V1 TS-CAN | 200 min | finger delay +0.334 s
+12001.0s 1154 variant  seed  epoch_A  epoch_B  crossfit_MAE  best_epoch  best_val_MAE  last_MAE
+12001.0s 1155 V1     0       48       51          4.49          48          4.35      4.36
+12001.0s 1156 V1     1       56       41          4.84          47          4.58      4.67
+12001.0s 1157 V1     2       43       47          4.63          47          4.31      4.50
+12001.0s 1158 POS20 on the same windows: 7.75
+12006.9s 1159 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+12006.9s 1160 cells[i][c] = re.sub('\\\\\|', '|', cell)
+12007.1s 1161 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+12007.1s 1162 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+12007.9s 1163 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+12008.1s 1164 [NbConvertApp] Writing 79620 bytes to __notebook__.ipynb
+12010.5s 1165 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+12011.0s 1166 [NbConvertApp] Writing 383755 bytes to __results__.html
